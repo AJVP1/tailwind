@@ -323,79 +323,89 @@
 
     <h3>Placeholder</h3>
     <p>Podemos modificar como se ve texto de un placeholder, por ejemplo</p>
-    <p></p>
+    <code>class="placeholder:text-gray-500 placeholder:italic"</code>
     <p>
       Hace que el texto dentro del placeholder sea gris e italico. Para esto
       usamos la clase placeholder
     </p>
     <h3>File</h3>
     <p>Podemos dar estilo a los inputs de tipo archivo, por ejemplo</p>
-    <p></p>
+    <code>class="file:rounded-full file:text-white file:bg-violet-500"</code>
     <p>
       Hace que el borde sea redondo, la letra blanca, el background violeta.
-      Para esto usamos la clase file
     </p>
     <h3>Marker</h3>
     <p>Podemos dar estilo a los marcadores de las listas, por ejemplo</p>
-    <p></p>
+    <code>class="list-disc marker:text-blue-500"</code>
     <p>Vuelve los puntos azules, para esto usamos la clase marker</p>
-    <p></p>
+
     <h2>Width y Height</h2>
+    <hr />
     <h3>Usando numeros</h3>
     <p>
       Podemos colocar el width y height declarando sus iniciales y después el
       numero que queremos que tenga
     </p>
-    <p>w-0: width de 0px</p>
-    <p>w-1: width de 4px</p>
-    <p>w-2: width de 8px</p>
-    <p>w-4: width de 16px</p>
+    <ul>
+      <li><code>w-0</code>: width de 0px</li>
+      <li><code>w-1</code>: width de 4px</li>
+      <li><code>w-2</code>: width de 8px</li>
+      <li><code>w-4</code>: width de 16px</li>
+    </ul>
     <p>es igual para el heigth solo que pasa a usar la letra h</p>
     <h3>Usando porcentajes</h3>
     <p>
       podemos definir el widht y el height en porcentajes usando numeros
       decimales
     </p>
-    <p>w-full: width de 100%</p>
-    <p>w-9/10: width de 90%</p>
-    <p>w-1/2: width de 50%</p>
-    <p>w-1/4: width de 25%</p>
+    <ul>
+      <li><code>w-full</code>: width de 100%</li>
+      <li><code>w-9/10</code>: width de 90%</li>
+      <li><code>w-1/2</code>: width de 50%</li>
+      <li><code>w-1/4</code>: width de 25%</li>
+    </ul>
     <p>es igual para el height solo que pasa a usar la letra h</p>
     <h3>Minimos y maximos</h3>
     <p>
       Podemos definir el minimo y maximo del width y del height usando la
       sintaxis min-w-numero
     </p>
-    <p>min-w-0: minimo width de 0px</p>
-    <p>min-w-1: minimo width de 4px</p>
-    <p>min-w-2: minimo width de 8px</p>
-    <p>min-w-4: minimo width de 16px</p>
+    <ul>
+      <li><code>min-w-0</code>: minimo width de 0px</li>
+      <li><code>min-w-1</code>: minimo width de 4px</li>
+      <li><code>min-w-2</code>: minimo width de 8px</li>
+      <li><code>min-w-4</code>: minimo width de 16px</li>
+    </ul>
     <p>
       para el maximo es lo mismo solo que en vez de usar min usamos max, y para
       el height tambien es igual solo que pasamos a usar la letra h en vez de la
       w
     </p>
-    <p>Definiendo width y heigth al mismo tiempo</p>
+    <h3>Definiendo width y height al mismo tiempo</h3>
     <p>
       Podemos definir el width y el height al mismo tiempo usando la palabra
       size
     </p>
-    <p>size-full: width y heigth de 100%</p>
-    <p>w-9/10: width y heigth de 90%</p>
-    <p>w-1/2: width y heigth de 50%</p>
-    <p>w-1/4: width y heigth de 25%</p>
-    <p></p>
-    <p></p>
-    <p>Margenes, paddings, bordes y sombras</p>
+    <ul>
+      <li><code>size-full</code>: width y height de 100%</li>
+      <li><code>size-9/10</code>: width y height de 90%</li>
+      <li><code>size-1/2</code>: width y height de 50%</li>
+      <li><code>size-1/4</code>: width y height de 25%</li>
+    </ul>
+
+    <h2>Margenes, paddings, bordes y sombras</h2>
+    <hr />
     <p>
       Es importante entender que estos valores numéricos corresponden a una
       escala predefinida por Tailwind, donde:
     </p>
-    <p>m-0: sin margen (0px)</p>
-    <p>m-1: 0.25rem (4px)</p>
-    <p>m-2: 0.5rem (8px)</p>
-    <p>m-4: 1rem (16px)</p>
-    <p>Y así sucesivamente hasta m-32: 8rem (128px)</p>
+    <ul>
+      <li><code>m-0</code>: sin margen (0px)</li>
+      <li><code>m-1</code>: 0.25rem (4px)</li>
+      <li><code>m-2</code>: 0.5rem (8px)</li>
+      <li><code>m-4</code>: 1rem (16px)</li>
+    </ul>
+    <p>Y así sucesivamente hasta <code>m-32</code>: 8rem (128px)</p>
     <h3>Margen</h3>
     <p>
       Para definir el margen lo hacemos con la letra m seguido del tamaño del
@@ -406,11 +416,14 @@
       Una de las ventajas de Tailwind es la posibilidad de aplicar espaciado en
       direcciones específicas. Para esto, utilizamos sufijos direccionales:
     </p>
-    <p>mt: margen superior (top)</p>
-    <p>mb: margen inferior (bottom)</p>
-    <p>ml: margen izquierdo (left)</p>
-    <p>mr: margen derecho (right)</p>
-    <p></p>
+    <ul>
+      <li><code>mt</code>: margen superior (top)</li>
+      <li><code>mb</code>: margen inferior (bottom)</li>
+      <li><code>ml</code>: margen izquierdo (left)</li>
+      <li><code>mr</code>: margen derecho (right)</li>
+    </ul>
+
+    <p>Ejemplo de uso:</p>
     <pre><code>&lt;div class=&quot;mt-4 mb-6 ml-2 mr-10&quot;&gt; Caja con márgenes personalizados &lt;/div&gt;</code></pre>
     <p>
       En este ejemplo tenemos un contenedor div con margen top de 16 pixeles,
@@ -418,8 +431,11 @@
       128 pixeles.
     </p>
     <p>También podemos trabajar con espaciado horizontal y vertical usando:</p>
-    <p>mx: márgenes horizontales (izquierda y derecha)</p>
-    <p>my: márgenes verticales (arriba y abajo)</p>
+    <ul>
+      <li><code>mx</code>: márgenes horizontales (izquierda y derecha)</li>
+      <li><code>my</code>: márgenes verticales (arriba y abajo)</li>
+    </ul>
+    <p>Por ejemplo:</p>
     <pre><code>&lt;div class=&quot;mx-4 my-4&quot;&gt; Caja con márgenes horizontales y verticales &lt;/div&gt;</code></pre>
     <p>
       En este ejemplo tenemos un contenedor div con margen horizontal de 16
@@ -438,22 +454,28 @@
     <h3>Bordes</h3>
     <p>
       Para colocar un borde lo hacemos usando la palabra border seguido del
-      tamaño del borde, por ejemplo, border-4 nos da un borde de tamaño de 16px.
+      tamaño del borde, por ejemplo, <code>border-4</code> nos da un borde de
+      tamaño de 16px.
     </p>
     <p>
       Para darle color a nuestro borde usamos border-color-intensidad, por
-      ejemplo, border-blue-500 le da el color azul de intensidad 500 al borde.
+      ejemplo, <code>border-blue-500</code> le da el color azul de intensidad
+      500 al borde.
     </p>
     <p>
       Para redondear las esquinas de nuestro elemento usamos la palabra rounded,
       por ejemplo
     </p>
-    <p>rounded: estándar</p>
-    <p>rounded-sm: pequeño</p>
-    <p>rounded-md: medio</p>
-    <p>rounded-lg: grande</p>
-    <p>rounded-xl: extra grande</p>
-    <p>rounded-2xl, rounded-3xl: tamaños aún mayores</p>
+    <ul>
+      <li><code>rounded</code>: estándar</li>
+      <li><code>rounded-sm</code>: pequeño</li>
+      <li><code>rounded-md</code>: medio</li>
+      <li><code>rounded-lg</code>: grande</li>
+      <li><code>rounded-xl</code>: extra grande</li>
+      <li>
+        <code>rounded-2xl</code>, <code>rounded-3xl</code>: tamaños aún mayores
+      </li>
+    </ul>
     <p>
       por ejemplo, para hacer un contenedor de borde color azul redondeado
       usamos
@@ -461,62 +483,74 @@
     <pre><code>&lt;div class=&quot;border-2 border-blue-500 rounded-xl&quot;&gt; Caja con bordes redondeados &lt;/div&gt;</code></pre>
     <h3>Sombras</h3>
     <p>
-      Para agregar profundidad a nuestros elementos, podemos utilizar la
-      clase shadow con diferentes intensidades. Las opciones para sombras
+      Para agregar profundidad a nuestros elementos, podemos utilizar la clase
+      <code>shadow</code> con diferentes intensidades. Las opciones para sombras
       incluyen:
     </p>
-    <p>shadow-sm: sombra pequeña</p>
-    <p>shadow: sombra estándar</p>
-    <p>shadow-md: sombra media</p>
-    <p>shadow-lg: sombra grande</p>
-    <p>shadow-xl, shadow-2xl: sombras extra grandes</p>
+    <ul>
+      <li><code>shadow-sm</code>: sombra pequeña</li>
+      <li><code>shadow</code>: sombra estándar</li>
+      <li><code>shadow-md</code>: sombra media</li>
+      <li><code>shadow-lg</code>: sombra grande</li>
+      <li>
+        <code>shadow-xl</code>, <code>shadow-2xl</code>: sombras extra grandes
+      </li>
+    </ul>
+    <p>Por ejemplo:</p>
     <pre><code>&lt;div class=&quot;shadow-2xl&quot;&gt; Caja con sombra &lt;/div&gt;</code></pre>
-    <p></p>
+
     <h2>Clases para editar fuentes</h2>
+    <hr />
     <h3>Tamaño de la fuente</h3>
     <p>
       Para modificar el tamaño de la fuente, Tailwind nos ofrece varias clases
       predefinidas:
     </p>
-    <pre><code>&lt;p class=&quot;text-sm&quot;&gt;texto sm&lt;/p&gt; 
-&lt;p class=&quot;text-base&quot;&gt;texto base&lt;/p&gt; 
-&lt;p class=&quot;text-lg&quot;&gt;texto lg&lt;/p&gt; 
-&lt;p class=&quot;text-xl&quot;&gt;texto xl&lt;/p&gt; 
-&lt;p class=&quot;text-2xl&quot;&gt;texto 2xl&lt;/p&gt;</code></pre>
+    <ul>
+      <li><code>text-sm</code>: texto pequeño (14 px)</li>
+      <li><code>text-base</code>: texto base (16 px, predeterminado)</li>
+      <li><code>text-lg</code>: texto grande (18 px)</li>
+      <li><code>text-xl</code>: texto extra grande (20 px)</li>
+      <li><code>text-2xl</code>: texto 2x extra grande (24 px)</li>
+    </ul>
     <p>
       Estas clases nos permiten establecer diferentes tamaños de fuente, desde
-      el más pequeño (text-sm) hasta tamaños más grandes como text-2xl. El
-      tamaño text-base representa el tamaño predeterminado que podemos
-      configurar según nuestras necesidades.
+      el más pequeño (<code>text-sm</code>) hasta tamaños más grandes como
+      <code>text-2xl</code>. El tamaño <code>text-base</code> representa el
+      tamaño predeterminado que podemos configurar según nuestras necesidades.
     </p>
-    <p>Grosor de la fuente, cursiva y altura de linea</p>
+    <h3>Grosor de la fuente, cursiva y espacio entre líneas</h3>
     <p>
       Para modificar el grosor de la fuente, Tailwind nos ofrece varias clases
       predefinidas:
     </p>
-    <pre><code>&lt;p class=&quot;font-thin&quot;&gt;font 100&lt;/p&gt; 
-&lt;p class=&quot;font-extralight&quot;&gt;font 200&lt;/p&gt; 
-&lt;p class=&quot;font-light&quot;&gt;font 300&lt;/p&gt; 
-&lt;p class=&quot;font-normal&quot;&gt;font 400&lt;/p&gt;
-&lt;p class=&quot;font-medium&quot;&gt;font 500&lt;/p&gt;
-&lt;p class=&quot;font-semibold&quot;&gt;font 600&lt;/p&gt;
-&lt;p class=&quot;font-bold&quot;&gt;font 700&lt;/p&gt;
-&lt;p class=&quot;font-extrabold&quot;&gt;font 800&lt;/p&gt;
-&lt;p class=&quot;font-extrabold&quot;&gt;font 900&lt;/p&gt;</code></pre>
+    <ul>
+      <li><code>font-thin</code>: 100</li>
+      <li><code>font-extralight</code>: 200</li>
+      <li><code>font-light</code>: 300</li>
+      <li><code>font-normal</code>: 400</li>
+      <li><code>font-medium</code>: 500</li>
+      <li><code>font-semibold</code>: 600</li>
+      <li><code>font-bold</code>: 700</li>
+      <li><code>font-extrabold</code>: 800</li>
+      <li><code>font-black</code>: 900</li>
+    </ul>
     <p>
       Para modificar el estilo de la fuente, Tailwind nos ofrece varias clases
       predefinidas:
     </p>
-    <pre><code>&lt;p class=&quot;italic&quot;&gt;texto cursivo&lt;/p&gt; 
-&lt;p class=&quot;not-italic&quot;&gt;texto no cursivo&lt;/p&gt;</code></pre>
+    <ul>
+      <li><code>italic</code>: texto cursivo</li>
+      <li><code>not-italic</code>: texto no cursivo</li>
+    </ul>
     <p>
-      La clase not-italic es especialmente útil cuando queremos anular la
-      herencia de estilos cursivos en elementos específicos dentro de un
-      contenedor que ya tiene aplicada la clase italic.
+      La clase <code>not-italic</code> es especialmente útil cuando queremos
+      anular la herencia de estilos cursivos en elementos específicos dentro de
+      un contenedor que ya tiene aplicada la clase <code>italic</code>.
     </p>
     <p>
       Para modificar el tamaño que hay entre lineas usamos la clases de utilidad
-      leading por ejemplo
+      <code>leading</code> por ejemplo:
     </p>
     <pre><code>&lt;p class=&quot;leading-5&quot;&gt;espacio de 5 entre lineas&lt;/p&gt;</code></pre>
     <h3>Alinear y espaciar texto</h3>
@@ -524,33 +558,36 @@
       La alineación del texto es otro aspecto fundamental que Tailwind nos
       permite controlar fácilmente:
     </p>
-    <pre><code>&lt;p class=&quot;text-left&quot;&gt;texto alineado a la izquierda&lt;/p&gt; 
-&lt;p class=&quot;text-center&quot;&gt;texto centrado&lt;/p&gt; 
-&lt;p class=&quot;text-right&quot;&gt;texto alineado a la derecha&lt;/p&gt; 
-&lt;p class=&quot;text-justify&quot;&gt;texto justificado&lt;/p&gt;</code></pre>
-    <p>
-      Para el espaciado entre letras (tracking) y líneas, disponemos de las
-      siguientes clases:
-    </p>
-    <pre><code>&lt;p class=&quot;tracking-tighter&quot;&gt;-0.05 em&lt;/p&gt;
-&lt;p class=&quot;tracking-tight&quot;&gt;-0.025 em&lt;/p&gt;
-&lt;p class=&quot;tracking-normal&quot;&gt;0 em&lt;/p&gt; 
-&lt;p class=&quot;tracking-wide&quot;&gt;0.025 em&lt;/p&gt; 
-&lt;p class=&quot;tracking-wider&quot;&gt;0.05 em&lt;/p&gt;
-&lt;p class=&quot;tracking-widest&quot;&gt;0.1 em&lt;/p&gt;</code></pre>
+    <ul>
+      <li><code>text-left</code>: texto alineado a la izquierda</li>
+      <li><code>text-center</code>: texto centrado</li>
+      <li><code>text-right</code>: texto alineado a la derecha</li>
+      <li><code>text-justify</code>: texto justificado</li>
+    </ul>
+    <p>Para el espaciado entre letras disponemos de las siguientes clases:</p>
+    <ul>
+      <li><code>tracking-tighter</code>: -0.05 em</li>
+      <li><code>tracking-tight</code>: -0.025 em</li>
+      <li><code>tracking-normal</code>: 0 em</li>
+      <li><code>tracking-wide</code>: 0.025 em</li>
+      <li><code>tracking-wider</code>: 0.05 em</li>
+      <li><code>tracking-widest</code>: 0.1 em</li>
+    </ul>
     <h3>Aplicar colores al texto</h3>
     <p>
       Tailwind incluye una amplia paleta de colores predefinidos que podemos
       aplicar a nuestros textos:
     </p>
-    <pre><code>&lt;p class=&quot;text-red-500&quot;&gt;texto rojo&lt;/p&gt; 
-&lt;p class=&quot;text-red-600&quot;&gt;texto rojo más oscuro&lt;/p&gt; 
-&lt;p class=&quot;text-red-700&quot;&gt;texto rojo aún más oscuro&lt;/p&gt; 
-&lt;p class=&quot;text-pink-500&quot;&gt;texto rosa&lt;/p&gt; 
-&lt;p class=&quot;text-blue-500&quot;&gt;texto azul&lt;/p&gt;</code></pre>
+    <ul>
+      <li><code>text-red-500</code>: texto rojo</li>
+      <li><code>text-red-600</code>: texto rojo más oscuro</li>
+      <li><code>text-red-700</code>: texto rojo aún más oscuro</li>
+      <li><code>text-pink-500</code>: texto rosa</li>
+      <li><code>text-blue-500</code>: texto azul</li>
+    </ul>
     <p>
       La paleta de colores de Tailwind va desde el valor 50 hasta el 950,
-      ofreciendo diferentes tonalidades para cada color. Si necesitamos colores
+      ofreciendo diferentes tonalidades para cada color. Si necesitamos colores
       personalizados, podemos configurarlos utilizando valores hexadecimales o
       RGB en la configuración de Tailwind.
     </p>
@@ -566,13 +603,11 @@
       después se rellena con tres puntos al final de la tercera linea para
       indicar que hay más texto.
     </p>
-    <h3>Lineas entre texto</h3>
-    <p></p>
-    <p></p>
-    <p></p>
+
     <h2>Colores</h2>
+    <hr />
     <p>La paleta de colores que tenemos en TailwindCSS es la siguiente:</p>
-    <p></p>
+    <pre><code>https://tailwindcss.com/docs/customizing-colors#default-color-palette</code></pre>
     <p>
       Estos colores se pueden agregar al texto con text-blue-50 o al background
       con bg-blue-50.
@@ -585,20 +620,27 @@
     </p>
     <pre><code>&lt;div class=&quot;bg-gradient-to-r from-purple-400 via-pink-500 to-red-500 &quot;&gt; Gradientes &lt;/div&gt;</code></pre>
     <p>En este ejemplo:</p>
-    <p>bg-gradient-to-r: Define un gradiente lineal de izquierda a derecha</p>
-    <p>from-purple-400: Color inicial del gradiente</p>
-    <p>via-pink-500: Color intermedio</p>
-    <p>to-red-500: Color final</p>
+    <ul>
+      <li>
+        <code>bg-gradient-to-r</code>: Define un gradiente lineal de izquierda a
+        derecha
+      </li>
+      <li><code>from-purple-400</code>: Color inicial del gradiente</li>
+      <li><code>via-pink-500</code>: Color intermedio</li>
+      <li><code>to-red-500</code>: Color final</li>
+    </ul>
     <p>Las opciones de dirección para gradientes incluyen:</p>
-    <p>to-r: Hacia la derecha</p>
-    <p>to-l: Hacia la izquierda</p>
-    <p>to-t: Hacia arriba</p>
-    <p>to-b: Hacia abajo</p>
-    <p>Y combinaciones como to-tr, to-bl, etc.</p>
+    <ul>
+      <li><code>to-r</code>: Hacia la derecha</li>
+      <li><code>to-l</code>: Hacia la izquierda</li>
+      <li><code>to-t</code>: Hacia arriba</li>
+      <li><code>to-b</code>: Hacia abajo</li>
+    </ul>
+    <p>Y combinaciones como <code>to-tr</code>, <code>to-bl</code>, etc.</p>
     <h3>Opacidad</h3>
     <p>
       Podemos ajustar la opacidad de un color usando una sintaxis como
-      bg-black-500/75, donde el 75 coloca el alpha en un 75%.
+      <code>bg-black-500/75</code>, donde el 75 coloca el alpha en un 75%.
     </p>
     <h3>Costumizando colores</h3>
     <p>
@@ -606,14 +648,27 @@
       tailwind, tambien podemos traer nuestro propios colores usando el codigo
       hexadecimal e insertando estos colores dentro de una variable. Por ejemplo
     </p>
-    <p></p>
+    <pre><code>module.exports = {
+  theme: {
+    extend: {
+      colors: {
+        midnight: {
+          500: '#121063',
+          600: '#0f0e4a',
+        },
+      },
+    },
+  },
+}</code></pre>
     <p>
       Ya podremos usar estos colores como si estuvieran incorporados dentro de
-      la paleta de colores de tailwind. Es decir, podemos usar bg-midnight-500
+      la paleta de colores de tailwind. Es decir, podemos usar
+      <code>bg-midnight-500</code>
       sin ningun problema.
     </p>
     <p></p>
     <h2>Responsive Design</h2>
+    <hr />
     <p>
       Tailwind CSS proporciona un conjunto de breakpoints predefinidos que
       representan diferentes rangos de resoluciones de pantalla. Estos
@@ -621,12 +676,14 @@
       tamaño del dispositivo donde se visualiza nuestro contenido.
     </p>
     <p>Los breakpoints principales en Tailwind CSS son:</p>
-    <p>xs: Para pantallas extremadamente pequeñas</p>
-    <p>sm: Para pantallas pequeñas (≥ 640px)</p>
-    <p>md: Para pantallas medianas (≥ 768px)</p>
-    <p>lg: Para pantallas grandes (≥ 1024px)</p>
-    <p>xl: Para pantallas extra grandes (≥ 1280px)</p>
-    <p>2xl: Para pantallas muy grandes (≥ 1536px)</p>
+    <ul>
+      <li><code>xs</code>: Para pantallas extremadamente pequeñas</li>
+      <li><code>sm</code>: Para pantallas pequeñas (≥ 640px)</li>
+      <li><code>md</code>: Para pantallas medianas (≥ 768px)</li>
+      <li><code>lg</code>: Para pantallas grandes (≥ 1024px)</li>
+      <li><code>xl</code>: Para pantallas extra grandes (≥ 1280px)</li>
+      <li><code>2xl</code>: Para pantallas muy grandes (≥ 1536px)</li>
+    </ul>
     <p>
       La sintaxis para utilizar estos breakpoints es muy sencilla. Simplemente
       añadimos el prefijo del breakpoint seguido de dos puntos antes de la clase
@@ -646,25 +703,35 @@
       dependiendo del tamaño de la pantalla. Tailwind CSS hace esto
       extremadamente sencillo:
     </p>
-    <p></p>
-    <pre><code>&lt;div class=&quot;block sm:hidden&quot;&gt;Visible solo en pantallas pequeñas&lt;/div&gt;</code></pre>
-    <p></p>
-    <pre><code>&lt;div class=&quot;hidden sm:block md:hidden&quot;&gt;Visible en pantallas medianas&lt;/div&gt;</code></pre>
-    <p></p>
-    <pre><code>&lt;div class=&quot;hidden md:block&quot;&gt;Visible en pantallas grandes&lt;/div&gt;</code></pre>
+    <ul>
+      <li>
+        <code>block sm:hidden</code>: Visible solo en pantallas extra pequeñas
+        (menores a 640px)
+      </li>
+      <li>
+        <code>hidden sm:block md:hidden</code>: Visible solo en pantallas
+        pequeñas (640px - 768px)
+      </li>
+      <li>
+        <code>hidden md:block</code>: Visible en pantallas medianas y superiores
+        (desde 768px)
+      </li>
+    </ul>
     <p>En este ejemplo:</p>
-    <p>
-      El primer div es visible por defecto pero se oculta en pantallas pequeñas
-      (sm) y superiores
-    </p>
-    <p>
-      El segundo div está oculto por defecto, se muestra en pantallas pequeñas
-      (sm) y se vuelve a ocultar en medianas (md)
-    </p>
-    <p>
-      El tercer div está oculto por defecto y se muestra solo en pantallas
-      medianas (md) y superiores
-    </p>
+    <ul>
+      <li>
+        El primer div es visible por defecto pero se oculta en pantallas
+        pequeñas (sm) y superiores
+      </li>
+      <li>
+        El segundo div está oculto por defecto, se muestra en pantallas pequeñas
+        (sm) y se vuelve a ocultar en medianas (md)
+      </li>
+      <li>
+        El tercer div está oculto por defecto y se muestra solo en pantallas
+        medianas (md) y superiores
+      </li>
+    </ul>
     <h3>Personalizar Breakpoints</h3>
     <p>
       Aunque Tailwind CSS proporciona breakpoints predefinidos que cubren la
@@ -688,9 +755,13 @@
     </p>
     <h3>Contenedor responsivo basico</h3>
     <p>Para crear un layout responsivo efectivo, podemos seguir estos pasos:</p>
-    <p>Crear una estructura básica de página.</p>
-    <p>Aplicar clases de Tailwind a los elementos necesarios.</p>
-    <p>Utilizar la clase container para controlar el ancho del contenido.</p>
+    <ol>
+      <li>Crear una estructura básica de página.</li>
+      <li>Aplicar clases de Tailwind a los elementos necesarios.</li>
+      <li>
+        Utilizar la clase container para controlar el ancho del contenido.
+      </li>
+    </ol>
     <p>Veamos un ejemplo práctico:</p>
     <pre><code>&lt;body class=&quot;bg-gray-100&quot;&gt;
   &lt;div class=&quot;container mx-auto bg-white p-4&quot;&gt;
@@ -699,12 +770,14 @@
   &lt;/div&gt;
 &lt;/body&gt;</code></pre>
     <p>En este código, estamos aplicando:</p>
-    <p>Un fondo gris claro al body (bg-gray-100)</p>
-    <p>
-      Un contenedor principal con las clases container, mx-auto (margen
-      automático horizontal), bg-white (fondo blanco) y p-4 (padding)
-    </p>
-    <p>Estilos de texto para el título y párrafo</p>
+    <ul>
+      <li>Un fondo gris claro al body (bg-gray-100)</li>
+      <li>
+        Un contenedor principal con las clases container, mx-auto (margen
+        automático horizontal), bg-white (fondo blanco) y p-4 (padding)
+      </li>
+      <li>Estilos de texto para el título y párrafo</li>
+    </ul>
     <p>
       El resultado es un contenedor que se adapta automáticamente a diferentes
       resoluciones, manteniéndose centrado gracias a mx-auto que establece
@@ -718,139 +791,186 @@
       mejorando la legibilidad en pantallas grandes.
     </p>
     <p>
-      Para implementar esta técnica, utilizamos la propiedad max-w de Tailwind:
+      Para implementar esta técnica, utilizamos la propiedad
+      <code>max-w</code> de Tailwind:
     </p>
     <pre><code>&lt;div class=&quot;container mx-auto bg-white p-4 max-w-md&quot;&gt;
   &lt;h1 class=&quot;text-2xl font-bold&quot;&gt;Título de lo que será nuestro sitio&lt;/h1&gt;
   &lt;p class=&quot;text-gray-700&quot;&gt;Este contenedor está centrado y se ajusta al ancho automáticamente.&lt;/p&gt;
 &lt;/div&gt;</code></pre>
     <p>
-      Al agregar max-w-md, estamos limitando el ancho máximo del contenedor al
-      breakpoint "medium". Esto significa que el contenedor nunca superará ese
-      ancho, incluso en pantallas muy grandes.
+      Al agregar <code>max-w-md</code>, estamos limitando el ancho máximo del
+      contenedor al breakpoint "medium". Esto significa que el contenedor nunca
+      superará ese ancho, incluso en pantallas muy grandes.
     </p>
     <p>Podemos ajustar este valor según nuestras necesidades:</p>
-    <p>max-w-sm: Para un contenedor pequeño</p>
-    <p>max-w-md: Para un contenedor mediano</p>
-    <p>max-w-lg: Para un contenedor grande</p>
-    <p>max-w-xl: Para un contenedor extra grande</p>
+    <ul>
+      <li>max-w-sm: Para un contenedor pequeño</li>
+      <li>max-w-md: Para un contenedor mediano</li>
+      <li>max-w-lg: Para un contenedor grande</li>
+      <li>max-w-xl: Para un contenedor extra grande</li>
+    </ul>
     <p>
       Esta flexibilidad nos permite crear layouts que se adapten perfectamente a
       diferentes dispositivos mientras mantenemos control sobre cómo se presenta
       nuestro contenido.
     </p>
-    <p></p>
+
     <h2>Flexbox</h2>
+    <hr />
     <p>
       Para colocar la propiedad de display flex al contenedor se usa la clase
-      flex
+      <code>flex</code>
     </p>
     <h3>Propiedad para los padres</h3>
-    <h3>flex-direction</h3>
+    <h4><em>flex-direction</em></h4>
     <p>Para cambiar la dirección de los elementos, podemos usar:</p>
-    <p>flex-row: Alinea los elementos horizontalmente (valor por defecto)</p>
-    <p>flex-col: Alinea los elementos verticalmente</p>
-    <h3>wrap</h3>
+    <ul>
+      <li>
+        <code>flex-row</code>: Alinea los elementos horizontalmente (valor por
+        defecto)
+      </li>
+      <li>
+        <code>flex-row-reverse</code>: Alinea los elementos horizontalmente en
+        orden invertido
+      </li>
+      <li><code>flex-col</code>: Alinea los elementos verticalmente</li>
+      <li>
+        <code>flex-col-reverse</code>: Alinea los elementos verticalmente en
+        orden invertido
+      </li>
+    </ul>
+
+    <h4><em>flex-wrap</em></h4>
     <p>
       Para permitir que se creen filas o columnas si los elementos ya no caben
       en el contenedor
     </p>
-    <p>flex-nowrap: no dejan que los elementos se wrap (defecto)</p>
-    <p>flex-wrap: deja que los elementos se wrap</p>
-    <h3>justify-content</h3>
+    <ul>
+      <li>
+        <code>flex-nowrap</code>: No deja que los elementos se wrap (defecto)
+      </li>
+      <li><code>flex-wrap</code>: Deja que los elementos se wrap</li>
+      <li>
+        <code>flex-wrap-reverse</code>: Deja que los elementos se wrap en orden
+        invertido
+      </li>
+    </ul>
+
+    <h4><em>justify-content</em></h4>
     <p>Para alineación en el eje principal:</p>
-    <p>justify-start: Alinea al inicio</p>
-    <p>justify-center: Centra los elementos</p>
-    <p>justify-end: Alinea al final</p>
-    <p>justify-between: Distribuye el espacio entre los elementos</p>
-    <p>justify-around: Distribuye el espacio alrededor de los elementos</p>
-    <p>
-      justify-evenly: Distribuye el espacio de manera que haya el mismo espacio
-      entre cada elemento
-    </p>
-    <p></p>
-    <h3>align-items</h3>
+    <ul>
+      <li><code>justify-start</code>: Alinea al inicio</li>
+      <li><code>justify-center</code>: Centra los elementos</li>
+      <li><code>justify-end</code>: Alinea al final</li>
+      <li>
+        <code>justify-between</code>: Distribuye el espacio entre los elementos
+      </li>
+      <li>
+        <code>justify-around</code>: Distribuye el espacio alrededor de los
+        elementos
+      </li>
+      <li>
+        <code>justify-evenly</code>: Distribuye el espacio de manera que haya el
+        mismo espacio entre cada elemento
+      </li>
+    </ul>
+
+    <h4><em>align-items</em></h4>
     <p>Para alineación en el eje cruzado:</p>
-    <p>items-start: Alinea al inicio</p>
-    <p>items-center: Centra los elementos</p>
-    <p>items-end: Alinea al final</p>
-    <p>items-baseline: Alinea según la línea base del texto</p>
-    <p>
-      items-baseline-last: alinea seguna la ultima linea de texto de todos los
-      items
-    </p>
-    <p>
-      items-stretch: Estira los elementos para ocupar todo el espacio disponible
-    </p>
-    <p></p>
-    <h3>gap</h3>
+    <ul>
+      <li><code>items-start</code>: Alinea al inicio</li>
+      <li><code>items-center</code>: Centra los elementos</li>
+      <li><code>items-end</code>: Alinea al final</li>
+      <li><code>items-baseline</code>: Alinea según la línea base del texto</li>
+      <li>
+        <code>items-baseline-last</code>: Alinea según la última línea de texto
+        de todos los items
+      </li>
+      <li>
+        <code>items-stretch</code>: Estira los elementos para ocupar todo el
+        espacio disponible
+      </li>
+    </ul>
+
+    <h4><em>gap</em></h4>
     <p>agrega espacio entre los items/hijos:</p>
-    <p>gap-0: no agrega espacio (valor por defecto)</p>
-    <p>gap-1: agrega espacio de 2 pixeles</p>
-    <p>gap-2: agrega espacio de 4 pixeles</p>
-    <p>gap-3: agrega espacio de 8 pixeles</p>
-    <p>Y asi sucesivamente hasta llegar a gap-32</p>
-    <h3>propiedad para los hijos</h3>
-    <h3>flex-grow</h3>
+    <ul>
+      <li><code>gap-0</code>: No agrega espacio (valor por defecto)</li>
+      <li><code>gap-1</code>: Agrega espacio de 4 pixeles</li>
+      <li><code>gap-2</code>: Agrega espacio de 8 pixeles</li>
+      <li><code>gap-3</code>: Agrega espacio de 12 pixeles</li>
+    </ul>
+    <p>Y así sucesivamente hasta llegar a <code>gap-32</code></p>
+
+    <h3>Propiedad para los hijos</h3>
+    <h4><em>flex-grow</em></h4>
     <p>
-      podemos definir que tanto tamaño va a ocupar un elemento, por defecto, los
+      Podemos definir que tanto tamaño va a ocupar un elemento, por defecto, los
       elementos ocupan el tamaño del contenido.
     </p>
-    <p>
-      flex-none: Hace que el elemento mantenga su ancho natural (valor por
-      defecto)
-    </p>
-    <p>flex-1: Hace que los elementos se agranden</p>
     <ul>
-      <li>flex-2: hace que los elementos se agranden más que el 1</li>
+      <li>
+        <code>flex-none</code>: Hace que el elemento mantenga su ancho natural
+        (valor por defecto)
+      </li>
+      <li><code>flex-1</code>: Hace que los elementos se agranden</li>
+      <li>
+        <code>flex-2</code>: Hace que los elementos se agranden más que el 1
+      </li>
     </ul>
-    <p></p>
-    <h3>Justify-self</h3>
+
+    <h4><em>justify-self</em></h4>
     <p>
       Utilidades para controlar cómo se alinea un elemento de cuadrícula
       individual a lo largo de su eje principal, estas propiedades solo afectan
       a ese hijo mientras que las demas se mantienen igual
     </p>
-    <p>
-      Justify-self-start: Hace que el contenido del item se coloque a la
-      izquierda del contenedor hijo
-    </p>
-    <p>
-      Jusfify-self-center: Hace que el contenido del item se coloque en el medio
-      del contenedor hijo
-    </p>
-    <p>
-      Justify-self-end: Hace que el contenido del item se coloque en el final
-      del contenedor hijo
-    </p>
+    <ul>
+      <li>
+        <code>justify-self-start</code>: Hace que el contenido del item se
+        coloque a la izquierda del contenedor hijo
+      </li>
+      <li>
+        <code>justify-self-center</code>: Hace que el contenido del item se
+        coloque en el medio del contenedor hijo
+      </li>
+      <li>
+        <code>justify-self-end</code>: Hace que el contenido del item se coloque
+        en el final del contenedor hijo
+      </li>
+    </ul>
+
     <h3>Align-self</h3>
     <p>
       Utilidades para controlar cómo se alinea un elemento de cuadrícula
       individual a lo largo de su eje secundario, estas propiedades solo afectan
       a ese hijo mientras que las demas se mantienen igual
     </p>
-    <p>
-      self-start: Hace que el contenido del item se coloque a la izquierda del
-      contenedor hijo
-    </p>
-    <p>
-      self-center: Hace que el contenido del item se coloque en el medio del
-      contenedor hijo
-    </p>
-    <p>
-      self-end: Hace que el contenido del item se coloque en el final del
-      contenedor hijo
-    </p>
-    <p>
-      self-baseline: alinea al elemento tal que su baseline se alinea al
-      baseline del contenedor
-    </p>
-    <p>
-      self-baseline-last: alinea al elemento tal que su baseline se alinea al
-      ultimo baseline del contenedor
-    </p>
-    <p></p>
-    <p></p>
+
+    <ul>
+      <li>
+        <code>self-start</code>: Hace que el contenido del item se coloque a la
+        izquierda del contenedor hijo
+      </li>
+      <li>
+        <code>self-center</code>: Hace que el contenido del item se coloque en
+        el medio del contenedor hijo
+      </li>
+      <li>
+        <code>self-end</code>: Hace que el contenido del item se coloque en el
+        final del contenedor hijo
+      </li>
+      <li>
+        <code>self-baseline</code>: alinea al elemento tal que su baseline se
+        alinea al baseline del contenedor
+      </li>
+      <li>
+        <code>self-baseline-last</code>: alinea al elemento tal que su baseline
+        se alinea al ultimo baseline del contenedor
+      </li>
+    </ul>
+
     <h2>Grid</h2>
     <p>
       Para colocar la propiedad de display flex al contenedor se usa la clase
