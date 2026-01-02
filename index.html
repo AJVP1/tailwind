@@ -9,6 +9,7 @@
     <h1>Tailwind</h1>
 
     <h2>Consideraciones</h2>
+    <hr />
     <p>
       Tailwind usa Preflight, Preflight es un conjunto de estilos base para
       proyectos de Tailwind que están diseñados para suavizar las
@@ -19,67 +20,67 @@
 
     <h3>Elimina margenes</h3>
     <p>Se elimina todos los margenes y paddings de los elementos</p>
-    <pre><code>*,::after,::before,::backdrop,::file-selector-button {</code></pre>
-    <p>margin: 0;</p>
-    <p>padding: 0;</p>
-    <pre><code>}</code></pre>
+    <pre><code>*,::after,::before,::backdrop,::file-selector-button {
+  margin: 0;
+  padding: 0;
+}</code></pre>
     <h3>Reestablece estilos de borde</h3>
     <p>
       Hace que los bordes de los elementos sean igual a la cantidad de contenido
       que haya dentro
     </p>
-    <pre><code>*,::after,::before,::backdrop,::file-selector-button {</code></pre>
-    <p>box-sizing: border-box;</p>
-    <p>border: 0 solid;</p>
-    <pre><code>}</code></pre>
+    <pre><code>*,::after,::before,::backdrop,::file-selector-button {
+  box-sizing: border-box;
+  border: 0 solid;
+}</code></pre>
     <h3>Los encabezados no tienen estilos</h3>
     <p>
       Elimina los estilos de encabezados, por lo tanto, si queremos los estilos
       de los encabezados, tenemos que crearlos nosotros mismos
     </p>
-    <pre><code>h1,h2,h3,h4,h5,h6 {</code></pre>
-    <p>font-size: inherit;</p>
-    <p>font-weight: inherit;</p>
-    <pre><code>}</code></pre>
+    <pre><code>h1,h2,h3,h4,h5,h6 {
+  font-size: inherit;
+  font-weight: inherit;
+}</code></pre>
     <h3>Las listas no tienen estilos</h3>
     <p>
       Las listas ordenadas y desordenadas no tienen estilo de forma
       predeterminada, sin viñetas ni números:
     </p>
-    <pre><code>ol,ul,menu {</code></pre>
-    <p>list-style: none;</p>
-    <pre><code>}</code></pre>
+    <pre><code>ol,ul,menu {
+  list-style: none;
+}</code></pre>
     <p>
       Si desea aplicar estilo a una lista, puede hacerlo utilizando las
       utilidades list-style-type y list-style-position:
     </p>
     <pre><code>&lt;ul class=&quot;list-inside list-disc&quot;&gt;  
-&lt;li&gt;One&lt;/li&gt;  
-&lt;li&gt;Two&lt;/li&gt;  
-&lt;li&gt;Three&lt;/li&gt;
+  &lt;li&gt;One&lt;/li&gt;  
+  &lt;li&gt;Two&lt;/li&gt;  
+  &lt;li&gt;Three&lt;/li&gt;
 &lt;/ul&gt;</code></pre>
     <p>Las imágenes son de nivel de bloque</p>
     <p>
       Esto ayuda a evitar problemas de alineación inesperados con los que a
       menudo se encuentra utilizando el valor predeterminado del navegador 
     </p>
-    <pre><code>img,svg,video,canvas,audio,iframe,embed,object {</code></pre>
-    <p>display: block;</p>
-    <p>vertical-align: middle;</p>
-    <pre><code>}</code></pre>
+    <pre><code>img,svg,video,canvas,audio,iframe,embed,object {
+  display: block;
+  vertical-align: middle;
+}</code></pre>
     <h3>Las imágenes y videos estan ajustados</h3>
     <p>
       Las imágenes y los vídeos se restringen al ancho principal de forma que se
       conserve su relación de aspecto intrínseca:
     </p>
-    <pre><code>img,video {</code></pre>
-    <p>max-width: 100%;</p>
-    <p>height: auto;</p>
-    <pre><code>}</code></pre>
-    <p></p>
-    <p></p>
+    <pre><code>img,video {
+  max-width: 100%;
+  height: auto;
+}</code></pre>
+
     <h2>Fundamentos</h2>
-    <p>¿Qué es Tailwind?</p>
+    <hr />
+    <h3>¿Qué es Tailwind?</h3>
     <p>
       Tailwind es un framework de CSS que nos permite aplicar estilos de clases
       a nuestros elementos de HTML, ofreciendo asi una mayor velocidad para la
@@ -88,157 +89,238 @@
       otra manera los conocimientos que ya tenemos de CSS, por esto es
       importante saber a fondo CSS para empezar a trabajar con Tailwind.
     </p>
+
     <h2>Configuración</h2>
+    <hr />
     <p>
       Para configurar Tailwind en nuestro proyecto, vamos a necesitar de node,
-      un editor de codigo (Vscode), hacer una de la terminal y la extension de
+      un editor de codigo (Vscode), hacer uso de la terminal y la extension de
       live server en Vscode.
     </p>
     <p>Pasos:</p>
+
+    <h3>Creacion de la estructura del proyecto</h3>
+
     <ol>
-      <li>Creacion de la estructura del proyecto</li>
+      <li>Crear la carpeta del proyecto</li>
+      <li>
+        Inicializar el proyecto de Node.js con el comando npm init -y en la
+        terminal, este comando crea un archivo package.json con una
+        configuración por defecto que podremos modificar más adelante según
+        nuestras necesidades.
+      </li>
     </ol>
-    <h3>Crear la carpeta del proyecto</h3>
-    <p>
-      Inicializar el proyecto de Node.js con el comando npm init -y en la
-      terminal, este comando crea un archivo package.json con una configuración
-      por defecto que podremos modificar más adelante según nuestras
-      necesidades.
-    </p>
+
     <h3>Instalacion de tailwindcss</h3>
     <p>
       Una vez inicializado nuestro proyecto, procedemos a instalar Tailwind CSS
-      como una dependencia de desarrollo, ejecutamos npm install -D
-      tailwindcss@3. El flag -D (o --save-dev) indica que Tailwind CSS solo se
-      utilizará en tiempo de desarrollo, no en producción. Esto es importante
-      porque en producción solo necesitaremos el CSS compilado, no todas las
-      dependencias.
+      como una dependencia de desarrollo, ejecutamos
+      <code>npm install -D tailwindcss@3</code>. El flag -D (o --save-dev)
+      indica que Tailwind CSS solo se utilizará en tiempo de desarrollo, no en
+      producción. Esto es importante porque en producción solo necesitaremos el
+      CSS compilado, no todas las dependencias.
     </p>
+
     <h3>Generacion del archivo de configuracion</h3>
     <p>
       Tailwind CSS se caracteriza por ser altamente configurable. Para generar
-      el archivo de configuración inicial, ejecutamos npx tailwindcss init.
+      el archivo de configuración inicial, ejecutamos
+      <code>npx tailwindcss init</code>.
     </p>
     <p>
-      Este comando crea un archivo tailwind.config.js en la raíz de nuestro
+      Este comando crea un archivo tailwind.config.js en la raíz de nuestro
       proyecto. Inicialmente, este archivo está prácticamente vacío, pero será
       fundamental cuando queramos personalizar Tailwind según nuestras
       necesidades.
     </p>
-    <p>Creacion del archivo principal de tailwind en nuestro proyecto</p>
+
+    <h3>Creacion del archivo principal de tailwind en nuestro proyecto</h3>
     <p>
-      Debemos crear un archivo llamado tailwind.css en la raíz del proyecto que
+      Debemos crear un archivo llamado tailwind.css en la raíz del proyecto que
       contendrá las directivas de importación de Tailwind:
     </p>
-    <pre><code>@import ‘tailwindcss/base’,
-@import ‘tailwindcss/components’,
-@import ‘tailwindcss/utilities’,</code></pre>
-    <h3>Estas importan</h3>
-    <p>Base: estilos base y reset de CSS</p>
-    <p>Components: componentes predefinidos de tailwind</p>
-    <p>Utilities: las clases de utilidad que son el nucleo de tailwind</p>
+    <pre><code>@import 'tailwindcss/base',
+@import 'tailwindcss/components',
+@import 'tailwindcss/utilities',</code></pre>
+    <p>Estas importan</p>
+    <ul>
+      <li>Base: estilos base y reset de CSS</li>
+      <li>Components: componentes predefinidos de tailwind</li>
+      <li>Utilities: las clases de utilidad que son el nucleo de tailwind</li>
+    </ul>
+
     <h3>Configuracion del archivo html</h3>
     <p>
-      En nuestro archivo index.html, debemos eliminar cualquier referencia al
+      En nuestro archivo index.html, debemos eliminar cualquier referencia al
       CDN de Tailwind (si la teníamos) y agregar un enlace al archivo CSS que
       generaremos:
     </p>
-    <pre><code>&lt;link href = ‘styles.css’ rel = ‘stylesheet’ /&gt;</code></pre>
+    <pre><code>&lt;link href = 'styles.css' rel = 'stylesheet' /&gt;</code></pre>
     <p>
-      Este archivo styles.css será el resultado de la compilación de nuestro
-      archivo tailwind.css.
+      Este archivo styles.css será el resultado de la compilación de nuestro
+      archivo tailwind.css.
     </p>
+
     <h3>Configuracion del proceso de compilacion</h3>
     <p>
-      Para compilar nuestro CSS, necesitamos agregar un script en
-      nuestro package.json:
+      Para compilar nuestro CSS, necesitamos agregar un script en nuestro
+      package.json:
     </p>
-    <pre><code>“scripts”: {</code></pre>
-    <p>build-tailwind”: “npx tailwindcss -i tailwind.css -o styles.css”</p>
-    <pre><code>} </code></pre>
+    <pre><code>"scripts": {
+  "build-tailwind": "npx tailwindcss -i tailwind.css -o styles.css"
+}</code></pre>
     <p>
-      Este script toma nuestro archivo tailwind.css, procesa todas las
-      directivas y clases utilizadas, y genera un archivo styles.css optimizado
+      Este script toma nuestro archivo tailwind.css, procesa todas las
+      directivas y clases utilizadas, y genera un archivo styles.css optimizado
       que solo incluye el CSS necesario para nuestro proyecto.
     </p>
     <h3>Compilacion del CSS</h3>
     <p>Ejecutamos el script que acabamos de crear:</p>
     <pre><code>npm run build-tailwind </code></pre>
     <p>
-      Este comando procesará nuestro archivo tailwind.css y generará el
-      archivo styles.css con todo el CSS necesario para nuestro proyecto.
+      Este comando procesará nuestro archivo tailwind.css y generará el archivo
+      styles.css con todo el CSS necesario para nuestro proyecto.
     </p>
-    <p>Automatizacion de cambios con TailwindCSS y Live Server</p>
+
+    <h3>Automatizacion de cambios con TailwindCSS y Live Server</h3>
     <p>
       Para que tailwind escuche los cambios que se le hacen al archivo html
       corremos el comando
     </p>
-    <pre><code>npx tailwindcss -i tailwind.css -o styles.css -–watch</code></pre>
+    <pre><code>npx tailwindcss -i tailwind.css -o styles.css --watch</code></pre>
     <p>Con este comando, Tailwind:</p>
-    <p>Monitorea los archivos especificados en la configuración.</p>
-    <p>
-      Detecta cuando se guardan cambios que incluyen nuevas clases de utilidad.
-    </p>
-    <p>
-      Procesa automáticamente esas clases y las agrega al archivo CSS de salida.
-    </p>
-    <p></p>
+
+    <ul>
+      <li>Monitorea los archivos especificados en la configuración.</li>
+      <li>
+        Detecta cuando se guardan cambios que incluyen nuevas clases de
+        utilidad.
+      </li>
+      <li>
+        Procesa automáticamente esas clases y las agrega al archivo CSS de
+        salida.
+      </li>
+    </ul>
+
     <h2>Pseudo clases</h2>
-    <h3>Pseudo clases de Estado</h3>
-    <h3>Apuntan al estado actual del elemento</h3>
+    <hr />
+
     <h3>pseudo-clases para de interaccion general</h3>
-    <p>
-      hover: Cuando el cursor está sobre el elemento, ejemplo, hover:bg-blue-500
-    </p>
-    <p>
-      active: Cuando se le da click al elemento, ejemplo, active:bg-blue-500
-    </p>
-    <p>focus: Cuando el elemento está enfocado, ejemplo, focus:bg-blue-500</p>
-    <p>
-      focus-within: se aplica al contenedor cuando un elemento dentro del
-      contenedor esta focus, ejemplo, focus-within: bg-blue-500
-    </p>
-    <p>Pseudo-clases para enlaces &lt;a&gt;</p>
-    <p>link: Enlaces no visitados, ejemplo, link:bg-blue-500</p>
-    <p>visited: Enlaces ya visitados, ejemplo, visited:bg-blue-500</p>
-    <p>
-      hover: Cuando el cursor está sobre el elemento, ejemplo, hover:bg-blue-500
-    </p>
-    <p>
-      active: Cuando se le da click al elemento, ejemplo, active:bg-blue-500
-    </p>
-    <p>focus: Cuando el elemento está enfocado, ejemplo, focus:bg-blue-500</p>
+
+    <ul>
+      <li>
+        hover: Cuando el cursor está sobre el elemento, ejemplo,
+        <code>hover:bg-blue-500</code>
+      </li>
+      <li>
+        focus: Cuando el elemento está enfocado, ejemplo,
+        <code>focus:bg-blue-500</code>
+      </li>
+      <li>
+        active: Cuando se le da click al elemento, ejemplo,
+        <code>active:bg-blue-500</code>
+      </li>
+      <li>
+        focus: Cuando el elemento está enfocado, ejemplo,
+        <code>focus:bg-blue-500</code>
+      </li>
+      <li>
+        focus-within: se aplica al contenedor cuando un elemento dentro del
+        contenedor esta focus, ejemplo, <code>focus-within:bg-blue-500</code>
+      </li>
+    </ul>
+
+    <h3>Pseudo-clases para enlaces</h3>
+
+    <ul>
+      <li>
+        link: Enlaces no visitados, ejemplo, <code>link:bg-blue-500</code>
+      </li>
+      <li>
+        visited: Enlaces ya visitados, ejemplo, <code>visited:bg-blue-500</code>
+      </li>
+      <li>
+        visited: Enlaces ya visitados, ejemplo, <code>visited:bg-blue-500</code>
+      </li>
+      <li>
+        hover: Cuando el cursor está sobre el elemento, ejemplo,
+        <code>hover:bg-blue-500</code>
+      </li>
+      <li>
+        active: Cuando se le da click al elemento, ejemplo,
+        <code>active:bg-blue-500</code>
+      </li>
+      <li>
+        focus: Cuando el elemento está enfocado, ejemplo,
+        <code>focus:bg-blue-500</code>
+      </li>
+    </ul>
+
     <h3>pseudo-clases para formularios</h3>
-    <p>
-      checked: Inputs marcados (checkbox, radio), ejemplo, checked:bg-blue-500
-    </p>
-    <p>disabled: Elementos deshabilitados, ejemplo, disabled:bg-blue-500</p>
-    <p>enabled: Elementos habilitados, ejemplo, enabled:bg-blue-500</p>
-    <p>optional: campo no obligatorio, ejemplo, optional:bg-blue-500</p>
-    <p>
-      required: Campo marcado como obligatorio, ejemplo, required:bg-blue-500
-    </p>
-    <p>valid: campo valido, ejemplo, valid:bg-blue-500</p>
-    <p>invalid: campo invalido, ejemplo, invalid:bg-blue-500</p>
-    <p>
-      read-only: Según si el campo es editable, ejemplo, read-only:bg-blue-500
-    </p>
+
+    <ul>
+      <li>
+        checked: Inputs marcados (checkbox, radio), ejemplo,
+        <code>checked:bg-blue-500</code>
+      </li>
+      <li>
+        disabled: Elementos deshabilitados, ejemplo,
+        <code>disabled:bg-blue-500</code>
+      </li>
+      <li>
+        enabled: Elementos habilitados, ejemplo,
+        <code>enabled:bg-blue-500</code>
+      </li>
+      <li>
+        optional: campo no obligatorio, ejemplo,
+        <code>optional:bg-blue-500</code>
+      </li>
+      <li>
+        required: Campo marcado como obligatorio, ejemplo,
+        <code>required:bg-blue-500</code>
+      </li>
+      <li>valid: campo valido, ejemplo, <code>valid:bg-blue-500</code></li>
+      <li>
+        invalid: campo invalido, ejemplo, <code>invalid:bg-blue-500</code>
+      </li>
+      <li>
+        read-only: Según si el campo es editable, ejemplo,
+        <code>read-only:bg-blue-500</code>
+      </li>
+    </ul>
+
     <h3>pseudo-clases estructurales</h3>
-    <p>first-chid: primer hijo del padre, ejemplo, first:bg-blue-500</p>
-    <p>last-child: ultimo hijo del padre, ejemplo, last:bg-blue-500</p>
-    <p>nth-child(n): hijo n-esimo, ejemplo, nth-n:bg-blue-500</p>
-    <p>only-child: hijo unico, ejemplo, only:bg-blue-500</p>
-    <p>
-      required: Campo marcado como obligatorio, ejemplo, required:bg-blue-500
-    </p>
-    <p>valid: campo valido, ejemplo, valid:bg-blue-500</p>
-    <p>invalid: campo invalido, ejemplo, invalid:bg-blue-500</p>
-    <p>
-      read-only: Según si el campo es editable, ejemplo, read-only:bg-blue-500
-    </p>
-    <p></p>
-    <p></p>
+
+    <ul>
+      <li>
+        first-child: primer hijo del padre, ejemplo,
+        <code>first:bg-blue-500</code>
+      </li>
+      <li>
+        last-child: ultimo hijo del padre, ejemplo,
+        <code>last:bg-blue-500</code>
+      </li>
+      <li>
+        nth-child(n): hijo n-esimo, ejemplo, <code>nth-n:bg-blue-500</code>
+      </li>
+      <li>only-child: hijo unico, ejemplo, <code>only:bg-blue-500</code></li>
+      <li>
+        required: Campo marcado como obligatorio, ejemplo,
+        <code>required:bg-blue-500</code>
+      </li>
+      <li>valid: campo valido, ejemplo, <code>valid:bg-blue-500</code></li>
+      <li>
+        invalid: campo invalido, ejemplo, <code>invalid:bg-blue-500</code>
+      </li>
+      <li>
+        read-only: Según si el campo es editable, ejemplo,
+        <code>read-only:bg-blue-500</code>
+      </li>
+    </ul>
+
     <h2>Pseudo Elementos</h2>
+    <hr />
+
     <h3>Placeholder</h3>
     <p>Podemos modificar como se ve texto de un placeholder, por ejemplo</p>
     <p></p>
