@@ -1199,10 +1199,156 @@
 
     <h2>Grid</h2>
     <p>
-      Para colocar la propiedad de display flex al contenedor se usa la clase
-      grid
+      Para colocar la propiedad de display grid al contenedor se usa la clase
+      <code>grid</code>
     </p>
-    <p>Propiedades del contenedor/padre</p>
-    <p></p>
+    <h3>Propiedades del contenedor/padre</h3>
+    <h4><em>grid-template-columns</em></h4>
+    <p>Para definir el número de columnas en nuestro grid:</p>
+    <ul>
+      <li><code>grid-cols-1</code>: 1 columna</li>
+      <li><code>grid-cols-2</code>: 2 columnas</li>
+      <li><code>grid-cols-3</code>: 3 columnas</li>
+      <li><code>grid-cols-4</code>: 4 columnas</li>
+    </ul>
+    <p>Por ejemplo:</p>
+    <pre><code>&lt;div class=&quot;grid grid-cols-3 gap-4&quot;&gt;
+  &lt;div class=&quot;bg-blue-500 p-4&quot;&gt;Elemento 1&lt;/div&gt;
+  &lt;div class=&quot;bg-green-500 p-4&quot;&gt;Elemento 2&lt;/div&gt;
+  &lt;div class=&quot;bg-red-500 p-4&quot;&gt;Elemento 3&lt;/div&gt;
+&lt;/div&gt;</code></pre>
+    <h4><em>grid-template-rows</em></h4>
+    <p>Para definir el número de filas en nuestro grid:</p>
+    <ul>
+      <li><code>grid-rows-1</code>: 1 fila</li>
+      <li><code>grid-rows-2</code>: 2 filas</li>
+      <li><code>grid-rows-3</code>: 3 filas</li>
+      <li><code>grid-rows-4</code>: 4 filas</li>
+    </ul>
+    <h4><em>Flujo automatico</em></h4>
+    <p>
+      Podemos controlar cómo se colocan los elementos en el grid cuando no se
+      especifica una posición concreta:
+    </p>
+    <ul>
+      <li>
+        <code>grid-flow-row</code>: Coloca los elementos en filas (valor por
+        defecto)
+      </li>
+      <li><code>grid-flow-col</code>: Coloca los elementos en columnas</li>
+      <li><code>grid-flow-dense</code>: Rellena los huecos disponibles</li>
+    </ul>
+    <h4><em>Tamaño automatico de filas y columnas</em></h4>
+    <p>
+      Podemos definir el tamaño de las filas y columnas para que se ajusten al
+      contenido o al espacio disponible:
+    </p>
+    <ul>
+      <li>
+        <code>auto-rows-auto</code>: Filas con tamaño automático (valor por
+        defecto)
+      </li>
+      <li><code>auto-rows-min</code>: Filas con tamaño mínimo</li>
+      <li><code>auto-rows-max</code>: Filas con tamaño máximo</li>
+      <li><code>auto-rows-fr</code>: Filas que ocupan el espacio disponible</li>
+      <li>
+        <code>auto-cols-auto</code>: Columnas con tamaño automático (valor por
+        defecto)
+      </li>
+      <li><code>auto-cols-min</code>: Columnas con tamaño mínimo</li>
+      <li><code>auto-cols-max</code>: Columnas con tamaño máximo</li>
+      <li>
+        <code>auto-cols-fr</code>: Columnas que ocupan el espacio disponible
+      </li>
+    </ul>
+    <h4><em>gap</em></h4>
+    <p>agrega espacio entre los items/hijos:</p>
+    <ul>
+      <li><code>gap-0</code>: No agrega espacio (valor por defecto)</li>
+      <li><code>gap-1</code>: Agrega espacio de 4 pixeles</li>
+      <li><code>gap-2</code>: Agrega espacio de 8 pixeles</li>
+      <li><code>gap-3</code>: Agrega espacio de 12 pixeles</li>
+    </ul>
+    <p>Y así sucesivamente hasta llegar a <code>gap-32</code></p>
+    <p>
+      También podemos tener <code>gap-x-4</code> y <code>gap-y-2</code> para
+      controlar el espacio horizontal y vertical respectivamente.
+    </p>
+    <h4><em>justify-items (eje vertical)</em></h4>
+    <p>Para alinear los items en el eje principal:</p>
+    <ul>
+      <li>
+        <code>justify-items-auto</code>: Alineación automática (valor por
+        defecto)
+      </li>
+      <li><code>justify-items-start</code>: Alinea al inicio</li>
+      <li><code>justify-items-center</code>: Centra los elementos</li>
+      <li><code>justify-items-end</code>: Alinea al final</li>
+    </ul>
+    <h4><em>align-items (eje horizontal)</em></h4>
+    <p>Para alinear los items en el eje cruzado:</p>
+    <ul>
+      <li>
+        <code>items-auto</code>: Alineación automática (valor por defecto)
+      </li>
+      <li><code>items-start</code>: Alinea al inicio</li>
+      <li><code>items-center</code>: Centra los elementos</li>
+      <li><code>items-end</code>: Alinea al final</li>
+      <li>
+        <code>items-stretch</code>: Estira los elementos para llenar el
+        contenedor
+      </li>
+      <li><code>items-baseline</code>: Alinea los elementos a la línea base</li>
+    </ul>
+
+    <h3>Propiedades para los hijos</h3>
+    <h4><em>justify-self</em></h4>
+    <p>
+      Utilidades para controlar cómo se alinea un elemento de cuadrícula
+      individual a lo largo de su eje principal, estas propiedades solo afectan
+      a ese hijo mientras que las demas se mantienen igual
+    </p>
+    <ul>
+      <li>
+        <code>justify-self-start</code>: Hace que el contenido del item se
+        coloque a la izquierda del contenedor hijo
+      </li>
+      <li>
+        <code>justify-self-center</code>: Hace que el contenido del item se
+        coloque en el medio del contenedor hijo
+      </li>
+      <li>
+        <code>justify-self-end</code>: Hace que el contenido del item se coloque
+        en el final del contenedor hijo
+      </li>
+    </ul>
+    <h4><em>align-self</em></h4>
+    <p>
+      Utilidades para controlar cómo se alinea un elemento de cuadrícula
+      individual a lo largo de su eje secundario, estas propiedades solo afectan
+      a ese hijo mientras que las demas se mantienen igual
+    </p>
+    <ul>
+      <li>
+        <code>self-start</code>: Hace que el contenido del item se coloque a la
+        izquierda del contenedor hijo
+      </li>
+      <li>
+        <code>self-center</code>: Hace que el contenido del item se coloque en
+        el medio del contenedor hijo
+      </li>
+      <li>
+        <code>self-end</code>: Hace que el contenido del item se coloque en el
+        final del contenedor hijo
+      </li>
+      <li>
+        <code>self-baseline</code>: alinea al elemento tal que su baseline se
+        alinea al baseline del contenedor
+      </li>
+      <li>
+        <code>self-baseline-last</code>: alinea al elemento tal que su baseline
+        se alinea al ultimo baseline del contenedor
+      </li>
+    </ul>
   </body>
 </html>
