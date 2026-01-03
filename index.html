@@ -319,6 +319,10 @@
         <code>nth-[n]</code>: hijo n-esimo, ejemplo,
         <code>nth-n:bg-blue-500</code>
       </li>
+      <li>
+        <code>peer-checked</code>: cuando un elemento hermano está seleccionado,
+        ejemplo, <code>peer-checked:bg-blue-500</code>
+      </li>
     </ul>
 
     <h2>Pseudo Elementos</h2>
@@ -777,6 +781,151 @@
       indicar que hay más texto.
     </p>
 
+    <h2>Imagenes</h2>
+    <hr />
+    <h3>Redimensionar imagenes</h3>
+    <p>
+      Podemos redimensionar imagenes usando las clases <code>object-</code> para
+      definir como se comporta la imagen dentro de su contenedor, por ejemplo:
+    </p>
+    <ul>
+      <li><code>object-contain</code>: La imagen se ajusta al contenedor</li>
+      <li><code>object-cover</code>: La imagen cubre todo el contenedor</li>
+      <li>
+        <code>object-fill</code>: La imagen se estira para llenar el contenedor
+      </li>
+      <li><code>object-none</code>: La imagen mantiene su tamaño original</li>
+      <li>
+        <code>object-scale-down</code>: La imagen se escala hacia abajo para
+        ajustarse al contenedor
+      </li>
+    </ul>
+    <p>
+      Además, podemos alinear la imagen dentro de su contenedor usando las
+      clases:
+    </p>
+    <ul>
+      <li><code>object-top</code>: Alinea la imagen en la parte superior</li>
+      <li><code>object-bottom</code>: Alinea la imagen en la parte inferior</li>
+      <li><code>object-center</code>: Centra la imagen</li>
+      <li><code>object-left</code>: Alinea la imagen a la izquierda</li>
+      <li><code>object-right</code>: Alinea la imagen a la derecha</li>
+    </ul>
+    <p>
+      Además, podemos controlar el tamaño de la imagen usando clases como
+      <code>w-32</code> para establecer el ancho o <code>h-32</code> para la
+      altura.
+    </p>
+    <p>
+      Como también podemos hacer flotar la imagen dentro del texto usando clases
+      como <code>float-left</code> o <code>float-right</code>.
+    </p>
+
+    <h2>Background</h2>
+    <hr />
+    <h3>Propiedades para background</h3>
+    <p>Las principales propiedades para el background son:</p>
+    <ul>
+      <li><code>bg-cover</code>: El background cubre todo el contenedor</li>
+      <li><code>bg-contain</code>: El background se ajusta al contenedor</li>
+      <li><code>bg-center</code>: El background está centrado</li>
+      <li>
+        <code>bg-top</code>: El background está alineado en la parte superior
+      </li>
+      <li>
+        <code>bg-bottom</code>: El background está alineado en la parte inferior
+      </li>
+      <li><code>bg-left</code>: El background está alineado a la izquierda</li>
+      <li><code>bg-right</code>: El background está alineado a la derecha</li>
+      <li><code>bg-no-repeat</code>: El background no se repite</li>
+      <li><code>bg-repeat</code>: El background se repite</li>
+      <li><code>bg-repeat-x</code>: El background se repite horizontalmente</li>
+      <li><code>bg-repeat-y</code>: El background se repite verticalmente</li>
+      <li><code>bg-fixed</code>: El background es fijo al hacer scroll</li>
+      <li><code>bg-local</code>: El background se desplaza con el contenido</li>
+      <li><code>bg-scroll</code>: El background se desplaza con el scroll</li>
+    </ul>
+
+    <h3>Colores de fondo</h3>
+    <p>Podemos colocarle colores de fondo a nuestros elementos como:</p>
+    <ul>
+      <li><code>bg-red-500</code>: fondo rojo</li>
+      <li><code>bg-blue-500</code>: fondo azul</li>
+      <li><code>bg-green-500</code>: fondo verde</li>
+      <li><code>bg-yellow-500</code>: fondo amarillo</li>
+      <li><code>bg-purple-500</code>: fondo morado</li>
+    </ul>
+    <h3>Imágenes de fondo</h3>
+    <p>
+      Podemos agregar imágenes de fondo a nuestros elementos usando la clase
+      <code>bg-[url('ruta/de/la/imagen.jpg')]</code>, por ejemplo:
+    </p>
+    <pre><code>&lt;div class=&quot;bg-[url('https://example.com/imagen.jpg')] h-64 w-full bg-cover bg-center&quot;&gt; &lt;/div&gt;</code></pre>
+    <p>
+      En este ejemplo, hemos agregado una imagen de fondo a un contenedor div
+      con una altura de 16rem (h-64) y un ancho completo (w-full). La clase
+      <code>bg-cover</code> asegura que la imagen cubra todo el contenedor,
+      mientras que <code>bg-center</code> centra la imagen dentro del
+      contenedor.
+    </p>
+
+    <h2>Listas</h2>
+    <hr />
+    <h3>Tipos de listas</h3>
+    <p>Tailwind CSS ofrece varias clases para personalizar las listas:</p>
+    <ul>
+      <li><code>list-disc</code>: lista con viñetas (puntos)</li>
+      <li><code>list-decimal</code>: lista numerada</li>
+      <li><code>list-none</code>: sin viñetas ni numeración</li>
+    </ul>
+    <p>Por ejemplo:</p>
+    <pre><code>&lt;ul class=&quot;list-disc list-inside&quot;&gt;
+  &lt;li&gt;Elemento 1&lt;/li&gt;
+  &lt;li&gt;Elemento 2&lt;/li&gt;
+&lt;/ul&gt;</code></pre>
+    <p>
+      En este ejemplo, hemos creado una lista desordenada con viñetas que se
+      muestran dentro del contenedor de la lista gracias a la clase
+      <code>list-inside</code>.
+    </p>
+    <h3>Personalizar marcadores</h3>
+    <p>
+      Podemos personalizar aún más las listas utilizando clases adicionales:
+    </p>
+    <ul>
+      <li>
+        <code>list-inside</code>: coloca las viñetas o números dentro del
+        contenedor de la lista
+      </li>
+      <li>
+        <code>list-outside</code>: coloca las viñetas o números fuera del
+        contenedor de la lista
+      </li>
+    </ul>
+    <p>Por ejemplo:</p>
+    <pre><code>&lt;ol class=&quot;list-decimal list-outside&quot;&gt;
+  &lt;li&gt;Primer elemento&lt;/li&gt;
+  &lt;li&gt;Segundo elemento&lt;/li&gt;
+&lt;/ol&gt;</code></pre>
+    <p>
+      En este ejemplo, hemos creado una lista ordenada con números que se
+      muestran fuera del contenedor de la lista gracias a la clase
+      <code>list-outside</code>.
+    </p>
+    <h3>Marker</h3>
+    <p>
+      Podemos personalizar los marcadores de las listas utilizando la clase
+      <code>marker</code>. Por ejemplo, para cambiar el color de los marcadores:
+    </p>
+    <pre><code>&lt;ul class=&quot;list-disc marker:text-blue-500&quot;&gt;
+  &lt;li&gt;Elemento 1&lt;/li&gt;
+  &lt;li&gt;Elemento 2&lt;/li&gt;
+&lt;/ul&gt;</code></pre>
+    <p>
+      En este ejemplo, los marcadores de la lista serán de color azul gracias a
+      la clase <code>marker:text-blue-500</code>.
+    </p>
+
     <h2>Colores</h2>
     <hr />
     <h3>Donde se aplican</h3>
@@ -1010,6 +1159,38 @@
       nuestro contenido.
     </p>
 
+    <h2>Display</h2>
+    <hr />
+    <h3>Tipos de display</h3>
+    <p>
+      Tailwind CSS ofrece varias clases para controlar el display de los
+      elementos:
+    </p>
+    <ul>
+      <li><code>block</code>: Muestra el elemento como un bloque</li>
+      <li>
+        <code>inline-block</code>: Muestra el elemento como un bloque en línea
+      </li>
+      <li><code>inline</code>: Muestra el elemento en línea</li>
+      <li><code>flex</code>: Muestra el elemento como un contenedor flex</li>
+      <li>
+        <code>inline-flex</code>: Muestra el elemento como un contenedor flex en
+        línea
+      </li>
+      <li><code>grid</code>: Muestra el elemento como un contenedor grid</li>
+      <li>
+        <code>inline-grid</code>: Muestra el elemento como un contenedor grid en
+        línea
+      </li>
+      <li><code>hidden</code>: Oculta el elemento</li>
+    </ul>
+    <p>Por ejemplo:</p>
+    <pre><code>&lt;div class=&quot;flex&quot;&gt;
+  &lt;div class=&quot;block&quot;&gt;Elemento 1&lt;/div&gt;
+  &lt;div class=&quot;inline-block&quot;&gt;Elemento 2&lt;/div&gt;
+  &lt;div class=&quot;inline&quot;&gt;Elemento 3&lt;/div&gt;
+&lt;/div&gt;</code></pre>
+
     <h2>Flexbox</h2>
     <hr />
     <p>
@@ -1198,6 +1379,7 @@
     </ul>
 
     <h2>Grid</h2>
+    <hr />
     <p>
       Para colocar la propiedad de display grid al contenedor se usa la clase
       <code>grid</code>
@@ -1350,5 +1532,340 @@
         se alinea al ultimo baseline del contenedor
       </li>
     </ul>
+
+    <h2>Posicionamiento</h2>
+    <hr />
+    <p>
+      Tailwind CSS ofrece una variedad de clases de utilidad para controlar el
+      posicionamiento de los elementos en una página web. Estas clases nos
+      permiten definir cómo se colocan los elementos en relación con su
+      contenedor y otros elementos.
+    </p>
+    <h3>Propiedad position</h3>
+    <p>Para definir la propiedad position de un elemento, podemos usar:</p>
+    <ul>
+      <li><code>static</code>: Posicionamiento estático (valor por defecto)</li>
+      <li><code>relative</code>: Posicionamiento relativo al flujo normal</li>
+      <li>
+        <code>absolute</code>: Posicionamiento absoluto respecto al primer
+        contenedor posicionado
+      </li>
+      <li>
+        <code>fixed</code>: Posicionamiento fijo respecto a la ventana del
+        navegador
+      </li>
+      <li>
+        <code>sticky</code>: Posicionamiento pegajoso respecto al contenedor
+        padre
+      </li>
+    </ul>
+    <p>Por ejemplo:</p>
+    <pre><code>&lt;div class=&quot;relative&quot;&gt;
+  &lt;div class=&quot;absolute top-0 left-0&quot;&gt;Elemento posicionado&lt;/div&gt;
+&lt;/div&gt;</code></pre>
+    <h3>Propiedades top, right, bottom, left</h3>
+    <p>
+      Para mover un elemento desde su posición original, podemos usar las
+      siguientes clases:
+    </p>
+    <ul>
+      <li>
+        <code>top-0</code>, <code>right-0</code>, <code>bottom-0</code>,
+        <code>left-0</code>: Mueve el elemento a 0 unidades desde el borde
+        correspondiente
+      </li>
+      <li>
+        <code>top-1</code>, <code>right-1</code>, <code>bottom-1</code>,
+        <code>left-1</code>: Mueve el elemento a 0.25rem desde el borde
+        correspondiente
+      </li>
+      <li>
+        <code>top-2</code>, <code>right-2</code>, <code>bottom-2</code>,
+        <code>left-2</code>: Mueve el elemento a 0.5rem desde el borde
+        correspondiente
+      </li>
+      <li>
+        Y así sucesivamente hasta <code>top-96</code>, <code>right-96</code>,
+        <code>bottom-96</code>, <code>left-96</code>
+      </li>
+    </ul>
+    <p>
+      También podemos usar valores negativos para mover el elemento en la
+      dirección opuesta, por ejemplo: <code>-top-1</code>,
+      <code>-right-1</code>, <code>-bottom-1</code>, <code>-left-1</code>.
+    </p>
+
+    <h2>Z-index</h2>
+    <hr />
+    <p>
+      Para controlar el orden de apilamiento de los elementos, Tailwind CSS
+      proporciona clases de utilidad para la propiedad z-index:
+    </p>
+    <ul>
+      <li><code>z-0</code>: z-index: 0</li>
+      <li><code>z-10</code>: z-index: 10</li>
+      <li><code>z-20</code>: z-index: 20</li>
+      <li><code>z-30</code>: z-index: 30</li>
+      <li><code>z-40</code>: z-index: 40</li>
+      <li><code>z-50</code>: z-index: 50</li>
+      <li><code>z-auto</code>: z-index: auto</li>
+    </ul>
+    <p>
+      Estas clases nos permiten controlar qué elementos se superponen a otros en
+      la página.
+    </p>
+    <p>Por ejemplo:</p>
+    <pre><code>&lt;div class=&quot;relative&quot;&gt;
+  &lt;div class=&quot;absolute top-0 left-0 z-10&quot;&gt;Elemento superior&lt;/div&gt;
+  &lt;div class=&quot;absolute top-0 left-0 z-0&quot;&gt;Elemento inferior&lt;/div&gt;
+&lt;/div&gt;</code></pre>
+    <p>
+      En este ejemplo, el "Elemento superior" se mostrará por encima del
+      "Elemento inferior" debido a su mayor z-index.
+    </p>
+
+    <h2>Overflow y scroll</h2>
+    <hr />
+    <p>
+      Tailwind CSS proporciona clases de utilidad para controlar el
+      comportamiento del desbordamiento de contenido en los elementos. Estas
+      clases nos permiten definir cómo se maneja el contenido que excede el
+      tamaño del contenedor.
+    </p>
+    <h3>Propiedad overflow</h3>
+    <p>Para controlar el desbordamiento, podemos usar las siguientes clases:</p>
+    <ul>
+      <li>
+        <code>overflow-auto</code>: Agrega barras de desplazamiento si es
+        necesario
+      </li>
+      <li><code>overflow-hidden</code>: Oculta el contenido que desborda</li>
+      <li>
+        <code>overflow-visible</code>: Muestra todo el contenido, incluso si
+        desborda
+      </li>
+      <li>
+        <code>overflow-scroll</code>: Siempre agrega barras de desplazamiento
+      </li>
+    </ul>
+    <p>Por ejemplo:</p>
+    <pre><code>&lt;div class=&quot;w-32 h-32 overflow-auto&quot;&gt;
+  &lt;p&gt;Contenido muy largo que excede el tamaño del contenedor...&lt;/p&gt;
+&lt;/div&gt;</code></pre>
+    <h3>Propiedades overflow-x y overflow-y</h3>
+    <p>
+      También podemos controlar el desbordamiento en los ejes horizontal y
+      vertical por separado:
+    </p>
+    <ul>
+      <li>
+        <code>overflow-x-auto</code>: Agrega barra de desplazamiento horizontal
+        si es necesario
+      </li>
+      <li>
+        <code>overflow-y-auto</code>: Agrega barra de desplazamiento vertical si
+        es necesario
+      </li>
+      <li>
+        <code>overflow-x-hidden</code>: Oculta el contenido que desborda
+        horizontalmente
+      </li>
+      <li>
+        <code>overflow-y-hidden</code>: Oculta el contenido que desborda
+        verticalmente
+      </li>
+      <li>
+        <code>overflow-x-scroll</code>: Siempre agrega barra de desplazamiento
+        horizontal
+      </li>
+      <li>
+        <code>overflow-y-scroll</code>: Siempre agrega barra de desplazamiento
+        vertical
+      </li>
+    </ul>
+    <p>Por ejemplo:</p>
+    <pre><code>&lt;div class=&quot;w-32 h-32 overflow-y-auto&quot;&gt;
+  &lt;p&gt;Contenido muy largo que excede el tamaño del contenedor...&lt;/p&gt;
+&lt;/div&gt;</code></pre>
+    <p>
+      Estas clases nos permiten tener un control preciso sobre cómo se maneja el
+      contenido desbordado en nuestros diseños.
+    </p>
+    <h3>Propiedades de scroll</h3>
+    <p>
+      Tailwind CSS también ofrece clases para controlar el comportamiento del
+      scroll:
+    </p>
+    <ul>
+      <li>
+        <code>scroll-auto</code>: Comportamiento de desplazamiento automático
+        (valor por defecto)
+      </li>
+      <li><code>scroll-smooth</code>: Desplazamiento suave al hacer scroll</li>
+    </ul>
+    <p>Por ejemplo:</p>
+    <pre><code>&lt;div class=&quot;w-32 h-32 overflow-auto scroll-smooth&quot;&gt;
+  &lt;p&gt;Contenido muy largo que excede el tamaño del contenedor...&lt;/p&gt;
+&lt;/div&gt;</code></pre>
+    <p>
+      Estas clases nos permiten mejorar la experiencia de usuario al interactuar
+      con contenido desplazable en nuestras páginas web.
+    </p>
+    <h3>Tamaño del scroll</h3>
+    <p>
+      Tailwind CSS proporciona clases para personalizar el tamaño de las barras
+      de desplazamiento:
+    </p>
+    <ul>
+      <li><code>scrollbar-thin</code>: Barra de desplazamiento delgada</li>
+      <li>
+        <code>scrollbar-thumb-rounded</code>: Barra de desplazamiento con bordes
+        redondeados
+      </li>
+      <li>
+        <code>scrollbar-thumb-gray-500</code>: Barra de desplazamiento de color
+        gris
+      </li>
+    </ul>
+    <p>Por ejemplo:</p>
+    <pre><code>&lt;div class=&quot;w-32 h-32 overflow-auto scrollbar-thin scrollbar-thumb-rounded scrollbar-thumb-gray-500&quot;&gt;
+  &lt;p&gt;Contenido muy largo que excede el tamaño del contenedor...&lt;/p&gt;
+&lt;/div&gt;</code></pre>
+    <p>
+      Estas clases nos permiten personalizar la apariencia de las barras de
+      desplazamiento para que se adapten mejor al diseño de nuestra página web.
+    </p>
+    <h3>Propiedades snap</h3>
+    <p>
+      Tailwind CSS proporciona clases para controlar el comportamiento de
+      desplazamiento con snap points:
+    </p>
+    <ul>
+      <li>
+        <code>snap-none</code>: Desactiva el comportamiento de snap (valor por
+        defecto)
+      </li>
+      <li><code>snap-x</code>: Habilita snap en el eje horizontal</li>
+      <li><code>snap-y</code>: Habilita snap en el eje vertical</li>
+      <li><code>snap-both</code>: Habilita snap en ambos ejes</li>
+      <li>
+        <code>snap-mandatory</code>: Requiere que el scroll se detenga en los
+        snap points
+      </li>
+      <li>
+        <code>snap-proximity</code>: Permite que el scroll se acerque a los snap
+        points
+      </li>
+    </ul>
+    <p>Por ejemplo:</p>
+    <pre><code>&lt;div class=&quot;w-64 h-32 overflow-x-auto snap-x snap-mandatory&quot;&gt;
+  &lt;div class=&quot;snap-start w-64 h-32 inline-block bg-red-500&quot;&gt;Elemento 1&lt;/div&gt;
+  &lt;div class=&quot;snap-start w-64 h-32 inline-block bg-green-500&quot;&gt;Elemento 2&lt;/div&gt;
+  &lt;div class=&quot;snap-start w-64 h-32 inline-block bg-blue-500&quot;&gt;Elemento 3&lt;/div&gt;
+&lt;/div&gt;</code></pre>
+    <p>
+      Estas clases nos permiten crear experiencias de desplazamiento más
+      interactivas y controladas en nuestras páginas web.
+    </p>
+
+    <h2>Transformaciones</h2>
+    <hr />
+    <p>
+      Tailwind CSS ofrece una variedad de clases de utilidad para aplicar
+      transformaciones a los elementos. Estas clases nos permiten escalar,
+      rotar, trasladar y sesgar elementos de manera sencilla.
+    </p>
+    <h3>Escalar (scale)</h3>
+    <p>Para escalar un elemento, podemos usar las siguientes clases:</p>
+    <ul>
+      <li>
+        <code>scale-0</code>: Escala el elemento a 0% de su tamaño original
+      </li>
+      <li>
+        <code>scale-50</code>: Escala el elemento a 50% de su tamaño original
+      </li>
+      <li>
+        <code>scale-75</code>: Escala el elemento a 75% de su tamaño original
+      </li>
+      <li>
+        <code>scale-90</code>: Escala el elemento a 90% de su tamaño original
+      </li>
+      <li>
+        <code>scale-95</code>: Escala el elemento a 95% de su tamaño original
+      </li>
+      <li>
+        <code>scale-100</code>: Escala el elemento a 100% de su tamaño original
+      </li>
+      <li>
+        <code>scale-105</code>: Escala el elemento a 105% de su tamaño original
+      </li>
+      <li>
+        <code>scale-110</code>: Escala el elemento a 110% de su tamaño original
+      </li>
+      <li>
+        <code>scale-125</code>: Escala el elemento a 125% de su tamaño original
+      </li>
+      <li>
+        <code>scale-150</code>: Escala el elemento a 150% de su tamaño original
+      </li>
+    </ul>
+    <p>Por ejemplo:</p>
+    <pre><code>&lt;div class=&quot;transform scale-110&quot;&gt;
+  &lt;p&gt;Este texto está escalado al 110%&lt;/p&gt;
+&lt;/div&gt;</code></pre>
+    <h3>Rotar (rotate)</h3>
+    <p>Para rotar un elemento, podemos usar las siguientes clases:</p>
+    <ul>
+      <li><code>rotate-0</code>: No rota el elemento</li>
+      <li><code>rotate-45</code>: Rota el elemento 45 grados</li>
+      <li><code>rotate-90</code>: Rota el elemento 90 grados</li>
+      <li><code>rotate-180</code>: Rota el elemento 180 grados</li>
+      <li><code>-rotate-45</code>: Rota el elemento -45 grados</li>
+      <li><code>-rotate-90</code>: Rota el elemento -90 grados</li>
+      <li><code>-rotate-180</code>: Rota el elemento -180 grados</li>
+    </ul>
+    <p>Por ejemplo:</p>
+    <pre><code>&lt;div class=&quot;transform rotate-45&quot;&gt;
+  &lt;p&gt;Este texto está rotado 45 grados&lt;/p&gt;
+&lt;/div&gt;</code></pre>
+    <h3>Trasladar (translate)</h3>
+    <p>Para trasladar un elemento, podemos usar las siguientes clases:</p>
+    <ul>
+      <li><code>translate-x-0</code>: No traslada el elemento en el eje X</li>
+      <li>
+        <code>translate-x-1</code>: Traslada el elemento 0.25rem en el eje X
+      </li>
+      <li>
+        <code>translate-x-2</code>: Traslada el elemento 0.5rem en el eje X
+      </li>
+      <li>
+        <code>translate-x-3</code>: Traslada el elemento 0.75rem en el eje X
+      </li>
+      <li><code>translate-x-4</code>: Traslada el elemento 1rem en el eje X</li>
+    </ul>
+    <p>Por ejemplo:</p>
+    <pre><code>&lt;div class=&quot;transform translate-x-4&quot;&gt;
+  &lt;p&gt;Este texto está trasladado 1rem en el eje X&lt;/p&gt;
+&lt;/div&gt;</code></pre>
+    <h3>Sesgar (skew)</h3>
+    <p>Para sesgar un elemento, podemos usar las siguientes clases:</p>
+    <ul>
+      <li><code>skew-x-0</code>: No sesga el elemento en el eje X</li>
+      <li><code>skew-x-3</code>: Sesga el elemento 3 grados en el eje X</li>
+      <li><code>skew-x-6</code>: Sesga el elemento 6 grados en el eje X</li>
+      <li><code>skew-x-12</code>: Sesga el elemento 12 grados en el eje X</li>
+      <li><code>-skew-x-3</code>: Sesga el elemento -3 grados en el eje X</li>
+      <li><code>-skew-x-6</code>: Sesga el elemento -6 grados en el eje X</li>
+      <li><code>-skew-x-12</code>: Sesga el elemento -12 grados en el eje X</li>
+    </ul>
+    <p>Por ejemplo:</p>
+    <pre><code>&lt;div class=&quot;transform skew-x-6&quot;&gt;
+  &lt;p&gt;Este texto está sesgado 6 grados en el eje X&lt;/p&gt;
+&lt;/div&gt;</code></pre>
+    <p>
+      Estas clases de utilidad nos permiten aplicar transformaciones visuales a
+      los elementos de manera rápida y sencilla, mejorando la apariencia y la
+      interactividad de nuestras páginas web.
+    </p>
   </body>
 </html>
