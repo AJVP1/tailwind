@@ -1795,7 +1795,7 @@
       </li>
     </ul>
     <p>Por ejemplo:</p>
-    <pre><code>&lt;div class=&quot;transform scale-110&quot;&gt;
+    <pre><code>&lt;div class=&quot;scale-110&quot;&gt;
   &lt;p&gt;Este texto está escalado al 110%&lt;/p&gt;
 &lt;/div&gt;</code></pre>
     <h3>Rotar (rotate)</h3>
@@ -1810,7 +1810,7 @@
       <li><code>-rotate-180</code>: Rota el elemento -180 grados</li>
     </ul>
     <p>Por ejemplo:</p>
-    <pre><code>&lt;div class=&quot;transform rotate-45&quot;&gt;
+    <pre><code>&lt;div class=&quot;rotate-45&quot;&gt;
   &lt;p&gt;Este texto está rotado 45 grados&lt;/p&gt;
 &lt;/div&gt;</code></pre>
     <h3>Trasladar (translate)</h3>
@@ -1829,7 +1829,7 @@
       <li><code>translate-x-4</code>: Traslada el elemento 1rem en el eje X</li>
     </ul>
     <p>Por ejemplo:</p>
-    <pre><code>&lt;div class=&quot;transform translate-x-4&quot;&gt;
+    <pre><code>&lt;div class=&quot;translate-x-4&quot;&gt;
   &lt;p&gt;Este texto está trasladado 1rem en el eje X&lt;/p&gt;
 &lt;/div&gt;</code></pre>
     <h3>Sesgar (skew)</h3>
@@ -1844,13 +1844,230 @@
       <li><code>-skew-x-12</code>: Sesga el elemento -12 grados en el eje X</li>
     </ul>
     <p>Por ejemplo:</p>
-    <pre><code>&lt;div class=&quot;transform skew-x-6&quot;&gt;
+    <pre><code>&lt;div class=&quot;skew-x-6&quot;&gt;
   &lt;p&gt;Este texto está sesgado 6 grados en el eje X&lt;/p&gt;
 &lt;/div&gt;</code></pre>
     <p>
       Estas clases de utilidad nos permiten aplicar transformaciones visuales a
       los elementos de manera rápida y sencilla, mejorando la apariencia y la
       interactividad de nuestras páginas web.
+    </p>
+
+    <h3>Origen</h3>
+    <p>
+      Para definir el punto de origen de las transformaciones, podemos usar las
+      siguientes clases:
+    </p>
+    <ul>
+      <li>
+        <code>origin-center</code>: Origen en el centro (valor por defecto)
+      </li>
+      <li><code>origin-top</code>: Origen en la parte superior</li>
+      <li>
+        <code>origin-top-right</code>: Origen en la esquina superior derecha
+      </li>
+      <li><code>origin-right</code>: Origen en la parte derecha</li>
+      <li>
+        <code>origin-bottom-right</code>: Origen en la esquina inferior derecha
+      </li>
+      <li><code>origin-bottom</code>: Origen en la parte inferior</li>
+      <li>
+        <code>origin-bottom-left</code>: Origen en la esquina inferior izquierda
+      </li>
+      <li><code>origin-left</code>: Origen en la parte izquierda</li>
+      <li>
+        <code>origin-top-left</code>: Origen en la esquina superior izquierda
+      </li>
+    </ul>
+    <p>Por ejemplo:</p>
+    <pre><code>&lt;div class=&quot;origin-top-left rotate-45&quot;&gt;
+  &lt;p&gt;Este texto está rotado 45 grados con origen en la esquina superior izquierda&lt;/p&gt;
+&lt;/div&gt;</code></pre>
+
+    <h2>Transiciones</h2>
+    <hr />
+    <p>
+      Tailwind CSS proporciona una variedad de clases de utilidad para aplicar
+      transiciones a los elementos, facilitando la creación de animaciones
+      suaves y efectos visuales atractivos.
+    </p>
+    <h3>Propiedad transition</h3>
+    <p>
+      Para aplicar transiciones a un elemento, podemos usar las siguientes
+      clases:
+    </p>
+    <ul>
+      <li><code>transition-none</code>: Sin transición</li>
+      <li><code>transition</code>: Transición en todas las propiedades</li>
+      <li>
+        <code>transition-colors</code>: Transición en propiedades de color
+      </li>
+      <li><code>transition-opacity</code>: Transición en la opacidad</li>
+      <li><code>transition-transform</code>: Transición en transformaciones</li>
+    </ul>
+    <p>Por ejemplo:</p>
+    <pre><code>&lt;div class=&quot;transition duration-300 hover:scale-105&quot;&gt;
+  &lt;p&gt;Este texto se escala al 105% al pasar el cursor&lt;/p&gt;
+&lt;/div&gt;</code></pre>
+    <h3>Duración de la transición</h3>
+    <p>
+      Para definir la duración de la transición, podemos usar las siguientes
+      clases:
+    </p>
+    <ul>
+      <li><code>duration-75</code>: Duración de 75ms</li>
+      <li><code>duration-150</code>: Duración de 150ms</li>
+      <li><code>duration-300</code>: Duración de 300ms</li>
+      <li><code>duration-500</code>: Duración de 500ms</li>
+      <li><code>duration-700</code>: Duración de 700ms</li>
+      <li><code>duration-1000</code>: Duración de 1000ms</li>
+    </ul>
+    <p>Por ejemplo:</p>
+    <pre><code>&lt;div class=&quot;transition duration-500 hover:opacity-0&quot;&gt;
+  &lt;p&gt;Este texto se desvanece al pasar el cursor&lt;/p&gt;
+&lt;/div&gt;</code></pre>
+    <h3>Función de temporización</h3>
+    <p>
+      Para definir la función de temporización de la transición, podemos usar
+      las siguientes clases:
+    </p>
+    <ul>
+      <li><code>ease-linear</code>: Transición lineal</li>
+      <li><code>ease-in</code>: Transición con aceleración al inicio</li>
+      <li><code>ease-out</code>: Transición con desaceleración al final</li>
+      <li>
+        <code>ease-in-out</code>: Transición con aceleración al inicio y
+        desaceleración al final
+      </li>
+    </ul>
+    <p>Por ejemplo:</p>
+    <pre><code>&lt;div class=&quot;transition duration-300 ease-in-out hover:rotate-45&quot;&gt;
+  &lt;p&gt;Este texto rota 45 grados al pasar el cursor&lt;/p&gt;
+&lt;/div&gt;</code></pre>
+    <p>
+      Estas clases de utilidad nos permiten crear transiciones suaves y
+      atractivas en nuestros elementos, mejorando la experiencia del usuario en
+      nuestras páginas web.
+    </p>
+    <h3>Delay</h3>
+    <p>
+      Para definir un retraso antes de que comience la transición, podemos usar
+      las siguientes clases:
+    </p>
+    <ul>
+      <li><code>delay-75</code>: Retraso de 75ms</li>
+      <li><code>delay-150</code>: Retraso de 150ms</li>
+      <li><code>delay-300</code>: Retraso de 300ms</li>
+      <li><code>delay-500</code>: Retraso de 500ms</li>
+      <li><code>delay-700</code>: Retraso de 700ms</li>
+      <li><code>delay-1000</code>: Retraso de 1000ms</li>
+    </ul>
+    <p>Por ejemplo:</p>
+    <pre><code>&lt;div class=&quot;transition duration-300 delay-500 hover:scale-110&quot;&gt;
+  &lt;p&gt;Este texto se escala al 110% después de un retraso de 500ms al pasar el cursor&lt;/p&gt;
+&lt;/div&gt;</code></pre>
+    <p>
+      Estas clases de utilidad nos permiten controlar el momento en que
+      comienzan las transiciones, añadiendo un nivel adicional de
+      personalización a nuestras animaciones.
+    </p>
+
+    <h2>Animaciones</h2>
+    <hr />
+    <p>
+      Tailwind CSS proporciona una variedad de clases de utilidad para aplicar
+      animaciones a los elementos, facilitando la creación de efectos visuales
+      atractivos y dinámicos.
+    </p>
+    <h3>Propiedad animation</h3>
+    <p>
+      Para aplicar animaciones a un elemento, podemos usar las siguientes
+      clases:
+    </p>
+    <ul>
+      <li><code>animate-none</code>: Sin animación</li>
+      <li><code>animate-spin</code>: Animación de giro continuo</li>
+      <li><code>animate-ping</code>: Animación de pulso</li>
+      <li><code>animate-pulse</code>: Animación de parpadeo</li>
+      <li><code>animate-bounce</code>: Animación de rebote</li>
+    </ul>
+    <p>Por ejemplo:</p>
+    <pre><code>&lt;div class=&quot;animate-bounce&quot;&gt;
+  &lt;p&gt;Este texto tiene una animación de rebote&lt;/p&gt;
+&lt;/div&gt;</code></pre>
+    <h3>Duración de la animación</h3>
+    <p>
+      Para definir la duración de la animación, podemos usar las siguientes
+      clases:
+    </p>
+    <ul>
+      <li><code>duration-75</code>: Duración de 75ms</li>
+      <li><code>duration-150</code>: Duración de 150ms</li>
+      <li><code>duration-300</code>: Duración de 300ms</li>
+      <li><code>duration-500</code>: Duración de 500ms</li>
+      <li><code>duration-700</code>: Duración de 700ms</li>
+      <li><code>duration-1000</code>: Duración de 1000ms</li>
+    </ul>
+    <p>Por ejemplo:</p>
+    <pre><code>&lt;div class=&quot;animate-spin duration-1000&quot;&gt;
+  &lt;p&gt;Este texto tiene una animación de giro continuo con duración de 1000ms&lt;/p&gt;
+&lt;/div&gt;</code></pre>
+    <h3>Retraso de la animación</h3>
+    <p>
+      Para definir un retraso antes de que comience la animación, podemos usar
+      las siguientes clases:
+    </p>
+    <ul>
+      <li><code>delay-75</code>: Retraso de 75ms</li>
+      <li><code>delay-150</code>: Retraso de 150ms</li>
+      <li><code>delay-300</code>: Retraso de 300ms</li>
+      <li><code>delay-500</code>: Retraso de 500ms</li>
+      <li><code>delay-700</code>: Retraso de 700ms</li>
+      <li><code>delay-1000</code>: Retraso de 1000ms</li>
+    </ul>
+    <p>Por ejemplo:</p>
+    <pre><code>&lt;div class=&quot;animate-pulse delay-500&quot;&gt;
+  &lt;p&gt;Este texto tiene una animación de parpadeo con un retraso de 500ms&lt;/p&gt;
+&lt;/div&gt;</code></pre>
+    <p>
+      Estas clases de utilidad nos permiten crear animaciones atractivas y
+      dinámicas en nuestros elementos, mejorando la experiencia del usuario en
+      nuestras páginas web.
+    </p>
+    <h3>Personalizar animaciones</h3>
+    <p>
+      Tailwind CSS también permite personalizar las animaciones mediante la
+      configuración en el archivo <code>tailwind.config.js</code>. Podemos
+      definir nuestras propias animaciones y luego aplicarlas utilizando las
+      clases de utilidad.
+    </p>
+    <p>
+      Por ejemplo, podemos definir una animación personalizada llamada "wiggle":
+    </p>
+    <pre><code>// tailwind.config.js
+module.exports = {
+  theme: {
+    extend: {
+      keyframes: {
+        wiggle: {
+          '0%, 100%': { transform: 'rotate(-3deg)' },
+          '50%': { transform: 'rotate(3deg)' },
+        },
+      },
+      animation: {
+        wiggle: 'wiggle 1s ease-in-out infinite',
+      },
+    },
+  },
+}</code></pre>
+    <p>Luego, podemos aplicar esta animación personalizada a un elemento:</p>
+    <pre><code>&lt;div class=&quot;animate-wiggle&quot;&gt;
+  &lt;p&gt;Este texto tiene una animación personalizada de wiggle&lt;/p&gt;
+&lt;/div&gt;</code></pre>
+    <p>
+      Esta capacidad de personalización nos permite crear animaciones únicas que
+      se adapten perfectamente al diseño y la experiencia que queremos ofrecer
+      en nuestras páginas web.
     </p>
   </body>
 </html>
