@@ -213,11 +213,7 @@
         <code>hover:bg-blue-500</code>
       </li>
       <li>
-        focus: Cuando el elemento está enfocado, ejemplo,
-        <code>focus:bg-blue-500</code>
-      </li>
-      <li>
-        active: Cuando se le da click al elemento, ejemplo,
+        active: Mientras se le da click al elemento, ejemplo,
         <code>active:bg-blue-500</code>
       </li>
       <li>
@@ -235,9 +231,6 @@
     <ul>
       <li>
         link: Enlaces no visitados, ejemplo, <code>link:bg-blue-500</code>
-      </li>
-      <li>
-        visited: Enlaces ya visitados, ejemplo, <code>visited:bg-blue-500</code>
       </li>
       <li>
         visited: Enlaces ya visitados, ejemplo, <code>visited:bg-blue-500</code>
@@ -284,7 +277,20 @@
         invalid: campo invalido, ejemplo, <code>invalid:bg-blue-500</code>
       </li>
       <li>
-        read-only: Según si el campo es editable, ejemplo,
+        <code>in-range</code>: campo dentro del rango min/max, ejemplo,
+        <code>in-range:bg-blue-500</code>
+      </li>
+      <li>
+        <code>out-of-range</code>: campo fuera del rango min/max, ejemplo,
+        <code>out-of-range:bg-blue-500</code>
+      </li>
+      <li>
+        <code>placeholder-shown</code>: campo cuando se muestra el placeholder,
+        ejemplo,
+        <code>placeholder-shown:bg-blue-500</code>
+      </li>
+      <li>
+        <code>read-only</code>: solo lectura, ejemplo,
         <code>read-only:bg-blue-500</code>
       </li>
     </ul>
@@ -293,34 +299,51 @@
 
     <ul>
       <li>
-        first-child: primer hijo del padre, ejemplo,
+        <code>first</code>: primer hijo del padre, ejemplo,
         <code>first:bg-blue-500</code>
       </li>
       <li>
-        last-child: ultimo hijo del padre, ejemplo,
+        <code>last</code>: ultimo hijo del padre, ejemplo,
         <code>last:bg-blue-500</code>
       </li>
       <li>
-        nth-child(n): hijo n-esimo, ejemplo, <code>nth-n:bg-blue-500</code>
-      </li>
-      <li>only-child: hijo unico, ejemplo, <code>only:bg-blue-500</code></li>
-      <li>
-        required: Campo marcado como obligatorio, ejemplo,
-        <code>required:bg-blue-500</code>
-      </li>
-      <li>valid: campo valido, ejemplo, <code>valid:bg-blue-500</code></li>
-      <li>
-        invalid: campo invalido, ejemplo, <code>invalid:bg-blue-500</code>
+        <code>only</code>: unico hijo, ejemplo, <code>only:bg-blue-500</code>
       </li>
       <li>
-        read-only: Según si el campo es editable, ejemplo,
-        <code>read-only:bg-blue-500</code>
+        <code>odd</code>: hijos impares, ejemplo, <code>odd:bg-blue-500</code>
+      </li>
+      <li>
+        <code>even</code>: hijos pares, ejemplo, <code>even:bg-blue-500</code>
+      </li>
+      <li>
+        <code>nth-[n]</code>: hijo n-esimo, ejemplo,
+        <code>nth-n:bg-blue-500</code>
       </li>
     </ul>
 
     <h2>Pseudo Elementos</h2>
     <hr />
 
+    <h3>Before</h3>
+    <p>
+      Podemos agregar contenido antes de un elemento usando la clase before, por
+      ejemplo:
+    </p>
+    <code>before:content-['*'] before:text-red-500</code>
+    <p>
+      Esto agrega un asterisco rojo antes del contenido del elemento al que se
+      le aplica la clase.
+    </p>
+    <h3>After</h3>
+    <p>
+      Podemos agregar contenido despues de un elemento usando la clase after,
+      por ejemplo:
+    </p>
+    <code>after:content-['*'] after:text-red-500</code>
+    <p>
+      Esto agrega un asterisco rojo despues del contenido del elemento al que se
+      le aplica la clase.
+    </p>
     <h3>Placeholder</h3>
     <p>Podemos modificar como se ve texto de un placeholder, por ejemplo</p>
     <code>class="placeholder:text-gray-500 placeholder:italic"</code>
@@ -338,6 +361,27 @@
     <p>Podemos dar estilo a los marcadores de las listas, por ejemplo</p>
     <code>class="list-disc marker:text-blue-500"</code>
     <p>Vuelve los puntos azules, para esto usamos la clase marker</p>
+    <h3>Selection</h3>
+    <p>Podemos dar estilo al texto seleccionado, por ejemplo</p>
+    <code>class="selection:bg-yellow-500 selection:text-black"</code>
+    <p>
+      Hace que el fondo del texto seleccionado sea amarillo y la letra negra.
+      Para esto usamos la clase selection
+    </p>
+    <h3>First letter</h3>
+    <p>Podemos dar estilo a la primera letra de un texto, por ejemplo</p>
+    <code>class="first-letter:text-4xl first-letter:font-bold"</code>
+    <p>
+      Hace que la primera letra sea de tamaño 4xl y negrita. Para esto usamos la
+      clase first-letter
+    </p>
+    <h3>First line</h3>
+    <p>Podemos dar estilo a la primera linea de un texto, por ejemplo</p>
+    <code>class="first-line:uppercase first-line:tracking-widest"</code>
+    <p>
+      Hace que la primera linea este en mayusculas y con el mayor espacio entre
+      letras. Para esto usamos la clase first-line
+    </p>
 
     <h2>Width y Height</h2>
     <hr />
@@ -349,8 +393,11 @@
     <ul>
       <li><code>w-0</code>: width de 0px</li>
       <li><code>w-1</code>: width de 4px</li>
+      <li><code>w-1.5</code>: width de 6px</li>
       <li><code>w-2</code>: width de 8px</li>
+      <li><code>w-3</code>: width de 12px</li>
       <li><code>w-4</code>: width de 16px</li>
+      <li><code>w-4.5</code>: width de 18px</li>
     </ul>
     <p>es igual para el heigth solo que pasa a usar la letra h</p>
     <h3>Usando porcentajes</h3>
@@ -392,6 +439,13 @@
       <li><code>size-1/2</code>: width y height de 50%</li>
       <li><code>size-1/4</code>: width y height de 25%</li>
     </ul>
+    <h3>Números arbitrarios</h3>
+    <p>
+      Podemos definir valores arbitrarios para width y height usando corchetes,
+      por ejemplo <code>w-[500px]</code> para un width de 500 píxeles. Esto nos
+      permite mayor flexibilidad en el diseño. Como tambien podemos usar
+      <code>w-[80%]</code> o <code>w-[calc(100vw-4rem)]</code>
+    </p>
 
     <h2>Margenes, paddings, bordes y sombras</h2>
     <hr />
@@ -402,10 +456,15 @@
     <ul>
       <li><code>m-0</code>: sin margen (0px)</li>
       <li><code>m-1</code>: 0.25rem (4px)</li>
+      <li><code>m-1.5</code>: 0.375rem (6px)</li>
       <li><code>m-2</code>: 0.5rem (8px)</li>
+      <li><code>m-3</code>: 0.75rem (12px)</li>
       <li><code>m-4</code>: 1rem (16px)</li>
     </ul>
-    <p>Y así sucesivamente hasta <code>m-32</code>: 8rem (128px)</p>
+    <p>
+      Y así sucesivamente hasta <code>m-32</code>: 8rem (128px), todos multiplos
+      de 0.25rem (4px).
+    </p>
     <h3>Margen</h3>
     <p>
       Para definir el margen lo hacemos con la letra m seguido del tamaño del
@@ -427,8 +486,8 @@
     <pre><code>&lt;div class=&quot;mt-4 mb-6 ml-2 mr-10&quot;&gt; Caja con márgenes personalizados &lt;/div&gt;</code></pre>
     <p>
       En este ejemplo tenemos un contenedor div con margen top de 16 pixeles,
-      margen bottom de 32 pixeles, margen left de 4 pixeles y margen right de
-      128 pixeles.
+      margen bottom de 24 pixeles, margen left de 8 pixeles y margen right de 40
+      pixeles.
     </p>
     <p>También podemos trabajar con espaciado horizontal y vertical usando:</p>
     <ul>
@@ -441,6 +500,10 @@
       En este ejemplo tenemos un contenedor div con margen horizontal de 16
       pixeles y margen vertical de 16 pixeles.
     </p>
+    <p>
+      Nota: se usa mucho <code>mx-auto</code> para centrar elementos
+      horizontalmente. Y <code>my-auto</code> para centrar verticalmente.
+    </p>
     <h3>Paddings</h3>
     <p>
       Para definir los paddings es igual al margen, pero en lugar de usar la
@@ -449,7 +512,7 @@
     <pre><code>&lt;div class=&quot;m-4 p-6&quot;&gt; Caja con margen y padding &lt;/div&gt;</code></pre>
     <p>
       En este ejemplo tenemos un contenedor div con margin de 16 pixeles y un
-      padding de 32 pixeles.
+      padding de 24 pixeles.
     </p>
     <h3>Bordes</h3>
     <p>
@@ -462,6 +525,27 @@
       ejemplo, <code>border-blue-500</code> le da el color azul de intensidad
       500 al borde.
     </p>
+    <pre><code>&lt;div class=&quot;border-2 border-blue-500&quot;&gt; Caja con bordes azules &lt;/div&gt;</code></pre>
+    <p>Podemos definir los bordes por lados, usando las clases:</p>
+    <ul>
+      <li><code>border-t-2</code>: borde superior de 2px</li>
+      <li><code>border-b-2</code>: borde inferior de 2px</li>
+      <li><code>border-l-2</code>: borde izquierdo de 2px</li>
+      <li><code>border-r-2</code>: borde derecho de 2px</li>
+    </ul>
+    <p>Por ejemplo</p>
+    <pre><code>&lt;div class=&quot;border-t-4 border-b-4 border-blue-500&quot;&gt; Caja con bordes azules en top y bottom &lt;/div&gt;</code></pre>
+    <p>
+      Como tambien podemos definir que estilo de borde queremos, usando las
+      clases:
+    </p>
+    <ul>
+      <li><code>border-dashed</code>: borde punteado</li>
+      <li><code>border-dotted</code>: borde de puntos</li>
+      <li><code>border-solid</code>: borde solido</li>
+      <li><code>border-double</code>: borde doble</li>
+      <li><code>border-none</code>: sin borde</li>
+    </ul>
     <p>
       Para redondear las esquinas de nuestro elemento usamos la palabra rounded,
       por ejemplo
@@ -498,6 +582,17 @@
     </ul>
     <p>Por ejemplo:</p>
     <pre><code>&lt;div class=&quot;shadow-2xl&quot;&gt; Caja con sombra &lt;/div&gt;</code></pre>
+    <p>
+      También podemos colocar sombras internas con <code>shadow-inner</code>,
+      por ejemplo:
+    </p>
+    <pre><code>&lt;div class=&quot;shadow-inner&quot;&gt; Caja con sombra interna &lt;/div&gt;</code></pre>
+    <p>
+      Y definir el color de las sombras también con <code>shadow-color</code>,
+      por ejemplo:
+    </p>
+    <pre><code>&lt;div class=&quot;shadow-lg shadow-red-500&quot;&gt; Caja con sombra roja &lt;/div&gt;</code></pre>
+    <pre><code>&lt;div class=&quot;shadow-lg shadow-red-500/30&quot;&gt; Caja con sombra roja y opacidad 30% &lt;/div&gt;</code></pre>
 
     <h2>Clases para editar fuentes</h2>
     <hr />
@@ -516,10 +611,10 @@
     <p>
       Estas clases nos permiten establecer diferentes tamaños de fuente, desde
       el más pequeño (<code>text-sm</code>) hasta tamaños más grandes como
-      <code>text-2xl</code>. El tamaño <code>text-base</code> representa el
+      <code>text-9xl</code>. El tamaño <code>text-base</code> representa el
       tamaño predeterminado que podemos configurar según nuestras necesidades.
     </p>
-    <h3>Grosor de la fuente, cursiva y espacio entre líneas</h3>
+    <h3>Grosor de la fuente</h3>
     <p>
       Para modificar el grosor de la fuente, Tailwind nos ofrece varias clases
       predefinidas:
@@ -535,6 +630,7 @@
       <li><code>font-extrabold</code>: 800</li>
       <li><code>font-black</code>: 900</li>
     </ul>
+    <h3>Estilo de la fuente</h3>
     <p>
       Para modificar el estilo de la fuente, Tailwind nos ofrece varias clases
       predefinidas:
@@ -542,18 +638,37 @@
     <ul>
       <li><code>italic</code>: texto cursivo</li>
       <li><code>not-italic</code>: texto no cursivo</li>
+      <li><code>uppercase</code>: texto en mayúsculas</li>
+      <li><code>lowercase</code>: texto en minúsculas</li>
+      <li><code>capitalize</code>: primera letra en mayúscula</li>
+      <li>
+        <code>normal-case</code>: texto con mayúsculas y minúsculas normales
+      </li>
     </ul>
     <p>
       La clase <code>not-italic</code> es especialmente útil cuando queremos
       anular la herencia de estilos cursivos en elementos específicos dentro de
       un contenedor que ya tiene aplicada la clase <code>italic</code>.
     </p>
+    <h3>Altura de linea</h3>
     <p>
       Para modificar el tamaño que hay entre lineas usamos la clases de utilidad
       <code>leading</code> por ejemplo:
     </p>
-    <pre><code>&lt;p class=&quot;leading-5&quot;&gt;espacio de 5 entre lineas&lt;/p&gt;</code></pre>
-    <h3>Alinear y espaciar texto</h3>
+    <ul>
+      <li>
+        <code>leading-[n]</code>: espacio de n entre lineas, ejemplo,
+        <code>leading-[30px]</code>
+      </li>
+      <li><code>leading-none</code>: sin espacio entre lineas</li>
+      <li><code>leading-tight</code>: espacio reducido entre lineas</li>
+      <li><code>leading-snug</code>: espacio un poco reducido entre lineas</li>
+      <li><code>leading-normal</code>: espacio normal entre lineas</li>
+      <li><code>leading-relaxed</code>: espacio relajado entre lineas</li>
+      <li><code>leading-loose</code>: espacio amplio entre lineas</li>
+    </ul>
+
+    <h3>Alinear texto (horizontalmente)</h3>
     <p>
       La alineación del texto es otro aspecto fundamental que Tailwind nos
       permite controlar fácilmente:
@@ -564,6 +679,33 @@
       <li><code>text-right</code>: texto alineado a la derecha</li>
       <li><code>text-justify</code>: texto justificado</li>
     </ul>
+
+    <h3>Alinear texto (verticalmente)</h3>
+    <p>
+      para alinear el texto verticalmente dentro de un contenedor, Tailwind
+      ofrece las siguientes clases:
+    </p>
+    <ul>
+      <li>
+        <code>align-baseline</code>: alineación en la línea base del texto
+      </li>
+      <li>
+        <code>align-top</code>: alineación en la parte superior del contenedor
+      </li>
+      <li><code>align-middle</code>: alineación en el medio del contenedor</li>
+      <li>
+        <code>align-bottom</code>: alineación en la parte inferior del
+        contenedor
+      </li>
+      <li>
+        <code>align-text-top</code>: alineación en la parte superior del texto
+      </li>
+      <li>
+        <code>align-text-bottom</code>: alineación en la parte inferior del
+        texto
+      </li>
+    </ul>
+    <h3>Espaciado entre letras</h3>
     <p>Para el espaciado entre letras disponemos de las siguientes clases:</p>
     <ul>
       <li><code>tracking-tighter</code>: -0.05 em</li>
@@ -572,18 +714,49 @@
       <li><code>tracking-wide</code>: 0.025 em</li>
       <li><code>tracking-wider</code>: 0.05 em</li>
       <li><code>tracking-widest</code>: 0.1 em</li>
+      <li>
+        <code>tracking-[n]</code>: espaciado personalizado, ejemplo,
+        <code>tracking-[0.2em]</code>
+      </li>
     </ul>
+
+    <h3>Decoración de texto</h3>
+    <p>
+      Para agregar decoraciones al texto, Tailwind nos ofrece varias clases
+      predefinidas:
+    </p>
+    <ul>
+      <li><code>underline</code>: subrayado</li>
+      <li><code>overline</code>: línea sobre el texto</li>
+      <li><code>line-through</code>: tachado</li>
+      <li><code>no-underline</code>: sin subrayado</li>
+    </ul>
+    <p>
+      Se puede cambiar la decoración del texto según las necesidades del diseño.
+    </p>
+    <ul>
+      <li><code>decoration-solid</code>: solido</li>
+      <li><code>decoration-double</code>: doble línea</li>
+      <li><code>decoration-dotted</code>: línea punteada</li>
+      <li><code>decoration-dashed</code>: línea discontinua</li>
+      <li><code>decoration-wavy</code>: línea ondulada</li>
+    </ul>
+    <p>
+      Como también cambiar el color de la decoración del texto con
+      <code>decoration-red-500</code> o cualquier otro color de la paleta.
+    </p>
+
     <h3>Aplicar colores al texto</h3>
     <p>
       Tailwind incluye una amplia paleta de colores predefinidos que podemos
-      aplicar a nuestros textos:
+      aplicar a nuestros texto como:
     </p>
     <ul>
       <li><code>text-red-500</code>: texto rojo</li>
-      <li><code>text-red-600</code>: texto rojo más oscuro</li>
-      <li><code>text-red-700</code>: texto rojo aún más oscuro</li>
-      <li><code>text-pink-500</code>: texto rosa</li>
       <li><code>text-blue-500</code>: texto azul</li>
+      <li><code>text-green-500</code>: texto verde</li>
+      <li><code>text-yellow-500</code>: texto amarillo</li>
+      <li><code>text-purple-500</code>: texto morado</li>
     </ul>
     <p>
       La paleta de colores de Tailwind va desde el valor 50 hasta el 950,
@@ -597,7 +770,7 @@
       asi no usa todo el espacio disponible sino solo se muestra la cantidad de
       lineas que queremos, para esto usamos
     </p>
-    <pre><code>&lt;p class=&quot;line-clamp-3&quot;&gt;0.05 em&lt;/p&gt;</code></pre>
+    <pre><code>&lt;p class=&quot;line-clamp-3&quot;&gt;Texto largo&lt;/p&gt;</code></pre>
     <p>
       Donde el tres indica que solo se van a ver las tres primeras lineas,
       después se rellena con tres puntos al final de la tercera linea para
@@ -606,6 +779,22 @@
 
     <h2>Colores</h2>
     <hr />
+    <h3>Donde se aplican</h3>
+    <p>Podemos colocarle colores a nuestros elementos como:</p>
+    <ul>
+      <li><code>text-red-500</code>: texto rojo</li>
+      <li><code>border-blue-500</code>: borde azul</li>
+      <li><code>bg-green-500</code>: fondo verde</li>
+      <li><code>outline-blue-500</code>: focus azul</li>
+      <li><code>ring-blue-500</code>: focus moderno azul</li>
+      <li><code>fill-blue-500</code>: SVG fill azul</li>
+      <li><code>stroke-blue-500</code>: SVG stroke azul</li>
+      <li><code>accent-blue-500</code>: checkbox/radio azul</li>
+      <li><code>caret-blue-500</code>: cursor azul</li>
+      <li><code>decoration-blue-500</code>: subrayados azul</li>
+      <li><code>shadow-blue-500</code>: sombra azul</li>
+    </ul>
+    <h3>Paleta de colores</h3>
     <p>La paleta de colores que tenemos en TailwindCSS es la siguiente:</p>
     <pre><code>https://tailwindcss.com/docs/customizing-colors#default-color-palette</code></pre>
     <p>
@@ -635,12 +824,17 @@
       <li><code>to-l</code>: Hacia la izquierda</li>
       <li><code>to-t</code>: Hacia arriba</li>
       <li><code>to-b</code>: Hacia abajo</li>
+      <li><code>to-tr</code>: Hacia la esquina superior derecha</li>
+      <li><code>to-tl</code>: Hacia la esquina superior izquierda</li>
+      <li><code>to-br</code>: Hacia la esquina inferior derecha</li>
+      <li><code>to-bl</code>: Hacia la esquina inferior izquierda</li>
     </ul>
-    <p>Y combinaciones como <code>to-tr</code>, <code>to-bl</code>, etc.</p>
+
     <h3>Opacidad</h3>
     <p>
       Podemos ajustar la opacidad de un color usando una sintaxis como
-      <code>bg-black-500/75</code>, donde el 75 coloca el alpha en un 75%.
+      <code>bg-black/75</code>, donde el 75 coloca el alpha en un 75%. O
+      <code>text-blue-500/30</code>, donde el 30 coloca el alpha en un 30%.
     </p>
     <h3>Costumizando colores</h3>
     <p>
