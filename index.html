@@ -6,992 +6,1408 @@
     <title>Tailwind</title>
   </head>
   <body>
-    <h1>Tailwind</h1>
+    <nav>
+      <h2>Índice</h2>
+      <ul>
+        <li>
+          <a href="#consideraciones">Consideraciones</a>
+          <ul>
+            <li><a href="#elimina-margenes">Elimina margenes</a></li>
+            <li>
+              <a href="#reestablece-estilos-de-borde"
+                >Reestablece estilos de borde</a
+              >
+            </li>
+            <li>
+              <a href="#los-encabezados-no-tienen-estilos"
+                >Los encabezados no tienen estilos</a
+              >
+            </li>
+            <li>
+              <a href="#las-listas-no-tienen-estilos"
+                >Las listas no tienen estilos</a
+              >
+            </li>
+            <li>
+              <a href="#las-imagenes-y-videos-estan-ajustados"
+                >Las imágenes y videos estan ajustados</a
+              >
+            </li>
+          </ul>
+        </li>
+        <li>
+          <a href="#fundamentos">Fundamentos</a>
+          <ul>
+            <li><a href="#que-es-tailwind">¿Qué es Tailwind?</a></li>
+          </ul>
+        </li>
+        <li>
+          <a href="#configuracion">Configuración</a>
+          <ul>
+            <li>
+              <a href="#creacion-de-la-estructura-del-proyecto"
+                >Creacion de la estructura del proyecto</a
+              >
+            </li>
+            <li>
+              <a href="#instalacion-de-tailwindcss"
+                >Instalacion de tailwindcss</a
+              >
+            </li>
+            <li>
+              <a href="#generacion-del-archivo-de-configuracion"
+                >Generacion del archivo de configuracion</a
+              >
+            </li>
+            <li>
+              <a
+                href="#creacion-del-archivo-principal-de-tailwind-en-nuestro-proyecto"
+                >Creacion del archivo principal de tailwind en nuestro
+                proyecto</a
+              >
+            </li>
+            <li>
+              <a href="#configuracion-del-archivo-html"
+                >Configuracion del archivo html</a
+              >
+            </li>
+            <li>
+              <a href="#configuracion-del-proceso-de-compilacion"
+                >Configuracion del proceso de compilacion</a
+              >
+            </li>
+            <li><a href="#compilacion-del-css">Compilacion del CSS</a></li>
+            <li>
+              <a href="#automatizacion-de-cambios-con-tailwindcss-y-live-server"
+                >Automatizacion de cambios con TailwindCSS y Live Server</a
+              >
+            </li>
+          </ul>
+        </li>
+        <li>
+          <a href="#pseudo-clases">Pseudo clases</a>
+          <ul>
+            <li>
+              <a href="#pseudo-clases-para-de-interaccion-general"
+                >pseudo-clases para de interaccion general</a
+              >
+            </li>
+            <li>
+              <a href="#pseudo-clases-para-enlaces"
+                >Pseudo-clases para enlaces</a
+              >
+            </li>
+            <li>
+              <a href="#pseudo-clases-para-formularios"
+                >pseudo-clases para formularios</a
+              >
+            </li>
+            <li>
+              <a href="#pseudo-clases-estructurales"
+                >pseudo-clases estructurales</a
+              >
+            </li>
+          </ul>
+        </li>
+        <li>
+          <a href="#pseudo-elementos">Pseudo Elementos</a>
+          <ul>
+            <li><a href="#before">Before</a></li>
+            <li><a href="#after">After</a></li>
+            <li><a href="#placeholder">Placeholder</a></li>
+            <li><a href="#file">File</a></li>
+            <li><a href="#marker-pseudo">Marker</a></li>
+            <li><a href="#selection">Selection</a></li>
+            <li><a href="#first-letter">First letter</a></li>
+            <li><a href="#first-line">First line</a></li>
+          </ul>
+        </li>
+        <li>
+          <a href="#width-y-height">Width y Height</a>
+          <ul>
+            <li><a href="#usando-numeros">Usando numeros</a></li>
+            <li><a href="#usando-porcentajes">Usando porcentajes</a></li>
+            <li><a href="#minimos-y-maximos">Minimos y maximos</a></li>
+            <li>
+              <a href="#definiendo-width-y-height-al-mismo-tiempo"
+                >Definiendo width y height al mismo tiempo</a
+              >
+            </li>
+            <li><a href="#numeros-arbitrarios">Números arbitrarios</a></li>
+          </ul>
+        </li>
+        <li>
+          <a href="#margenes-paddings-bordes-y-sombras"
+            >Margenes, paddings, bordes y sombras</a
+          >
+          <ul>
+            <li><a href="#margen">Margen</a></li>
+            <li><a href="#paddings">Paddings</a></li>
+            <li><a href="#bordes">Bordes</a></li>
+            <li><a href="#sombras">Sombras</a></li>
+          </ul>
+        </li>
+        <li>
+          <a href="#clases-para-editar-fuentes">Clases para editar fuentes</a>
+          <ul>
+            <li><a href="#tamano-de-la-fuente">Tamaño de la fuente</a></li>
+            <li><a href="#grosor-de-la-fuente">Grosor de la fuente</a></li>
+            <li><a href="#estilo-de-la-fuente">Estilo de la fuente</a></li>
+            <li><a href="#altura-de-linea">Altura de linea</a></li>
+            <li>
+              <a href="#alinear-texto-horizontalmente"
+                >Alinear texto (horizontalmente)</a
+              >
+            </li>
+            <li>
+              <a href="#alinear-texto-verticalmente"
+                >Alinear texto (verticalmente)</a
+              >
+            </li>
+            <li>
+              <a href="#espaciado-entre-letras">Espaciado entre letras</a>
+            </li>
+            <li><a href="#decoracion-de-texto">Decoración de texto</a></li>
+            <li>
+              <a href="#aplicar-colores-al-texto">Aplicar colores al texto</a>
+            </li>
+            <li><a href="#truncar-texto">Truncar texto</a></li>
+          </ul>
+        </li>
+        <li>
+          <a href="#imagenes">Imagenes</a>
+          <ul>
+            <li>
+              <a href="#redimensionar-imagenes">Redimensionar imagenes</a>
+            </li>
+          </ul>
+        </li>
+        <li>
+          <a href="#background">Background</a>
+          <ul>
+            <li>
+              <a href="#propiedades-para-background"
+                >Propiedades para background</a
+              >
+            </li>
+            <li><a href="#colores-de-fondo">Colores de fondo</a></li>
+            <li><a href="#imagenes-de-fondo">Imágenes de fondo</a></li>
+          </ul>
+        </li>
+        <li>
+          <a href="#listas">Listas</a>
+          <ul>
+            <li><a href="#tipos-de-listas">Tipos de listas</a></li>
+            <li>
+              <a href="#personalizar-marcadores">Personalizar marcadores</a>
+            </li>
+            <li><a href="#marker">Marker</a></li>
+          </ul>
+        </li>
+        <li>
+          <a href="#colores">Colores</a>
+          <ul>
+            <li><a href="#donde-se-aplican">Donde se aplican</a></li>
+            <li><a href="#paleta-de-colores">Paleta de colores</a></li>
+            <li><a href="#degradados">Degradados</a></li>
+            <li><a href="#opacidad">Opacidad</a></li>
+            <li><a href="#costumizando-colores">Costumizando colores</a></li>
+          </ul>
+        </li>
+        <li>
+          <a href="#responsive-design">Responsive Design</a>
+          <ul>
+            <li>
+              <a href="#ocultar-y-mostrar-elementos"
+                >Ocultar y mostrar elementos</a
+              >
+            </li>
+            <li>
+              <a href="#personalizar-breakpoints">Personalizar Breakpoints</a>
+            </li>
+            <li>
+              <a href="#contenedor-responsivo-basico"
+                >Contenedor responsivo basico</a
+              >
+            </li>
+            <li>
+              <a href="#limitar-ancho-de-los-contenedores"
+                >Limitar ancho de los contenedores</a
+              >
+            </li>
+          </ul>
+        </li>
+        <li>
+          <a href="#display">Display</a>
+          <ul>
+            <li><a href="#tipos-de-display">Tipos de display</a></li>
+          </ul>
+        </li>
+        <li>
+          <a href="#flexbox">Flexbox</a>
+          <ul>
+            <li>
+              <a href="#propiedad-para-los-padres">Propiedad para los padres</a>
+              <ul>
+                <li><a href="#flex-direction">flex-direction</a></li>
+                <li><a href="#flex-wrap">flex-wrap</a></li>
+                <li><a href="#justify-content">justify-content</a></li>
+                <li><a href="#align-items">align-items</a></li>
+                <li><a href="#gap">gap</a></li>
+              </ul>
+            </li>
+            <li>
+              <a href="#propiedad-para-los-hijos">Propiedad para los hijos</a>
+              <ul>
+                <li><a href="#basis">basis</a></li>
+                <li><a href="#flex-grow">flex-grow</a></li>
+                <li><a href="#justify-self">justify-self</a></li>
+                <li><a href="#align-self">align-self</a></li>
+              </ul>
+            </li>
+          </ul>
+        </li>
+        <li>
+          <a href="#grid">Grid</a>
+          <ul>
+            <li>
+              <a href="#propiedades-del-contenedor-padre"
+                >Propiedades del contenedor/padre</a
+              >
+              <ul>
+                <li>
+                  <a href="#grid-template-columns">grid-template-columns</a>
+                </li>
+                <li><a href="#grid-template-rows">grid-template-rows</a></li>
+                <li><a href="#flujo-automatico">Flujo automatico</a></li>
+                <li>
+                  <a href="#tamano-automatico-de-filas-y-columnas"
+                    >Tamaño automatico de filas y columnas</a
+                  >
+                </li>
+                <li><a href="#gap-grid">gap</a></li>
+                <li>
+                  <a href="#justify-items">justify-items (eje vertical)</a>
+                </li>
+                <li>
+                  <a href="#align-items-grid">align-items (eje horizontal)</a>
+                </li>
+              </ul>
+            </li>
+            <li>
+              <a href="#propiedades-para-los-hijos-grid"
+                >Propiedades para los hijos</a
+              >
+              <ul>
+                <li><a href="#justify-self-grid">justify-self</a></li>
+                <li><a href="#align-self-grid">align-self</a></li>
+              </ul>
+            </li>
+          </ul>
+        </li>
+        <li>
+          <a href="#posicionamiento">Posicionamiento</a>
+          <ul>
+            <li><a href="#propiedad-position">Propiedad position</a></li>
+            <li>
+              <a href="#propiedades-top-right-bottom-left"
+                >Propiedades top, right, bottom, left</a
+              >
+            </li>
+          </ul>
+        </li>
+        <li><a href="#z-index">Z-index</a></li>
+        <li>
+          <a href="#overflow-y-scroll">Overflow y scroll</a>
+          <ul>
+            <li><a href="#propiedad-overflow">Propiedad overflow</a></li>
+            <li>
+              <a href="#propiedades-overflow-x-y-overflow-y"
+                >Propiedades overflow-x y overflow-y</a
+              >
+            </li>
+            <li><a href="#propiedades-de-scroll">Propiedades de scroll</a></li>
+            <li><a href="#tamano-del-scroll">Tamaño del scroll</a></li>
+            <li><a href="#propiedades-snap">Propiedades snap</a></li>
+          </ul>
+        </li>
+        <li>
+          <a href="#transformaciones">Transformaciones</a>
+          <ul>
+            <li><a href="#escalar">Escalar (scale)</a></li>
+            <li><a href="#rotar">Rotar (rotate)</a></li>
+            <li><a href="#trasladar">Trasladar (translate)</a></li>
+            <li><a href="#sesgar">Sesgar (skew)</a></li>
+            <li><a href="#origen">Origen</a></li>
+          </ul>
+        </li>
+        <li>
+          <a href="#transiciones">Transiciones</a>
+          <ul>
+            <li><a href="#propiedad-transition">Propiedad transition</a></li>
+            <li>
+              <a href="#duracion-de-la-transicion">Duración de la transición</a>
+            </li>
+            <li>
+              <a href="#funcion-de-temporizacion">Función de temporización</a>
+            </li>
+            <li><a href="#delay">Delay</a></li>
+          </ul>
+        </li>
+        <li>
+          <a href="#animaciones">Animaciones</a>
+          <ul>
+            <li><a href="#propiedad-animation">Propiedad animation</a></li>
+            <li>
+              <a href="#duracion-de-la-animacion">Duración de la animación</a>
+            </li>
+            <li>
+              <a href="#retraso-de-la-animacion">Retraso de la animación</a>
+            </li>
+            <li>
+              <a href="#personalizar-animaciones">Personalizar animaciones</a>
+            </li>
+          </ul>
+        </li>
+      </ul>
+    </nav>
 
-    <h2>Consideraciones</h2>
-    <hr />
-    <p>
-      Tailwind usa Preflight, Preflight es un conjunto de estilos base para
-      proyectos de Tailwind que están diseñados para suavizar las
-      inconsistencias entre navegadores y facilitar el trabajo dentro de las
-      limitaciones de su sistema de diseño. Cuando trabajemos con Tailwind se
-      cambiaran ciertos estilos que vienen por defecto.
-    </p>
+    <main>
+      <h1>Tailwind</h1>
 
-    <h3>Elimina margenes</h3>
-    <p>Se elimina todos los margenes y paddings de los elementos</p>
-    <pre><code>*,::after,::before,::backdrop,::file-selector-button {
+      <h2 id="consideraciones">Consideraciones</h2>
+      <hr />
+      <p>
+        Tailwind usa Preflight, Preflight es un conjunto de estilos base para
+        proyectos de Tailwind que están diseñados para suavizar las
+        inconsistencias entre navegadores y facilitar el trabajo dentro de las
+        limitaciones de su sistema de diseño. Cuando trabajemos con Tailwind se
+        cambiaran ciertos estilos que vienen por defecto.
+      </p>
+
+      <h3 id="elimina-margenes">Elimina margenes</h3>
+      <p>Se elimina todos los margenes y paddings de los elementos</p>
+      <pre><code>*,::after,::before,::backdrop,::file-selector-button {
   margin: 0;
   padding: 0;
 }</code></pre>
-    <h3>Reestablece estilos de borde</h3>
-    <p>
-      Hace que los bordes de los elementos sean igual a la cantidad de contenido
-      que haya dentro
-    </p>
-    <pre><code>*,::after,::before,::backdrop,::file-selector-button {
+      <h3 id="reestablece-estilos-de-borde">Reestablece estilos de borde</h3>
+      <p>
+        Hace que los bordes de los elementos sean igual a la cantidad de
+        contenido que haya dentro
+      </p>
+      <pre><code>*,::after,::before,::backdrop,::file-selector-button {
   box-sizing: border-box;
   border: 0 solid;
 }</code></pre>
-    <h3>Los encabezados no tienen estilos</h3>
-    <p>
-      Elimina los estilos de encabezados, por lo tanto, si queremos los estilos
-      de los encabezados, tenemos que crearlos nosotros mismos
-    </p>
-    <pre><code>h1,h2,h3,h4,h5,h6 {
+      <h3 id="los-encabezados-no-tienen-estilos">
+        Los encabezados no tienen estilos
+      </h3>
+      <p>
+        Elimina los estilos de encabezados, por lo tanto, si queremos los
+        estilos de los encabezados, tenemos que crearlos nosotros mismos
+      </p>
+      <pre><code>h1,h2,h3,h4,h5,h6 {
   font-size: inherit;
   font-weight: inherit;
 }</code></pre>
-    <h3>Las listas no tienen estilos</h3>
-    <p>
-      Las listas ordenadas y desordenadas no tienen estilo de forma
-      predeterminada, sin viñetas ni números:
-    </p>
-    <pre><code>ol,ul,menu {
+      <h3 id="las-listas-no-tienen-estilos">Las listas no tienen estilos</h3>
+      <p>
+        Las listas ordenadas y desordenadas no tienen estilo de forma
+        predeterminada, sin viñetas ni números:
+      </p>
+      <pre><code>ol,ul,menu {
   list-style: none;
 }</code></pre>
-    <p>
-      Si desea aplicar estilo a una lista, puede hacerlo utilizando las
-      utilidades list-style-type y list-style-position:
-    </p>
-    <pre><code>&lt;ul class=&quot;list-inside list-disc&quot;&gt;  
+      <p>
+        Si desea aplicar estilo a una lista, puede hacerlo utilizando las
+        utilidades list-style-type y list-style-position:
+      </p>
+      <pre><code>&lt;ul class=&quot;list-inside list-disc&quot;&gt;  
   &lt;li&gt;One&lt;/li&gt;  
   &lt;li&gt;Two&lt;/li&gt;  
   &lt;li&gt;Three&lt;/li&gt;
 &lt;/ul&gt;</code></pre>
-    <p>Las imágenes son de nivel de bloque</p>
-    <p>
-      Esto ayuda a evitar problemas de alineación inesperados con los que a
-      menudo se encuentra utilizando el valor predeterminado del navegador 
-    </p>
-    <pre><code>img,svg,video,canvas,audio,iframe,embed,object {
+      <p>Las imágenes son de nivel de bloque</p>
+      <p>
+        Esto ayuda a evitar problemas de alineación inesperados con los que a
+        menudo se encuentra utilizando el valor predeterminado del navegador 
+      </p>
+      <pre><code>img,svg,video,canvas,audio,iframe,embed,object {
   display: block;
   vertical-align: middle;
 }</code></pre>
-    <h3>Las imágenes y videos estan ajustados</h3>
-    <p>
-      Las imágenes y los vídeos se restringen al ancho principal de forma que se
-      conserve su relación de aspecto intrínseca:
-    </p>
-    <pre><code>img,video {
+      <h3 id="las-imagenes-y-videos-estan-ajustados">
+        Las imágenes y videos estan ajustados
+      </h3>
+      <p>
+        Las imágenes y los vídeos se restringen al ancho principal de forma que
+        se conserve su relación de aspecto intrínseca:
+      </p>
+      <pre><code>img,video {
   max-width: 100%;
   height: auto;
 }</code></pre>
 
-    <h2>Fundamentos</h2>
-    <hr />
-    <h3>¿Qué es Tailwind?</h3>
-    <p>
-      Tailwind es un framework de CSS que nos permite aplicar estilos de clases
-      a nuestros elementos de HTML, ofreciendo asi una mayor velocidad para la
-      creacion y modificacion de proyectos. Es importante recalcar que Tailwind
-      no reemplaza a CSS, sino que es una herramienta que nos ayuda a aplicar de
-      otra manera los conocimientos que ya tenemos de CSS, por esto es
-      importante saber a fondo CSS para empezar a trabajar con Tailwind.
-    </p>
+      <h2 id="fundamentos">Fundamentos</h2>
+      <hr />
+      <h3 id="que-es-tailwind">¿Qué es Tailwind?</h3>
+      <p>
+        Tailwind es un framework de CSS que nos permite aplicar estilos de
+        clases a nuestros elementos de HTML, ofreciendo asi una mayor velocidad
+        para la creacion y modificacion de proyectos. Es importante recalcar que
+        Tailwind no reemplaza a CSS, sino que es una herramienta que nos ayuda a
+        aplicar de otra manera los conocimientos que ya tenemos de CSS, por esto
+        es importante saber a fondo CSS para empezar a trabajar con Tailwind.
+      </p>
 
-    <h2>Configuración</h2>
-    <hr />
-    <p>
-      Para configurar Tailwind en nuestro proyecto, vamos a necesitar de node,
-      un editor de codigo (Vscode), hacer uso de la terminal y la extension de
-      live server en Vscode.
-    </p>
-    <p>Pasos:</p>
+      <h2 id="configuracion">Configuración</h2>
+      <hr />
+      <p>
+        Para configurar Tailwind en nuestro proyecto, vamos a necesitar de node,
+        un editor de codigo (Vscode), hacer uso de la terminal y la extension de
+        live server en Vscode.
+      </p>
+      <p>Pasos:</p>
 
-    <h3>Creacion de la estructura del proyecto</h3>
+      <h3 id="creacion-de-la-estructura-del-proyecto">
+        Creacion de la estructura del proyecto
+      </h3>
 
-    <ol>
-      <li>Crear la carpeta del proyecto</li>
-      <li>
-        Inicializar el proyecto de Node.js con el comando npm init -y en la
-        terminal, este comando crea un archivo package.json con una
-        configuración por defecto que podremos modificar más adelante según
-        nuestras necesidades.
-      </li>
-    </ol>
+      <ol>
+        <li>Crear la carpeta del proyecto</li>
+        <li>
+          Inicializar el proyecto de Node.js con el comando npm init -y en la
+          terminal, este comando crea un archivo package.json con una
+          configuración por defecto que podremos modificar más adelante según
+          nuestras necesidades.
+        </li>
+      </ol>
 
-    <h3>Instalacion de tailwindcss</h3>
-    <p>
-      Una vez inicializado nuestro proyecto, procedemos a instalar Tailwind CSS
-      como una dependencia de desarrollo, ejecutamos
-      <code>npm install -D tailwindcss@3</code>. El flag -D (o --save-dev)
-      indica que Tailwind CSS solo se utilizará en tiempo de desarrollo, no en
-      producción. Esto es importante porque en producción solo necesitaremos el
-      CSS compilado, no todas las dependencias.
-    </p>
+      <h3 id="instalacion-de-tailwindcss">Instalacion de tailwindcss</h3>
+      <p>
+        Una vez inicializado nuestro proyecto, procedemos a instalar Tailwind
+        CSS como una dependencia de desarrollo, ejecutamos
+        <code>npm install -D tailwindcss@3</code>. El flag -D (o --save-dev)
+        indica que Tailwind CSS solo se utilizará en tiempo de desarrollo, no en
+        producción. Esto es importante porque en producción solo necesitaremos
+        el CSS compilado, no todas las dependencias.
+      </p>
 
-    <h3>Generacion del archivo de configuracion</h3>
-    <p>
-      Tailwind CSS se caracteriza por ser altamente configurable. Para generar
-      el archivo de configuración inicial, ejecutamos
-      <code>npx tailwindcss init</code>.
-    </p>
-    <p>
-      Este comando crea un archivo tailwind.config.js en la raíz de nuestro
-      proyecto. Inicialmente, este archivo está prácticamente vacío, pero será
-      fundamental cuando queramos personalizar Tailwind según nuestras
-      necesidades.
-    </p>
+      <h3 id="generacion-del-archivo-de-configuracion">
+        Generacion del archivo de configuracion
+      </h3>
+      <p>
+        Tailwind CSS se caracteriza por ser altamente configurable. Para generar
+        el archivo de configuración inicial, ejecutamos
+        <code>npx tailwindcss init</code>.
+      </p>
+      <p>
+        Este comando crea un archivo tailwind.config.js en la raíz de nuestro
+        proyecto. Inicialmente, este archivo está prácticamente vacío, pero será
+        fundamental cuando queramos personalizar Tailwind según nuestras
+        necesidades.
+      </p>
 
-    <h3>Creacion del archivo principal de tailwind en nuestro proyecto</h3>
-    <p>
-      Debemos crear un archivo llamado tailwind.css en la raíz del proyecto que
-      contendrá las directivas de importación de Tailwind:
-    </p>
-    <pre><code>@import 'tailwindcss/base',
+      <h3 id="creacion-del-archivo-principal-de-tailwind-en-nuestro-proyecto">
+        Creacion del archivo principal de tailwind en nuestro proyecto
+      </h3>
+      <p>
+        Debemos crear un archivo llamado tailwind.css en la raíz del proyecto
+        que contendrá las directivas de importación de Tailwind:
+      </p>
+      <pre><code>@import 'tailwindcss/base',
 @import 'tailwindcss/components',
 @import 'tailwindcss/utilities',</code></pre>
-    <p>Estas importan</p>
-    <ul>
-      <li>Base: estilos base y reset de CSS</li>
-      <li>Components: componentes predefinidos de tailwind</li>
-      <li>Utilities: las clases de utilidad que son el nucleo de tailwind</li>
-    </ul>
+      <p>Estas importan</p>
+      <ul>
+        <li>Base: estilos base y reset de CSS</li>
+        <li>Components: componentes predefinidos de tailwind</li>
+        <li>Utilities: las clases de utilidad que son el nucleo de tailwind</li>
+      </ul>
 
-    <h3>Configuracion del archivo html</h3>
-    <p>
-      En nuestro archivo index.html, debemos eliminar cualquier referencia al
-      CDN de Tailwind (si la teníamos) y agregar un enlace al archivo CSS que
-      generaremos:
-    </p>
-    <pre><code>&lt;link href = 'styles.css' rel = 'stylesheet' /&gt;</code></pre>
-    <p>
-      Este archivo styles.css será el resultado de la compilación de nuestro
-      archivo tailwind.css.
-    </p>
+      <h3 id="configuracion-del-archivo-html">
+        Configuracion del archivo html
+      </h3>
+      <p>
+        En nuestro archivo index.html, debemos eliminar cualquier referencia al
+        CDN de Tailwind (si la teníamos) y agregar un enlace al archivo CSS que
+        generaremos:
+      </p>
+      <pre><code>&lt;link href = 'styles.css' rel = 'stylesheet' /&gt;</code></pre>
+      <p>
+        Este archivo styles.css será el resultado de la compilación de nuestro
+        archivo tailwind.css.
+      </p>
 
-    <h3>Configuracion del proceso de compilacion</h3>
-    <p>
-      Para compilar nuestro CSS, necesitamos agregar un script en nuestro
-      package.json:
-    </p>
-    <pre><code>"scripts": {
+      <h3 id="configuracion-del-proceso-de-compilacion">
+        Configuracion del proceso de compilacion
+      </h3>
+      <p>
+        Para compilar nuestro CSS, necesitamos agregar un script en nuestro
+        package.json:
+      </p>
+      <pre><code>"scripts": {
   "build-tailwind": "npx tailwindcss -i tailwind.css -o styles.css"
 }</code></pre>
-    <p>
-      Este script toma nuestro archivo tailwind.css, procesa todas las
-      directivas y clases utilizadas, y genera un archivo styles.css optimizado
-      que solo incluye el CSS necesario para nuestro proyecto.
-    </p>
-    <h3>Compilacion del CSS</h3>
-    <p>Ejecutamos el script que acabamos de crear:</p>
-    <pre><code>npm run build-tailwind </code></pre>
-    <p>
-      Este comando procesará nuestro archivo tailwind.css y generará el archivo
-      styles.css con todo el CSS necesario para nuestro proyecto.
-    </p>
+      <p>
+        Este script toma nuestro archivo tailwind.css, procesa todas las
+        directivas y clases utilizadas, y genera un archivo styles.css
+        optimizado que solo incluye el CSS necesario para nuestro proyecto.
+      </p>
+      <h3 id="compilacion-del-css">Compilacion del CSS</h3>
+      <p>Ejecutamos el script que acabamos de crear:</p>
+      <pre><code>npm run build-tailwind </code></pre>
+      <p>
+        Este comando procesará nuestro archivo tailwind.css y generará el
+        archivo styles.css con todo el CSS necesario para nuestro proyecto.
+      </p>
 
-    <h3>Automatizacion de cambios con TailwindCSS y Live Server</h3>
-    <p>
-      Para que tailwind escuche los cambios que se le hacen al archivo html
-      corremos el comando
-    </p>
-    <pre><code>npx tailwindcss -i tailwind.css -o styles.css --watch</code></pre>
-    <p>Con este comando, Tailwind:</p>
+      <h3 id="automatizacion-de-cambios-con-tailwindcss-y-live-server">
+        Automatizacion de cambios con TailwindCSS y Live Server
+      </h3>
+      <p>
+        Para que tailwind escuche los cambios que se le hacen al archivo html
+        corremos el comando
+      </p>
+      <pre><code>npx tailwindcss -i tailwind.css -o styles.css --watch</code></pre>
+      <p>Con este comando, Tailwind:</p>
 
-    <ul>
-      <li>Monitorea los archivos especificados en la configuración.</li>
-      <li>
-        Detecta cuando se guardan cambios que incluyen nuevas clases de
-        utilidad.
-      </li>
-      <li>
-        Procesa automáticamente esas clases y las agrega al archivo CSS de
-        salida.
-      </li>
-    </ul>
+      <ul>
+        <li>Monitorea los archivos especificados en la configuración.</li>
+        <li>
+          Detecta cuando se guardan cambios que incluyen nuevas clases de
+          utilidad.
+        </li>
+        <li>
+          Procesa automáticamente esas clases y las agrega al archivo CSS de
+          salida.
+        </li>
+      </ul>
 
-    <h2>Pseudo clases</h2>
-    <hr />
+      <h2 id="pseudo-clases">Pseudo clases</h2>
+      <hr />
 
-    <h3>pseudo-clases para de interaccion general</h3>
+      <h3 id="pseudo-clases-para-de-interaccion-general">
+        pseudo-clases para de interaccion general
+      </h3>
 
-    <ul>
-      <li>
-        hover: Cuando el cursor está sobre el elemento, ejemplo,
-        <code>hover:bg-blue-500</code>
-      </li>
-      <li>
-        active: Mientras se le da click al elemento, ejemplo,
-        <code>active:bg-blue-500</code>
-      </li>
-      <li>
-        focus: Cuando el elemento está enfocado, ejemplo,
-        <code>focus:bg-blue-500</code>
-      </li>
-      <li>
-        focus-within: se aplica al contenedor cuando un elemento dentro del
-        contenedor esta focus, ejemplo, <code>focus-within:bg-blue-500</code>
-      </li>
-    </ul>
+      <ul>
+        <li>
+          hover: Cuando el cursor está sobre el elemento, ejemplo,
+          <code>hover:bg-blue-500</code>
+        </li>
+        <li>
+          active: Mientras se le da click al elemento, ejemplo,
+          <code>active:bg-blue-500</code>
+        </li>
+        <li>
+          focus: Cuando el elemento está enfocado, ejemplo,
+          <code>focus:bg-blue-500</code>
+        </li>
+        <li>
+          focus-within: se aplica al contenedor cuando un elemento dentro del
+          contenedor esta focus, ejemplo, <code>focus-within:bg-blue-500</code>
+        </li>
+      </ul>
 
-    <h3>Pseudo-clases para enlaces</h3>
+      <h3 id="pseudo-clases-para-enlaces">Pseudo-clases para enlaces</h3>
 
-    <ul>
-      <li>
-        link: Enlaces no visitados, ejemplo, <code>link:bg-blue-500</code>
-      </li>
-      <li>
-        visited: Enlaces ya visitados, ejemplo, <code>visited:bg-blue-500</code>
-      </li>
-      <li>
-        hover: Cuando el cursor está sobre el elemento, ejemplo,
-        <code>hover:bg-blue-500</code>
-      </li>
-      <li>
-        active: Cuando se le da click al elemento, ejemplo,
-        <code>active:bg-blue-500</code>
-      </li>
-      <li>
-        focus: Cuando el elemento está enfocado, ejemplo,
-        <code>focus:bg-blue-500</code>
-      </li>
-    </ul>
+      <ul>
+        <li>
+          link: Enlaces no visitados, ejemplo, <code>link:bg-blue-500</code>
+        </li>
+        <li>
+          visited: Enlaces ya visitados, ejemplo,
+          <code>visited:bg-blue-500</code>
+        </li>
+        <li>
+          hover: Cuando el cursor está sobre el elemento, ejemplo,
+          <code>hover:bg-blue-500</code>
+        </li>
+        <li>
+          active: Cuando se le da click al elemento, ejemplo,
+          <code>active:bg-blue-500</code>
+        </li>
+        <li>
+          focus: Cuando el elemento está enfocado, ejemplo,
+          <code>focus:bg-blue-500</code>
+        </li>
+      </ul>
 
-    <h3>pseudo-clases para formularios</h3>
+      <h3 id="pseudo-clases-para-formularios">
+        pseudo-clases para formularios
+      </h3>
 
-    <ul>
-      <li>
-        checked: Inputs marcados (checkbox, radio), ejemplo,
-        <code>checked:bg-blue-500</code>
-      </li>
-      <li>
-        disabled: Elementos deshabilitados, ejemplo,
-        <code>disabled:bg-blue-500</code>
-      </li>
-      <li>
-        enabled: Elementos habilitados, ejemplo,
-        <code>enabled:bg-blue-500</code>
-      </li>
-      <li>
-        optional: campo no obligatorio, ejemplo,
-        <code>optional:bg-blue-500</code>
-      </li>
-      <li>
-        required: Campo marcado como obligatorio, ejemplo,
-        <code>required:bg-blue-500</code>
-      </li>
-      <li>valid: campo valido, ejemplo, <code>valid:bg-blue-500</code></li>
-      <li>
-        invalid: campo invalido, ejemplo, <code>invalid:bg-blue-500</code>
-      </li>
-      <li>
-        <code>in-range</code>: campo dentro del rango min/max, ejemplo,
-        <code>in-range:bg-blue-500</code>
-      </li>
-      <li>
-        <code>out-of-range</code>: campo fuera del rango min/max, ejemplo,
-        <code>out-of-range:bg-blue-500</code>
-      </li>
-      <li>
-        <code>placeholder-shown</code>: campo cuando se muestra el placeholder,
-        ejemplo,
-        <code>placeholder-shown:bg-blue-500</code>
-      </li>
-      <li>
-        <code>read-only</code>: solo lectura, ejemplo,
-        <code>read-only:bg-blue-500</code>
-      </li>
-    </ul>
+      <ul>
+        <li>
+          checked: Inputs marcados (checkbox, radio), ejemplo,
+          <code>checked:bg-blue-500</code>
+        </li>
+        <li>
+          disabled: Elementos deshabilitados, ejemplo,
+          <code>disabled:bg-blue-500</code>
+        </li>
+        <li>
+          enabled: Elementos habilitados, ejemplo,
+          <code>enabled:bg-blue-500</code>
+        </li>
+        <li>
+          optional: campo no obligatorio, ejemplo,
+          <code>optional:bg-blue-500</code>
+        </li>
+        <li>
+          required: Campo marcado como obligatorio, ejemplo,
+          <code>required:bg-blue-500</code>
+        </li>
+        <li>valid: campo valido, ejemplo, <code>valid:bg-blue-500</code></li>
+        <li>
+          invalid: campo invalido, ejemplo, <code>invalid:bg-blue-500</code>
+        </li>
+        <li>
+          <code>in-range</code>: campo dentro del rango min/max, ejemplo,
+          <code>in-range:bg-blue-500</code>
+        </li>
+        <li>
+          <code>out-of-range</code>: campo fuera del rango min/max, ejemplo,
+          <code>out-of-range:bg-blue-500</code>
+        </li>
+        <li>
+          <code>placeholder-shown</code>: campo cuando se muestra el
+          placeholder, ejemplo,
+          <code>placeholder-shown:bg-blue-500</code>
+        </li>
+        <li>
+          <code>read-only</code>: solo lectura, ejemplo,
+          <code>read-only:bg-blue-500</code>
+        </li>
+      </ul>
 
-    <h3>pseudo-clases estructurales</h3>
+      <h3 id="pseudo-clases-estructurales">pseudo-clases estructurales</h3>
 
-    <ul>
-      <li>
-        <code>first</code>: primer hijo del padre, ejemplo,
-        <code>first:bg-blue-500</code>
-      </li>
-      <li>
-        <code>last</code>: ultimo hijo del padre, ejemplo,
-        <code>last:bg-blue-500</code>
-      </li>
-      <li>
-        <code>only</code>: unico hijo, ejemplo, <code>only:bg-blue-500</code>
-      </li>
-      <li>
-        <code>odd</code>: hijos impares, ejemplo, <code>odd:bg-blue-500</code>
-      </li>
-      <li>
-        <code>even</code>: hijos pares, ejemplo, <code>even:bg-blue-500</code>
-      </li>
-      <li>
-        <code>nth-[n]</code>: hijo n-esimo, ejemplo,
-        <code>nth-n:bg-blue-500</code>
-      </li>
-      <li>
-        <code>peer-checked</code>: cuando un elemento hermano está seleccionado,
-        ejemplo, <code>peer-checked:bg-blue-500</code>
-      </li>
-    </ul>
+      <ul>
+        <li>
+          <code>first</code>: primer hijo del padre, ejemplo,
+          <code>first:bg-blue-500</code>
+        </li>
+        <li>
+          <code>last</code>: ultimo hijo del padre, ejemplo,
+          <code>last:bg-blue-500</code>
+        </li>
+        <li>
+          <code>only</code>: unico hijo, ejemplo, <code>only:bg-blue-500</code>
+        </li>
+        <li>
+          <code>odd</code>: hijos impares, ejemplo, <code>odd:bg-blue-500</code>
+        </li>
+        <li>
+          <code>even</code>: hijos pares, ejemplo, <code>even:bg-blue-500</code>
+        </li>
+        <li>
+          <code>nth-[n]</code>: hijo n-esimo, ejemplo,
+          <code>nth-n:bg-blue-500</code>
+        </li>
+        <li>
+          <code>peer-checked</code>: cuando un elemento hermano está
+          seleccionado, ejemplo, <code>peer-checked:bg-blue-500</code>
+        </li>
+      </ul>
 
-    <h2>Pseudo Elementos</h2>
-    <hr />
+      <h2 id="pseudo-elementos">Pseudo Elementos</h2>
+      <hr />
 
-    <h3>Before</h3>
-    <p>
-      Podemos agregar contenido antes de un elemento usando la clase before, por
-      ejemplo:
-    </p>
-    <code>before:content-['*'] before:text-red-500</code>
-    <p>
-      Esto agrega un asterisco rojo antes del contenido del elemento al que se
-      le aplica la clase.
-    </p>
-    <h3>After</h3>
-    <p>
-      Podemos agregar contenido despues de un elemento usando la clase after,
-      por ejemplo:
-    </p>
-    <code>after:content-['*'] after:text-red-500</code>
-    <p>
-      Esto agrega un asterisco rojo despues del contenido del elemento al que se
-      le aplica la clase.
-    </p>
-    <h3>Placeholder</h3>
-    <p>Podemos modificar como se ve texto de un placeholder, por ejemplo</p>
-    <code>class="placeholder:text-gray-500 placeholder:italic"</code>
-    <p>
-      Hace que el texto dentro del placeholder sea gris e italico. Para esto
-      usamos la clase placeholder
-    </p>
-    <h3>File</h3>
-    <p>Podemos dar estilo a los inputs de tipo archivo, por ejemplo</p>
-    <code>class="file:rounded-full file:text-white file:bg-violet-500"</code>
-    <p>
-      Hace que el borde sea redondo, la letra blanca, el background violeta.
-    </p>
-    <h3>Marker</h3>
-    <p>Podemos dar estilo a los marcadores de las listas, por ejemplo</p>
-    <code>class="list-disc marker:text-blue-500"</code>
-    <p>Vuelve los puntos azules, para esto usamos la clase marker</p>
-    <h3>Selection</h3>
-    <p>Podemos dar estilo al texto seleccionado, por ejemplo</p>
-    <code>class="selection:bg-yellow-500 selection:text-black"</code>
-    <p>
-      Hace que el fondo del texto seleccionado sea amarillo y la letra negra.
-      Para esto usamos la clase selection
-    </p>
-    <h3>First letter</h3>
-    <p>Podemos dar estilo a la primera letra de un texto, por ejemplo</p>
-    <code>class="first-letter:text-4xl first-letter:font-bold"</code>
-    <p>
-      Hace que la primera letra sea de tamaño 4xl y negrita. Para esto usamos la
-      clase first-letter
-    </p>
-    <h3>First line</h3>
-    <p>Podemos dar estilo a la primera linea de un texto, por ejemplo</p>
-    <code>class="first-line:uppercase first-line:tracking-widest"</code>
-    <p>
-      Hace que la primera linea este en mayusculas y con el mayor espacio entre
-      letras. Para esto usamos la clase first-line
-    </p>
+      <h3 id="before">Before</h3>
+      <p>
+        Podemos agregar contenido antes de un elemento usando la clase before,
+        por ejemplo:
+      </p>
+      <code>before:content-['*'] before:text-red-500</code>
+      <p>
+        Esto agrega un asterisco rojo antes del contenido del elemento al que se
+        le aplica la clase.
+      </p>
+      <h3 id="after">After</h3>
+      <p>
+        Podemos agregar contenido despues de un elemento usando la clase after,
+        por ejemplo:
+      </p>
+      <code>after:content-['*'] after:text-red-500</code>
+      <p>
+        Esto agrega un asterisco rojo despues del contenido del elemento al que
+        se le aplica la clase.
+      </p>
+      <h3 id="placeholder">Placeholder</h3>
+      <p>Podemos modificar como se ve texto de un placeholder, por ejemplo</p>
+      <code>class="placeholder:text-gray-500 placeholder:italic"</code>
+      <p>
+        Hace que el texto dentro del placeholder sea gris e italico. Para esto
+        usamos la clase placeholder
+      </p>
+      <h3 id="file">File</h3>
+      <p>Podemos dar estilo a los inputs de tipo archivo, por ejemplo</p>
+      <code>class="file:rounded-full file:text-white file:bg-violet-500"</code>
+      <p>
+        Hace que el borde sea redondo, la letra blanca, el background violeta.
+      </p>
+      <h3 id="marker-pseudo">Marker</h3>
+      <p>Podemos dar estilo a los marcadores de las listas, por ejemplo</p>
+      <code>class="list-disc marker:text-blue-500"</code>
+      <p>Vuelve los puntos azules, para esto usamos la clase marker</p>
+      <h3 id="selection">Selection</h3>
+      <p>Podemos dar estilo al texto seleccionado, por ejemplo</p>
+      <code>class="selection:bg-yellow-500 selection:text-black"</code>
+      <p>
+        Hace que el fondo del texto seleccionado sea amarillo y la letra negra.
+        Para esto usamos la clase selection
+      </p>
+      <h3 id="first-letter">First letter</h3>
+      <p>Podemos dar estilo a la primera letra de un texto, por ejemplo</p>
+      <code>class="first-letter:text-4xl first-letter:font-bold"</code>
+      <p>
+        Hace que la primera letra sea de tamaño 4xl y negrita. Para esto usamos
+        la clase first-letter
+      </p>
+      <h3 id="first-line">First line</h3>
+      <p>Podemos dar estilo a la primera linea de un texto, por ejemplo</p>
+      <code>class="first-line:uppercase first-line:tracking-widest"</code>
+      <p>
+        Hace que la primera linea este en mayusculas y con el mayor espacio
+        entre letras. Para esto usamos la clase first-line
+      </p>
 
-    <h2>Width y Height</h2>
-    <hr />
-    <h3>Usando numeros</h3>
-    <p>
-      Podemos colocar el width y height declarando sus iniciales y después el
-      numero que queremos que tenga
-    </p>
-    <ul>
-      <li><code>w-0</code>: width de 0px</li>
-      <li><code>w-1</code>: width de 4px</li>
-      <li><code>w-1.5</code>: width de 6px</li>
-      <li><code>w-2</code>: width de 8px</li>
-      <li><code>w-3</code>: width de 12px</li>
-      <li><code>w-4</code>: width de 16px</li>
-      <li><code>w-4.5</code>: width de 18px</li>
-    </ul>
-    <p>es igual para el heigth solo que pasa a usar la letra h</p>
-    <h3>Usando porcentajes</h3>
-    <p>
-      podemos definir el widht y el height en porcentajes usando numeros
-      decimales
-    </p>
-    <ul>
-      <li><code>w-full</code>: width de 100%</li>
-      <li><code>w-9/10</code>: width de 90%</li>
-      <li><code>w-1/2</code>: width de 50%</li>
-      <li><code>w-1/4</code>: width de 25%</li>
-    </ul>
-    <p>es igual para el height solo que pasa a usar la letra h</p>
-    <h3>Minimos y maximos</h3>
-    <p>
-      Podemos definir el minimo y maximo del width y del height usando la
-      sintaxis min-w-numero
-    </p>
-    <ul>
-      <li><code>min-w-0</code>: minimo width de 0px</li>
-      <li><code>min-w-1</code>: minimo width de 4px</li>
-      <li><code>min-w-2</code>: minimo width de 8px</li>
-      <li><code>min-w-4</code>: minimo width de 16px</li>
-    </ul>
-    <p>
-      para el maximo es lo mismo solo que en vez de usar min usamos max, y para
-      el height tambien es igual solo que pasamos a usar la letra h en vez de la
-      w
-    </p>
-    <h3>Definiendo width y height al mismo tiempo</h3>
-    <p>
-      Podemos definir el width y el height al mismo tiempo usando la palabra
-      size
-    </p>
-    <ul>
-      <li><code>size-full</code>: width y height de 100%</li>
-      <li><code>size-9/10</code>: width y height de 90%</li>
-      <li><code>size-1/2</code>: width y height de 50%</li>
-      <li><code>size-1/4</code>: width y height de 25%</li>
-    </ul>
-    <h3>Números arbitrarios</h3>
-    <p>
-      Podemos definir valores arbitrarios para width y height usando corchetes,
-      por ejemplo <code>w-[500px]</code> para un width de 500 píxeles. Esto nos
-      permite mayor flexibilidad en el diseño. Como tambien podemos usar
-      <code>w-[80%]</code> o <code>w-[calc(100vw-4rem)]</code>
-    </p>
+      <h2 id="width-y-height">Width y Height</h2>
+      <hr />
+      <h3 id="usando-numeros">Usando numeros</h3>
+      <p>
+        Podemos colocar el width y height declarando sus iniciales y después el
+        numero que queremos que tenga
+      </p>
+      <ul>
+        <li><code>w-0</code>: width de 0px</li>
+        <li><code>w-1</code>: width de 4px</li>
+        <li><code>w-1.5</code>: width de 6px</li>
+        <li><code>w-2</code>: width de 8px</li>
+        <li><code>w-3</code>: width de 12px</li>
+        <li><code>w-4</code>: width de 16px</li>
+        <li><code>w-4.5</code>: width de 18px</li>
+      </ul>
+      <p>es igual para el heigth solo que pasa a usar la letra h</p>
+      <h3 id="usando-porcentajes">Usando porcentajes</h3>
+      <p>
+        podemos definir el widht y el height en porcentajes usando numeros
+        decimales
+      </p>
+      <ul>
+        <li><code>w-full</code>: width de 100%</li>
+        <li><code>w-9/10</code>: width de 90%</li>
+        <li><code>w-1/2</code>: width de 50%</li>
+        <li><code>w-1/4</code>: width de 25%</li>
+      </ul>
+      <p>es igual para el height solo que pasa a usar la letra h</p>
+      <h3 id="minimos-y-maximos">Minimos y maximos</h3>
+      <p>
+        Podemos definir el minimo y maximo del width y del height usando la
+        sintaxis min-w-numero
+      </p>
+      <ul>
+        <li><code>min-w-0</code>: minimo width de 0px</li>
+        <li><code>min-w-1</code>: minimo width de 4px</li>
+        <li><code>min-w-2</code>: minimo width de 8px</li>
+        <li><code>min-w-4</code>: minimo width de 16px</li>
+      </ul>
+      <p>
+        para el maximo es lo mismo solo que en vez de usar min usamos max, y
+        para el height tambien es igual solo que pasamos a usar la letra h en
+        vez de la w
+      </p>
+      <h3 id="definiendo-width-y-height-al-mismo-tiempo">
+        Definiendo width y height al mismo tiempo
+      </h3>
+      <p>
+        Podemos definir el width y el height al mismo tiempo usando la palabra
+        size
+      </p>
+      <ul>
+        <li><code>size-full</code>: width y height de 100%</li>
+        <li><code>size-9/10</code>: width y height de 90%</li>
+        <li><code>size-1/2</code>: width y height de 50%</li>
+        <li><code>size-1/4</code>: width y height de 25%</li>
+      </ul>
+      <h3 id="numeros-arbitrarios">Números arbitrarios</h3>
+      <p>
+        Podemos definir valores arbitrarios para width y height usando
+        corchetes, por ejemplo <code>w-[500px]</code> para un width de 500
+        píxeles. Esto nos permite mayor flexibilidad en el diseño. Como tambien
+        podemos usar <code>w-[80%]</code> o <code>w-[calc(100vw-4rem)]</code>
+      </p>
 
-    <h2>Margenes, paddings, bordes y sombras</h2>
-    <hr />
-    <p>
-      Es importante entender que estos valores numéricos corresponden a una
-      escala predefinida por Tailwind, donde:
-    </p>
-    <ul>
-      <li><code>m-0</code>: sin margen (0px)</li>
-      <li><code>m-1</code>: 0.25rem (4px)</li>
-      <li><code>m-1.5</code>: 0.375rem (6px)</li>
-      <li><code>m-2</code>: 0.5rem (8px)</li>
-      <li><code>m-3</code>: 0.75rem (12px)</li>
-      <li><code>m-4</code>: 1rem (16px)</li>
-    </ul>
-    <p>
-      Y así sucesivamente hasta <code>m-32</code>: 8rem (128px), todos multiplos
-      de 0.25rem (4px).
-    </p>
-    <h3>Margen</h3>
-    <p>
-      Para definir el margen lo hacemos con la letra m seguido del tamaño del
-      margen, y podemos seguir los ejemplos anteriores para definir el tamaño
-      del margen.
-    </p>
-    <p>
-      Una de las ventajas de Tailwind es la posibilidad de aplicar espaciado en
-      direcciones específicas. Para esto, utilizamos sufijos direccionales:
-    </p>
-    <ul>
-      <li><code>mt</code>: margen superior (top)</li>
-      <li><code>mb</code>: margen inferior (bottom)</li>
-      <li><code>ml</code>: margen izquierdo (left)</li>
-      <li><code>mr</code>: margen derecho (right)</li>
-    </ul>
+      <h2 id="margenes-paddings-bordes-y-sombras">
+        Margenes, paddings, bordes y sombras
+      </h2>
+      <hr />
+      <p>
+        Es importante entender que estos valores numéricos corresponden a una
+        escala predefinida por Tailwind, donde:
+      </p>
+      <ul>
+        <li><code>m-0</code>: sin margen (0px)</li>
+        <li><code>m-1</code>: 0.25rem (4px)</li>
+        <li><code>m-1.5</code>: 0.375rem (6px)</li>
+        <li><code>m-2</code>: 0.5rem (8px)</li>
+        <li><code>m-3</code>: 0.75rem (12px)</li>
+        <li><code>m-4</code>: 1rem (16px)</li>
+      </ul>
+      <p>
+        Y así sucesivamente hasta <code>m-32</code>: 8rem (128px), todos
+        multiplos de 0.25rem (4px).
+      </p>
+      <h3 id="margen">Margen</h3>
+      <p>
+        Para definir el margen lo hacemos con la letra m seguido del tamaño del
+        margen, y podemos seguir los ejemplos anteriores para definir el tamaño
+        del margen.
+      </p>
+      <p>
+        Una de las ventajas de Tailwind es la posibilidad de aplicar espaciado
+        en direcciones específicas. Para esto, utilizamos sufijos direccionales:
+      </p>
+      <ul>
+        <li><code>mt</code>: margen superior (top)</li>
+        <li><code>mb</code>: margen inferior (bottom)</li>
+        <li><code>ml</code>: margen izquierdo (left)</li>
+        <li><code>mr</code>: margen derecho (right)</li>
+      </ul>
 
-    <p>Ejemplo de uso:</p>
-    <pre><code>&lt;div class=&quot;mt-4 mb-6 ml-2 mr-10&quot;&gt; Caja con márgenes personalizados &lt;/div&gt;</code></pre>
-    <p>
-      En este ejemplo tenemos un contenedor div con margen top de 16 pixeles,
-      margen bottom de 24 pixeles, margen left de 8 pixeles y margen right de 40
-      pixeles.
-    </p>
-    <p>También podemos trabajar con espaciado horizontal y vertical usando:</p>
-    <ul>
-      <li><code>mx</code>: márgenes horizontales (izquierda y derecha)</li>
-      <li><code>my</code>: márgenes verticales (arriba y abajo)</li>
-    </ul>
-    <p>Por ejemplo:</p>
-    <pre><code>&lt;div class=&quot;mx-4 my-4&quot;&gt; Caja con márgenes horizontales y verticales &lt;/div&gt;</code></pre>
-    <p>
-      En este ejemplo tenemos un contenedor div con margen horizontal de 16
-      pixeles y margen vertical de 16 pixeles.
-    </p>
-    <p>
-      Nota: se usa mucho <code>mx-auto</code> para centrar elementos
-      horizontalmente. Y <code>my-auto</code> para centrar verticalmente.
-    </p>
-    <h3>Paddings</h3>
-    <p>
-      Para definir los paddings es igual al margen, pero en lugar de usar la
-      letra m, usamos la letra p.
-    </p>
-    <pre><code>&lt;div class=&quot;m-4 p-6&quot;&gt; Caja con margen y padding &lt;/div&gt;</code></pre>
-    <p>
-      En este ejemplo tenemos un contenedor div con margin de 16 pixeles y un
-      padding de 24 pixeles.
-    </p>
-    <h3>Bordes</h3>
-    <p>
-      Para colocar un borde lo hacemos usando la palabra border seguido del
-      tamaño del borde, por ejemplo, <code>border-4</code> nos da un borde de
-      tamaño de 16px.
-    </p>
-    <p>
-      Para darle color a nuestro borde usamos border-color-intensidad, por
-      ejemplo, <code>border-blue-500</code> le da el color azul de intensidad
-      500 al borde.
-    </p>
-    <pre><code>&lt;div class=&quot;border-2 border-blue-500&quot;&gt; Caja con bordes azules &lt;/div&gt;</code></pre>
-    <p>Podemos definir los bordes por lados, usando las clases:</p>
-    <ul>
-      <li><code>border-t-2</code>: borde superior de 2px</li>
-      <li><code>border-b-2</code>: borde inferior de 2px</li>
-      <li><code>border-l-2</code>: borde izquierdo de 2px</li>
-      <li><code>border-r-2</code>: borde derecho de 2px</li>
-    </ul>
-    <p>Por ejemplo</p>
-    <pre><code>&lt;div class=&quot;border-t-4 border-b-4 border-blue-500&quot;&gt; Caja con bordes azules en top y bottom &lt;/div&gt;</code></pre>
-    <p>
-      Como tambien podemos definir que estilo de borde queremos, usando las
-      clases:
-    </p>
-    <ul>
-      <li><code>border-dashed</code>: borde punteado</li>
-      <li><code>border-dotted</code>: borde de puntos</li>
-      <li><code>border-solid</code>: borde solido</li>
-      <li><code>border-double</code>: borde doble</li>
-      <li><code>border-none</code>: sin borde</li>
-    </ul>
-    <p>
-      Para redondear las esquinas de nuestro elemento usamos la palabra rounded,
-      por ejemplo
-    </p>
-    <ul>
-      <li><code>rounded</code>: estándar</li>
-      <li><code>rounded-sm</code>: pequeño</li>
-      <li><code>rounded-md</code>: medio</li>
-      <li><code>rounded-lg</code>: grande</li>
-      <li><code>rounded-xl</code>: extra grande</li>
-      <li>
-        <code>rounded-2xl</code>, <code>rounded-3xl</code>: tamaños aún mayores
-      </li>
-    </ul>
-    <p>
-      por ejemplo, para hacer un contenedor de borde color azul redondeado
-      usamos
-    </p>
-    <pre><code>&lt;div class=&quot;border-2 border-blue-500 rounded-xl&quot;&gt; Caja con bordes redondeados &lt;/div&gt;</code></pre>
-    <h3>Sombras</h3>
-    <p>
-      Para agregar profundidad a nuestros elementos, podemos utilizar la clase
-      <code>shadow</code> con diferentes intensidades. Las opciones para sombras
-      incluyen:
-    </p>
-    <ul>
-      <li><code>shadow-sm</code>: sombra pequeña</li>
-      <li><code>shadow</code>: sombra estándar</li>
-      <li><code>shadow-md</code>: sombra media</li>
-      <li><code>shadow-lg</code>: sombra grande</li>
-      <li>
-        <code>shadow-xl</code>, <code>shadow-2xl</code>: sombras extra grandes
-      </li>
-    </ul>
-    <p>Por ejemplo:</p>
-    <pre><code>&lt;div class=&quot;shadow-2xl&quot;&gt; Caja con sombra &lt;/div&gt;</code></pre>
-    <p>
-      También podemos colocar sombras internas con <code>shadow-inner</code>,
-      por ejemplo:
-    </p>
-    <pre><code>&lt;div class=&quot;shadow-inner&quot;&gt; Caja con sombra interna &lt;/div&gt;</code></pre>
-    <p>
-      Y definir el color de las sombras también con <code>shadow-color</code>,
-      por ejemplo:
-    </p>
-    <pre><code>&lt;div class=&quot;shadow-lg shadow-red-500&quot;&gt; Caja con sombra roja &lt;/div&gt;</code></pre>
-    <pre><code>&lt;div class=&quot;shadow-lg shadow-red-500/30&quot;&gt; Caja con sombra roja y opacidad 30% &lt;/div&gt;</code></pre>
+      <p>Ejemplo de uso:</p>
+      <pre><code>&lt;div class=&quot;mt-4 mb-6 ml-2 mr-10&quot;&gt; Caja con márgenes personalizados &lt;/div&gt;</code></pre>
+      <p>
+        En este ejemplo tenemos un contenedor div con margen top de 16 pixeles,
+        margen bottom de 24 pixeles, margen left de 8 pixeles y margen right de
+        40 pixeles.
+      </p>
+      <p>
+        También podemos trabajar con espaciado horizontal y vertical usando:
+      </p>
+      <ul>
+        <li><code>mx</code>: márgenes horizontales (izquierda y derecha)</li>
+        <li><code>my</code>: márgenes verticales (arriba y abajo)</li>
+      </ul>
+      <p>Por ejemplo:</p>
+      <pre><code>&lt;div class=&quot;mx-4 my-4&quot;&gt; Caja con márgenes horizontales y verticales &lt;/div&gt;</code></pre>
+      <p>
+        En este ejemplo tenemos un contenedor div con margen horizontal de 16
+        pixeles y margen vertical de 16 pixeles.
+      </p>
+      <p>
+        Nota: se usa mucho <code>mx-auto</code> para centrar elementos
+        horizontalmente. Y <code>my-auto</code> para centrar verticalmente.
+      </p>
+      <h3 id="paddings">Paddings</h3>
+      <p>
+        Para definir los paddings es igual al margen, pero en lugar de usar la
+        letra m, usamos la letra p.
+      </p>
+      <pre><code>&lt;div class=&quot;m-4 p-6&quot;&gt; Caja con margen y padding &lt;/div&gt;</code></pre>
+      <p>
+        En este ejemplo tenemos un contenedor div con margin de 16 pixeles y un
+        padding de 24 pixeles.
+      </p>
+      <h3 id="bordes">Bordes</h3>
+      <p>
+        Para colocar un borde lo hacemos usando la palabra border seguido del
+        tamaño del borde, por ejemplo, <code>border-4</code> nos da un borde de
+        tamaño de 16px.
+      </p>
+      <p>
+        Para darle color a nuestro borde usamos border-color-intensidad, por
+        ejemplo, <code>border-blue-500</code> le da el color azul de intensidad
+        500 al borde.
+      </p>
+      <pre><code>&lt;div class=&quot;border-2 border-blue-500&quot;&gt; Caja con bordes azules &lt;/div&gt;</code></pre>
+      <p>Podemos definir los bordes por lados, usando las clases:</p>
+      <ul>
+        <li><code>border-t-2</code>: borde superior de 2px</li>
+        <li><code>border-b-2</code>: borde inferior de 2px</li>
+        <li><code>border-l-2</code>: borde izquierdo de 2px</li>
+        <li><code>border-r-2</code>: borde derecho de 2px</li>
+      </ul>
+      <p>Por ejemplo</p>
+      <pre><code>&lt;div class=&quot;border-t-4 border-b-4 border-blue-500&quot;&gt; Caja con bordes azules en top y bottom &lt;/div&gt;</code></pre>
+      <p>
+        Como tambien podemos definir que estilo de borde queremos, usando las
+        clases:
+      </p>
+      <ul>
+        <li><code>border-dashed</code>: borde punteado</li>
+        <li><code>border-dotted</code>: borde de puntos</li>
+        <li><code>border-solid</code>: borde solido</li>
+        <li><code>border-double</code>: borde doble</li>
+        <li><code>border-none</code>: sin borde</li>
+      </ul>
+      <p>
+        Para redondear las esquinas de nuestro elemento usamos la palabra
+        rounded, por ejemplo
+      </p>
+      <ul>
+        <li><code>rounded</code>: estándar</li>
+        <li><code>rounded-sm</code>: pequeño</li>
+        <li><code>rounded-md</code>: medio</li>
+        <li><code>rounded-lg</code>: grande</li>
+        <li><code>rounded-xl</code>: extra grande</li>
+        <li>
+          <code>rounded-2xl</code>, <code>rounded-3xl</code>: tamaños aún
+          mayores
+        </li>
+      </ul>
+      <p>
+        por ejemplo, para hacer un contenedor de borde color azul redondeado
+        usamos
+      </p>
+      <pre><code>&lt;div class=&quot;border-2 border-blue-500 rounded-xl&quot;&gt; Caja con bordes redondeados &lt;/div&gt;</code></pre>
+      <h3 id="sombras">Sombras</h3>
+      <p>
+        Para agregar profundidad a nuestros elementos, podemos utilizar la clase
+        <code>shadow</code> con diferentes intensidades. Las opciones para
+        sombras incluyen:
+      </p>
+      <ul>
+        <li><code>shadow-sm</code>: sombra pequeña</li>
+        <li><code>shadow</code>: sombra estándar</li>
+        <li><code>shadow-md</code>: sombra media</li>
+        <li><code>shadow-lg</code>: sombra grande</li>
+        <li>
+          <code>shadow-xl</code>, <code>shadow-2xl</code>: sombras extra grandes
+        </li>
+      </ul>
+      <p>Por ejemplo:</p>
+      <pre><code>&lt;div class=&quot;shadow-2xl&quot;&gt; Caja con sombra &lt;/div&gt;</code></pre>
+      <p>
+        También podemos colocar sombras internas con <code>shadow-inner</code>,
+        por ejemplo:
+      </p>
+      <pre><code>&lt;div class=&quot;shadow-inner&quot;&gt; Caja con sombra interna &lt;/div&gt;</code></pre>
+      <p>
+        Y definir el color de las sombras también con <code>shadow-color</code>,
+        por ejemplo:
+      </p>
+      <pre><code>&lt;div class=&quot;shadow-lg shadow-red-500&quot;&gt; Caja con sombra roja &lt;/div&gt;</code></pre>
+      <pre><code>&lt;div class=&quot;shadow-lg shadow-red-500/30&quot;&gt; Caja con sombra roja y opacidad 30% &lt;/div&gt;</code></pre>
 
-    <h2>Clases para editar fuentes</h2>
-    <hr />
-    <h3>Tamaño de la fuente</h3>
-    <p>
-      Para modificar el tamaño de la fuente, Tailwind nos ofrece varias clases
-      predefinidas:
-    </p>
-    <ul>
-      <li><code>text-sm</code>: texto pequeño (14 px)</li>
-      <li><code>text-base</code>: texto base (16 px, predeterminado)</li>
-      <li><code>text-lg</code>: texto grande (18 px)</li>
-      <li><code>text-xl</code>: texto extra grande (20 px)</li>
-      <li><code>text-2xl</code>: texto 2x extra grande (24 px)</li>
-    </ul>
-    <p>
-      Estas clases nos permiten establecer diferentes tamaños de fuente, desde
-      el más pequeño (<code>text-sm</code>) hasta tamaños más grandes como
-      <code>text-9xl</code>. El tamaño <code>text-base</code> representa el
-      tamaño predeterminado que podemos configurar según nuestras necesidades.
-    </p>
-    <h3>Grosor de la fuente</h3>
-    <p>
-      Para modificar el grosor de la fuente, Tailwind nos ofrece varias clases
-      predefinidas:
-    </p>
-    <ul>
-      <li><code>font-thin</code>: 100</li>
-      <li><code>font-extralight</code>: 200</li>
-      <li><code>font-light</code>: 300</li>
-      <li><code>font-normal</code>: 400</li>
-      <li><code>font-medium</code>: 500</li>
-      <li><code>font-semibold</code>: 600</li>
-      <li><code>font-bold</code>: 700</li>
-      <li><code>font-extrabold</code>: 800</li>
-      <li><code>font-black</code>: 900</li>
-    </ul>
-    <h3>Estilo de la fuente</h3>
-    <p>
-      Para modificar el estilo de la fuente, Tailwind nos ofrece varias clases
-      predefinidas:
-    </p>
-    <ul>
-      <li><code>italic</code>: texto cursivo</li>
-      <li><code>not-italic</code>: texto no cursivo</li>
-      <li><code>uppercase</code>: texto en mayúsculas</li>
-      <li><code>lowercase</code>: texto en minúsculas</li>
-      <li><code>capitalize</code>: primera letra en mayúscula</li>
-      <li>
-        <code>normal-case</code>: texto con mayúsculas y minúsculas normales
-      </li>
-    </ul>
-    <p>
-      La clase <code>not-italic</code> es especialmente útil cuando queremos
-      anular la herencia de estilos cursivos en elementos específicos dentro de
-      un contenedor que ya tiene aplicada la clase <code>italic</code>.
-    </p>
-    <h3>Altura de linea</h3>
-    <p>
-      Para modificar el tamaño que hay entre lineas usamos la clases de utilidad
-      <code>leading</code> por ejemplo:
-    </p>
-    <ul>
-      <li>
-        <code>leading-[n]</code>: espacio de n entre lineas, ejemplo,
-        <code>leading-[30px]</code>
-      </li>
-      <li><code>leading-none</code>: sin espacio entre lineas</li>
-      <li><code>leading-tight</code>: espacio reducido entre lineas</li>
-      <li><code>leading-snug</code>: espacio un poco reducido entre lineas</li>
-      <li><code>leading-normal</code>: espacio normal entre lineas</li>
-      <li><code>leading-relaxed</code>: espacio relajado entre lineas</li>
-      <li><code>leading-loose</code>: espacio amplio entre lineas</li>
-    </ul>
+      <h2 id="clases-para-editar-fuentes">Clases para editar fuentes</h2>
+      <hr />
+      <h3 id="tamano-de-la-fuente">Tamaño de la fuente</h3>
+      <p>
+        Para modificar el tamaño de la fuente, Tailwind nos ofrece varias clases
+        predefinidas:
+      </p>
+      <ul>
+        <li><code>text-sm</code>: texto pequeño (14 px)</li>
+        <li><code>text-base</code>: texto base (16 px, predeterminado)</li>
+        <li><code>text-lg</code>: texto grande (18 px)</li>
+        <li><code>text-xl</code>: texto extra grande (20 px)</li>
+        <li><code>text-2xl</code>: texto 2x extra grande (24 px)</li>
+      </ul>
+      <p>
+        Estas clases nos permiten establecer diferentes tamaños de fuente, desde
+        el más pequeño (<code>text-sm</code>) hasta tamaños más grandes como
+        <code>text-9xl</code>. El tamaño <code>text-base</code> representa el
+        tamaño predeterminado que podemos configurar según nuestras necesidades.
+      </p>
+      <h3 id="grosor-de-la-fuente">Grosor de la fuente</h3>
+      <p>
+        Para modificar el grosor de la fuente, Tailwind nos ofrece varias clases
+        predefinidas:
+      </p>
+      <ul>
+        <li><code>font-thin</code>: 100</li>
+        <li><code>font-extralight</code>: 200</li>
+        <li><code>font-light</code>: 300</li>
+        <li><code>font-normal</code>: 400</li>
+        <li><code>font-medium</code>: 500</li>
+        <li><code>font-semibold</code>: 600</li>
+        <li><code>font-bold</code>: 700</li>
+        <li><code>font-extrabold</code>: 800</li>
+        <li><code>font-black</code>: 900</li>
+      </ul>
+      <h3 id="estilo-de-la-fuente">Estilo de la fuente</h3>
+      <p>
+        Para modificar el estilo de la fuente, Tailwind nos ofrece varias clases
+        predefinidas:
+      </p>
+      <ul>
+        <li><code>italic</code>: texto cursivo</li>
+        <li><code>not-italic</code>: texto no cursivo</li>
+        <li><code>uppercase</code>: texto en mayúsculas</li>
+        <li><code>lowercase</code>: texto en minúsculas</li>
+        <li><code>capitalize</code>: primera letra en mayúscula</li>
+        <li>
+          <code>normal-case</code>: texto con mayúsculas y minúsculas normales
+        </li>
+      </ul>
+      <p>
+        La clase <code>not-italic</code> es especialmente útil cuando queremos
+        anular la herencia de estilos cursivos en elementos específicos dentro
+        de un contenedor que ya tiene aplicada la clase <code>italic</code>.
+      </p>
+      <h3 id="altura-de-linea">Altura de linea</h3>
+      <p>
+        Para modificar el tamaño que hay entre lineas usamos la clases de
+        utilidad
+        <code>leading</code> por ejemplo:
+      </p>
+      <ul>
+        <li>
+          <code>leading-[n]</code>: espacio de n entre lineas, ejemplo,
+          <code>leading-[30px]</code>
+        </li>
+        <li><code>leading-none</code>: sin espacio entre lineas</li>
+        <li><code>leading-tight</code>: espacio reducido entre lineas</li>
+        <li>
+          <code>leading-snug</code>: espacio un poco reducido entre lineas
+        </li>
+        <li><code>leading-normal</code>: espacio normal entre lineas</li>
+        <li><code>leading-relaxed</code>: espacio relajado entre lineas</li>
+        <li><code>leading-loose</code>: espacio amplio entre lineas</li>
+      </ul>
 
-    <h3>Alinear texto (horizontalmente)</h3>
-    <p>
-      La alineación del texto es otro aspecto fundamental que Tailwind nos
-      permite controlar fácilmente:
-    </p>
-    <ul>
-      <li><code>text-left</code>: texto alineado a la izquierda</li>
-      <li><code>text-center</code>: texto centrado</li>
-      <li><code>text-right</code>: texto alineado a la derecha</li>
-      <li><code>text-justify</code>: texto justificado</li>
-    </ul>
+      <h3 id="alinear-texto-horizontalmente">
+        Alinear texto (horizontalmente)
+      </h3>
+      <p>
+        La alineación del texto es otro aspecto fundamental que Tailwind nos
+        permite controlar fácilmente:
+      </p>
+      <ul>
+        <li><code>text-left</code>: texto alineado a la izquierda</li>
+        <li><code>text-center</code>: texto centrado</li>
+        <li><code>text-right</code>: texto alineado a la derecha</li>
+        <li><code>text-justify</code>: texto justificado</li>
+      </ul>
 
-    <h3>Alinear texto (verticalmente)</h3>
-    <p>
-      para alinear el texto verticalmente dentro de un contenedor, Tailwind
-      ofrece las siguientes clases:
-    </p>
-    <ul>
-      <li>
-        <code>align-baseline</code>: alineación en la línea base del texto
-      </li>
-      <li>
-        <code>align-top</code>: alineación en la parte superior del contenedor
-      </li>
-      <li><code>align-middle</code>: alineación en el medio del contenedor</li>
-      <li>
-        <code>align-bottom</code>: alineación en la parte inferior del
-        contenedor
-      </li>
-      <li>
-        <code>align-text-top</code>: alineación en la parte superior del texto
-      </li>
-      <li>
-        <code>align-text-bottom</code>: alineación en la parte inferior del
-        texto
-      </li>
-    </ul>
-    <h3>Espaciado entre letras</h3>
-    <p>Para el espaciado entre letras disponemos de las siguientes clases:</p>
-    <ul>
-      <li><code>tracking-tighter</code>: -0.05 em</li>
-      <li><code>tracking-tight</code>: -0.025 em</li>
-      <li><code>tracking-normal</code>: 0 em</li>
-      <li><code>tracking-wide</code>: 0.025 em</li>
-      <li><code>tracking-wider</code>: 0.05 em</li>
-      <li><code>tracking-widest</code>: 0.1 em</li>
-      <li>
-        <code>tracking-[n]</code>: espaciado personalizado, ejemplo,
-        <code>tracking-[0.2em]</code>
-      </li>
-    </ul>
+      <h3 id="alinear-texto-verticalmente">Alinear texto (verticalmente)</h3>
+      <p>
+        para alinear el texto verticalmente dentro de un contenedor, Tailwind
+        ofrece las siguientes clases:
+      </p>
+      <ul>
+        <li>
+          <code>align-baseline</code>: alineación en la línea base del texto
+        </li>
+        <li>
+          <code>align-top</code>: alineación en la parte superior del contenedor
+        </li>
+        <li>
+          <code>align-middle</code>: alineación en el medio del contenedor
+        </li>
+        <li>
+          <code>align-bottom</code>: alineación en la parte inferior del
+          contenedor
+        </li>
+        <li>
+          <code>align-text-top</code>: alineación en la parte superior del texto
+        </li>
+        <li>
+          <code>align-text-bottom</code>: alineación en la parte inferior del
+          texto
+        </li>
+      </ul>
+      <h3 id="espaciado-entre-letras">Espaciado entre letras</h3>
+      <p>Para el espaciado entre letras disponemos de las siguientes clases:</p>
+      <ul>
+        <li><code>tracking-tighter</code>: -0.05 em</li>
+        <li><code>tracking-tight</code>: -0.025 em</li>
+        <li><code>tracking-normal</code>: 0 em</li>
+        <li><code>tracking-wide</code>: 0.025 em</li>
+        <li><code>tracking-wider</code>: 0.05 em</li>
+        <li><code>tracking-widest</code>: 0.1 em</li>
+        <li>
+          <code>tracking-[n]</code>: espaciado personalizado, ejemplo,
+          <code>tracking-[0.2em]</code>
+        </li>
+      </ul>
 
-    <h3>Decoración de texto</h3>
-    <p>
-      Para agregar decoraciones al texto, Tailwind nos ofrece varias clases
-      predefinidas:
-    </p>
-    <ul>
-      <li><code>underline</code>: subrayado</li>
-      <li><code>overline</code>: línea sobre el texto</li>
-      <li><code>line-through</code>: tachado</li>
-      <li><code>no-underline</code>: sin subrayado</li>
-    </ul>
-    <p>
-      Se puede cambiar la decoración del texto según las necesidades del diseño.
-    </p>
-    <ul>
-      <li><code>decoration-solid</code>: solido</li>
-      <li><code>decoration-double</code>: doble línea</li>
-      <li><code>decoration-dotted</code>: línea punteada</li>
-      <li><code>decoration-dashed</code>: línea discontinua</li>
-      <li><code>decoration-wavy</code>: línea ondulada</li>
-    </ul>
-    <p>
-      Como también cambiar el color de la decoración del texto con
-      <code>decoration-red-500</code> o cualquier otro color de la paleta.
-    </p>
+      <h3 id="decoracion-de-texto">Decoración de texto</h3>
+      <p>
+        Para agregar decoraciones al texto, Tailwind nos ofrece varias clases
+        predefinidas:
+      </p>
+      <ul>
+        <li><code>underline</code>: subrayado</li>
+        <li><code>overline</code>: línea sobre el texto</li>
+        <li><code>line-through</code>: tachado</li>
+        <li><code>no-underline</code>: sin subrayado</li>
+      </ul>
+      <p>
+        Se puede cambiar la decoración del texto según las necesidades del
+        diseño.
+      </p>
+      <ul>
+        <li><code>decoration-solid</code>: solido</li>
+        <li><code>decoration-double</code>: doble línea</li>
+        <li><code>decoration-dotted</code>: línea punteada</li>
+        <li><code>decoration-dashed</code>: línea discontinua</li>
+        <li><code>decoration-wavy</code>: línea ondulada</li>
+      </ul>
+      <p>
+        Como también cambiar el color de la decoración del texto con
+        <code>decoration-red-500</code> o cualquier otro color de la paleta.
+      </p>
 
-    <h3>Aplicar colores al texto</h3>
-    <p>
-      Tailwind incluye una amplia paleta de colores predefinidos que podemos
-      aplicar a nuestros texto como:
-    </p>
-    <ul>
-      <li><code>text-red-500</code>: texto rojo</li>
-      <li><code>text-blue-500</code>: texto azul</li>
-      <li><code>text-green-500</code>: texto verde</li>
-      <li><code>text-yellow-500</code>: texto amarillo</li>
-      <li><code>text-purple-500</code>: texto morado</li>
-    </ul>
-    <p>
-      La paleta de colores de Tailwind va desde el valor 50 hasta el 950,
-      ofreciendo diferentes tonalidades para cada color. Si necesitamos colores
-      personalizados, podemos configurarlos utilizando valores hexadecimales o
-      RGB en la configuración de Tailwind.
-    </p>
-    <h3>Truncar texto</h3>
-    <p>
-      Podemos hacer que el texto aparezca hasta cierta parte si este es mayor,
-      asi no usa todo el espacio disponible sino solo se muestra la cantidad de
-      lineas que queremos, para esto usamos
-    </p>
-    <pre><code>&lt;p class=&quot;line-clamp-3&quot;&gt;Texto largo&lt;/p&gt;</code></pre>
-    <p>
-      Donde el tres indica que solo se van a ver las tres primeras lineas,
-      después se rellena con tres puntos al final de la tercera linea para
-      indicar que hay más texto.
-    </p>
+      <h3 id="aplicar-colores-al-texto">Aplicar colores al texto</h3>
+      <p>
+        Tailwind incluye una amplia paleta de colores predefinidos que podemos
+        aplicar a nuestros texto como:
+      </p>
+      <ul>
+        <li><code>text-red-500</code>: texto rojo</li>
+        <li><code>text-blue-500</code>: texto azul</li>
+        <li><code>text-green-500</code>: texto verde</li>
+        <li><code>text-yellow-500</code>: texto amarillo</li>
+        <li><code>text-purple-500</code>: texto morado</li>
+      </ul>
+      <p>
+        La paleta de colores de Tailwind va desde el valor 50 hasta el 950,
+        ofreciendo diferentes tonalidades para cada color. Si necesitamos
+        colores personalizados, podemos configurarlos utilizando valores
+        hexadecimales o RGB en la configuración de Tailwind.
+      </p>
+      <h3 id="truncar-texto">Truncar texto</h3>
+      <p>
+        Podemos hacer que el texto aparezca hasta cierta parte si este es mayor,
+        asi no usa todo el espacio disponible sino solo se muestra la cantidad
+        de lineas que queremos, para esto usamos
+      </p>
+      <pre><code>&lt;p class=&quot;line-clamp-3&quot;&gt;Texto largo&lt;/p&gt;</code></pre>
+      <p>
+        Donde el tres indica que solo se van a ver las tres primeras lineas,
+        después se rellena con tres puntos al final de la tercera linea para
+        indicar que hay más texto.
+      </p>
 
-    <h2>Imagenes</h2>
-    <hr />
-    <h3>Redimensionar imagenes</h3>
-    <p>
-      Podemos redimensionar imagenes usando las clases <code>object-</code> para
-      definir como se comporta la imagen dentro de su contenedor, por ejemplo:
-    </p>
-    <ul>
-      <li><code>object-contain</code>: La imagen se ajusta al contenedor</li>
-      <li><code>object-cover</code>: La imagen cubre todo el contenedor</li>
-      <li>
-        <code>object-fill</code>: La imagen se estira para llenar el contenedor
-      </li>
-      <li><code>object-none</code>: La imagen mantiene su tamaño original</li>
-      <li>
-        <code>object-scale-down</code>: La imagen se escala hacia abajo para
-        ajustarse al contenedor
-      </li>
-    </ul>
-    <p>
-      Además, podemos alinear la imagen dentro de su contenedor usando las
-      clases:
-    </p>
-    <ul>
-      <li><code>object-top</code>: Alinea la imagen en la parte superior</li>
-      <li><code>object-bottom</code>: Alinea la imagen en la parte inferior</li>
-      <li><code>object-center</code>: Centra la imagen</li>
-      <li><code>object-left</code>: Alinea la imagen a la izquierda</li>
-      <li><code>object-right</code>: Alinea la imagen a la derecha</li>
-    </ul>
-    <p>
-      Además, podemos controlar el tamaño de la imagen usando clases como
-      <code>w-32</code> para establecer el ancho o <code>h-32</code> para la
-      altura.
-    </p>
-    <p>
-      Como también podemos hacer flotar la imagen dentro del texto usando clases
-      como <code>float-left</code> o <code>float-right</code>.
-    </p>
+      <h2 id="imagenes">Imagenes</h2>
+      <hr />
+      <h3 id="redimensionar-imagenes">Redimensionar imagenes</h3>
+      <p>
+        Podemos redimensionar imagenes usando las clases
+        <code>object-</code> para definir como se comporta la imagen dentro de
+        su contenedor, por ejemplo:
+      </p>
+      <ul>
+        <li><code>object-contain</code>: La imagen se ajusta al contenedor</li>
+        <li><code>object-cover</code>: La imagen cubre todo el contenedor</li>
+        <li>
+          <code>object-fill</code>: La imagen se estira para llenar el
+          contenedor
+        </li>
+        <li><code>object-none</code>: La imagen mantiene su tamaño original</li>
+        <li>
+          <code>object-scale-down</code>: La imagen se escala hacia abajo para
+          ajustarse al contenedor
+        </li>
+      </ul>
+      <p>
+        Además, podemos alinear la imagen dentro de su contenedor usando las
+        clases:
+      </p>
+      <ul>
+        <li><code>object-top</code>: Alinea la imagen en la parte superior</li>
+        <li>
+          <code>object-bottom</code>: Alinea la imagen en la parte inferior
+        </li>
+        <li><code>object-center</code>: Centra la imagen</li>
+        <li><code>object-left</code>: Alinea la imagen a la izquierda</li>
+        <li><code>object-right</code>: Alinea la imagen a la derecha</li>
+      </ul>
+      <p>
+        Además, podemos controlar el tamaño de la imagen usando clases como
+        <code>w-32</code> para establecer el ancho o <code>h-32</code> para la
+        altura.
+      </p>
+      <p>
+        Como también podemos hacer flotar la imagen dentro del texto usando
+        clases como <code>float-left</code> o <code>float-right</code>.
+      </p>
 
-    <h2>Background</h2>
-    <hr />
-    <h3>Propiedades para background</h3>
-    <p>Las principales propiedades para el background son:</p>
-    <ul>
-      <li><code>bg-cover</code>: El background cubre todo el contenedor</li>
-      <li><code>bg-contain</code>: El background se ajusta al contenedor</li>
-      <li><code>bg-center</code>: El background está centrado</li>
-      <li>
-        <code>bg-top</code>: El background está alineado en la parte superior
-      </li>
-      <li>
-        <code>bg-bottom</code>: El background está alineado en la parte inferior
-      </li>
-      <li><code>bg-left</code>: El background está alineado a la izquierda</li>
-      <li><code>bg-right</code>: El background está alineado a la derecha</li>
-      <li><code>bg-no-repeat</code>: El background no se repite</li>
-      <li><code>bg-repeat</code>: El background se repite</li>
-      <li><code>bg-repeat-x</code>: El background se repite horizontalmente</li>
-      <li><code>bg-repeat-y</code>: El background se repite verticalmente</li>
-      <li><code>bg-fixed</code>: El background es fijo al hacer scroll</li>
-      <li><code>bg-local</code>: El background se desplaza con el contenido</li>
-      <li><code>bg-scroll</code>: El background se desplaza con el scroll</li>
-    </ul>
+      <h2 id="background">Background</h2>
+      <hr />
+      <h3 id="propiedades-para-background">Propiedades para background</h3>
+      <p>Las principales propiedades para el background son:</p>
+      <ul>
+        <li><code>bg-cover</code>: El background cubre todo el contenedor</li>
+        <li><code>bg-contain</code>: El background se ajusta al contenedor</li>
+        <li><code>bg-center</code>: El background está centrado</li>
+        <li>
+          <code>bg-top</code>: El background está alineado en la parte superior
+        </li>
+        <li>
+          <code>bg-bottom</code>: El background está alineado en la parte
+          inferior
+        </li>
+        <li>
+          <code>bg-left</code>: El background está alineado a la izquierda
+        </li>
+        <li><code>bg-right</code>: El background está alineado a la derecha</li>
+        <li><code>bg-no-repeat</code>: El background no se repite</li>
+        <li><code>bg-repeat</code>: El background se repite</li>
+        <li>
+          <code>bg-repeat-x</code>: El background se repite horizontalmente
+        </li>
+        <li><code>bg-repeat-y</code>: El background se repite verticalmente</li>
+        <li><code>bg-fixed</code>: El background es fijo al hacer scroll</li>
+        <li>
+          <code>bg-local</code>: El background se desplaza con el contenido
+        </li>
+        <li><code>bg-scroll</code>: El background se desplaza con el scroll</li>
+      </ul>
 
-    <h3>Colores de fondo</h3>
-    <p>Podemos colocarle colores de fondo a nuestros elementos como:</p>
-    <ul>
-      <li><code>bg-red-500</code>: fondo rojo</li>
-      <li><code>bg-blue-500</code>: fondo azul</li>
-      <li><code>bg-green-500</code>: fondo verde</li>
-      <li><code>bg-yellow-500</code>: fondo amarillo</li>
-      <li><code>bg-purple-500</code>: fondo morado</li>
-    </ul>
-    <h3>Imágenes de fondo</h3>
-    <p>
-      Podemos agregar imágenes de fondo a nuestros elementos usando la clase
-      <code>bg-[url('ruta/de/la/imagen.jpg')]</code>, por ejemplo:
-    </p>
-    <pre><code>&lt;div class=&quot;bg-[url('https://example.com/imagen.jpg')] h-64 w-full bg-cover bg-center&quot;&gt; &lt;/div&gt;</code></pre>
-    <p>
-      En este ejemplo, hemos agregado una imagen de fondo a un contenedor div
-      con una altura de 16rem (h-64) y un ancho completo (w-full). La clase
-      <code>bg-cover</code> asegura que la imagen cubra todo el contenedor,
-      mientras que <code>bg-center</code> centra la imagen dentro del
-      contenedor.
-    </p>
+      <h3 id="colores-de-fondo">Colores de fondo</h3>
+      <p>Podemos colocarle colores de fondo a nuestros elementos como:</p>
+      <ul>
+        <li><code>bg-red-500</code>: fondo rojo</li>
+        <li><code>bg-blue-500</code>: fondo azul</li>
+        <li><code>bg-green-500</code>: fondo verde</li>
+        <li><code>bg-yellow-500</code>: fondo amarillo</li>
+        <li><code>bg-purple-500</code>: fondo morado</li>
+      </ul>
+      <h3 id="imagenes-de-fondo">Imágenes de fondo</h3>
+      <p>
+        Podemos agregar imágenes de fondo a nuestros elementos usando la clase
+        <code>bg-[url('ruta/de/la/imagen.jpg')]</code>, por ejemplo:
+      </p>
+      <pre><code>&lt;div class=&quot;bg-[url('https://example.com/imagen.jpg')] h-64 w-full bg-cover bg-center&quot;&gt; &lt;/div&gt;</code></pre>
+      <p>
+        En este ejemplo, hemos agregado una imagen de fondo a un contenedor div
+        con una altura de 16rem (h-64) y un ancho completo (w-full). La clase
+        <code>bg-cover</code> asegura que la imagen cubra todo el contenedor,
+        mientras que <code>bg-center</code> centra la imagen dentro del
+        contenedor.
+      </p>
 
-    <h2>Listas</h2>
-    <hr />
-    <h3>Tipos de listas</h3>
-    <p>Tailwind CSS ofrece varias clases para personalizar las listas:</p>
-    <ul>
-      <li><code>list-disc</code>: lista con viñetas (puntos)</li>
-      <li><code>list-decimal</code>: lista numerada</li>
-      <li><code>list-none</code>: sin viñetas ni numeración</li>
-    </ul>
-    <p>Por ejemplo:</p>
-    <pre><code>&lt;ul class=&quot;list-disc list-inside&quot;&gt;
+      <h2 id="listas">Listas</h2>
+      <hr />
+      <h3 id="tipos-de-listas">Tipos de listas</h3>
+      <p>Tailwind CSS ofrece varias clases para personalizar las listas:</p>
+      <ul>
+        <li><code>list-disc</code>: lista con viñetas (puntos)</li>
+        <li><code>list-decimal</code>: lista numerada</li>
+        <li><code>list-none</code>: sin viñetas ni numeración</li>
+      </ul>
+      <p>Por ejemplo:</p>
+      <pre><code>&lt;ul class=&quot;list-disc list-inside&quot;&gt;
   &lt;li&gt;Elemento 1&lt;/li&gt;
   &lt;li&gt;Elemento 2&lt;/li&gt;
 &lt;/ul&gt;</code></pre>
-    <p>
-      En este ejemplo, hemos creado una lista desordenada con viñetas que se
-      muestran dentro del contenedor de la lista gracias a la clase
-      <code>list-inside</code>.
-    </p>
-    <h3>Personalizar marcadores</h3>
-    <p>
-      Podemos personalizar aún más las listas utilizando clases adicionales:
-    </p>
-    <ul>
-      <li>
-        <code>list-inside</code>: coloca las viñetas o números dentro del
-        contenedor de la lista
-      </li>
-      <li>
-        <code>list-outside</code>: coloca las viñetas o números fuera del
-        contenedor de la lista
-      </li>
-    </ul>
-    <p>Por ejemplo:</p>
-    <pre><code>&lt;ol class=&quot;list-decimal list-outside&quot;&gt;
+      <p>
+        En este ejemplo, hemos creado una lista desordenada con viñetas que se
+        muestran dentro del contenedor de la lista gracias a la clase
+        <code>list-inside</code>.
+      </p>
+      <h3 id="personalizar-marcadores">Personalizar marcadores</h3>
+      <p>
+        Podemos personalizar aún más las listas utilizando clases adicionales:
+      </p>
+      <ul>
+        <li>
+          <code>list-inside</code>: coloca las viñetas o números dentro del
+          contenedor de la lista
+        </li>
+        <li>
+          <code>list-outside</code>: coloca las viñetas o números fuera del
+          contenedor de la lista
+        </li>
+      </ul>
+      <p>Por ejemplo:</p>
+      <pre><code>&lt;ol class=&quot;list-decimal list-outside&quot;&gt;
   &lt;li&gt;Primer elemento&lt;/li&gt;
   &lt;li&gt;Segundo elemento&lt;/li&gt;
 &lt;/ol&gt;</code></pre>
-    <p>
-      En este ejemplo, hemos creado una lista ordenada con números que se
-      muestran fuera del contenedor de la lista gracias a la clase
-      <code>list-outside</code>.
-    </p>
-    <h3>Marker</h3>
-    <p>
-      Podemos personalizar los marcadores de las listas utilizando la clase
-      <code>marker</code>. Por ejemplo, para cambiar el color de los marcadores:
-    </p>
-    <pre><code>&lt;ul class=&quot;list-disc marker:text-blue-500&quot;&gt;
+      <p>
+        En este ejemplo, hemos creado una lista ordenada con números que se
+        muestran fuera del contenedor de la lista gracias a la clase
+        <code>list-outside</code>.
+      </p>
+      <h3 id="marker">Marker</h3>
+      <p>
+        Podemos personalizar los marcadores de las listas utilizando la clase
+        <code>marker</code>. Por ejemplo, para cambiar el color de los
+        marcadores:
+      </p>
+      <pre><code>&lt;ul class=&quot;list-disc marker:text-blue-500&quot;&gt;
   &lt;li&gt;Elemento 1&lt;/li&gt;
   &lt;li&gt;Elemento 2&lt;/li&gt;
 &lt;/ul&gt;</code></pre>
-    <p>
-      En este ejemplo, los marcadores de la lista serán de color azul gracias a
-      la clase <code>marker:text-blue-500</code>.
-    </p>
+      <p>
+        En este ejemplo, los marcadores de la lista serán de color azul gracias
+        a la clase <code>marker:text-blue-500</code>.
+      </p>
 
-    <h2>Colores</h2>
-    <hr />
-    <h3>Donde se aplican</h3>
-    <p>Podemos colocarle colores a nuestros elementos como:</p>
-    <ul>
-      <li><code>text-red-500</code>: texto rojo</li>
-      <li><code>border-blue-500</code>: borde azul</li>
-      <li><code>bg-green-500</code>: fondo verde</li>
-      <li><code>outline-blue-500</code>: focus azul</li>
-      <li><code>ring-blue-500</code>: focus moderno azul</li>
-      <li><code>fill-blue-500</code>: SVG fill azul</li>
-      <li><code>stroke-blue-500</code>: SVG stroke azul</li>
-      <li><code>accent-blue-500</code>: checkbox/radio azul</li>
-      <li><code>caret-blue-500</code>: cursor azul</li>
-      <li><code>decoration-blue-500</code>: subrayados azul</li>
-      <li><code>shadow-blue-500</code>: sombra azul</li>
-    </ul>
-    <h3>Paleta de colores</h3>
-    <p>La paleta de colores que tenemos en TailwindCSS es la siguiente:</p>
-    <pre><code>https://tailwindcss.com/docs/customizing-colors#default-color-palette</code></pre>
-    <p>
-      Estos colores se pueden agregar al texto con text-blue-50 o al background
-      con bg-blue-50.
-    </p>
-    <h3>Degradados</h3>
-    <p>
-      Los degradados o gradientes son una característica visual que añade
-      profundidad y dinamismo a nuestros diseños. Tailwind facilita su
-      implementación con clases específicas:
-    </p>
-    <pre><code>&lt;div class=&quot;bg-gradient-to-r from-purple-400 via-pink-500 to-red-500 &quot;&gt; Gradientes &lt;/div&gt;</code></pre>
-    <p>En este ejemplo:</p>
-    <ul>
-      <li>
-        <code>bg-gradient-to-r</code>: Define un gradiente lineal de izquierda a
-        derecha
-      </li>
-      <li><code>from-purple-400</code>: Color inicial del gradiente</li>
-      <li><code>via-pink-500</code>: Color intermedio</li>
-      <li><code>to-red-500</code>: Color final</li>
-    </ul>
-    <p>Las opciones de dirección para gradientes incluyen:</p>
-    <ul>
-      <li><code>to-r</code>: Hacia la derecha</li>
-      <li><code>to-l</code>: Hacia la izquierda</li>
-      <li><code>to-t</code>: Hacia arriba</li>
-      <li><code>to-b</code>: Hacia abajo</li>
-      <li><code>to-tr</code>: Hacia la esquina superior derecha</li>
-      <li><code>to-tl</code>: Hacia la esquina superior izquierda</li>
-      <li><code>to-br</code>: Hacia la esquina inferior derecha</li>
-      <li><code>to-bl</code>: Hacia la esquina inferior izquierda</li>
-    </ul>
+      <h2 id="colores">Colores</h2>
+      <hr />
+      <h3 id="donde-se-aplican">Donde se aplican</h3>
+      <p>Podemos colocarle colores a nuestros elementos como:</p>
+      <ul>
+        <li><code>text-red-500</code>: texto rojo</li>
+        <li><code>border-blue-500</code>: borde azul</li>
+        <li><code>bg-green-500</code>: fondo verde</li>
+        <li><code>outline-blue-500</code>: focus azul</li>
+        <li><code>ring-blue-500</code>: focus moderno azul</li>
+        <li><code>fill-blue-500</code>: SVG fill azul</li>
+        <li><code>stroke-blue-500</code>: SVG stroke azul</li>
+        <li><code>accent-blue-500</code>: checkbox/radio azul</li>
+        <li><code>caret-blue-500</code>: cursor azul</li>
+        <li><code>decoration-blue-500</code>: subrayados azul</li>
+        <li><code>shadow-blue-500</code>: sombra azul</li>
+      </ul>
+      <h3 id="paleta-de-colores">Paleta de colores</h3>
+      <p>La paleta de colores que tenemos en TailwindCSS es la siguiente:</p>
+      <pre><code>https://tailwindcss.com/docs/customizing-colors#default-color-palette</code></pre>
+      <p>
+        Estos colores se pueden agregar al texto con text-blue-50 o al
+        background con bg-blue-50.
+      </p>
+      <h3 id="degradados">Degradados</h3>
+      <p>
+        Los degradados o gradientes son una característica visual que añade
+        profundidad y dinamismo a nuestros diseños. Tailwind facilita su
+        implementación con clases específicas:
+      </p>
+      <pre><code>&lt;div class=&quot;bg-gradient-to-r from-purple-400 via-pink-500 to-red-500 &quot;&gt; Gradientes &lt;/div&gt;</code></pre>
+      <p>En este ejemplo:</p>
+      <ul>
+        <li>
+          <code>bg-gradient-to-r</code>: Define un gradiente lineal de izquierda
+          a derecha
+        </li>
+        <li><code>from-purple-400</code>: Color inicial del gradiente</li>
+        <li><code>via-pink-500</code>: Color intermedio</li>
+        <li><code>to-red-500</code>: Color final</li>
+      </ul>
+      <p>Las opciones de dirección para gradientes incluyen:</p>
+      <ul>
+        <li><code>to-r</code>: Hacia la derecha</li>
+        <li><code>to-l</code>: Hacia la izquierda</li>
+        <li><code>to-t</code>: Hacia arriba</li>
+        <li><code>to-b</code>: Hacia abajo</li>
+        <li><code>to-tr</code>: Hacia la esquina superior derecha</li>
+        <li><code>to-tl</code>: Hacia la esquina superior izquierda</li>
+        <li><code>to-br</code>: Hacia la esquina inferior derecha</li>
+        <li><code>to-bl</code>: Hacia la esquina inferior izquierda</li>
+      </ul>
 
-    <h3>Opacidad</h3>
-    <p>
-      Podemos ajustar la opacidad de un color usando una sintaxis como
-      <code>bg-black/75</code>, donde el 75 coloca el alpha en un 75%. O
-      <code>text-blue-500/30</code>, donde el 30 coloca el alpha en un 30%.
-    </p>
-    <h3>Costumizando colores</h3>
-    <p>
-      En caso de no querer usar un color dentro de la paleta de colores de
-      tailwind, tambien podemos traer nuestro propios colores usando el codigo
-      hexadecimal e insertando estos colores dentro de una variable. Por ejemplo
-    </p>
-    <pre><code>module.exports = {
+      <h3 id="opacidad">Opacidad</h3>
+      <p>
+        Podemos ajustar la opacidad de un color usando una sintaxis como
+        <code>bg-black/75</code>, donde el 75 coloca el alpha en un 75%. O
+        <code>text-blue-500/30</code>, donde el 30 coloca el alpha en un 30%.
+      </p>
+      <h3 id="costumizando-colores">Costumizando colores</h3>
+      <p>
+        En caso de no querer usar un color dentro de la paleta de colores de
+        tailwind, tambien podemos traer nuestro propios colores usando el codigo
+        hexadecimal e insertando estos colores dentro de una variable. Por
+        ejemplo
+      </p>
+      <pre><code>module.exports = {
   theme: {
     extend: {
       colors: {
@@ -1003,86 +1419,86 @@
     },
   },
 }</code></pre>
-    <p>
-      Ya podremos usar estos colores como si estuvieran incorporados dentro de
-      la paleta de colores de tailwind. Es decir, podemos usar
-      <code>bg-midnight-500</code>
-      sin ningun problema.
-    </p>
-    <p></p>
-    <h2>Responsive Design</h2>
-    <hr />
-    <p>
-      Tailwind CSS proporciona un conjunto de breakpoints predefinidos que
-      representan diferentes rangos de resoluciones de pantalla. Estos
-      breakpoints nos permiten aplicar estilos específicos dependiendo del
-      tamaño del dispositivo donde se visualiza nuestro contenido.
-    </p>
-    <p>Los breakpoints principales en Tailwind CSS son:</p>
-    <ul>
-      <li><code>xs</code>: Para pantallas extremadamente pequeñas</li>
-      <li><code>sm</code>: Para pantallas pequeñas (≥ 640px)</li>
-      <li><code>md</code>: Para pantallas medianas (≥ 768px)</li>
-      <li><code>lg</code>: Para pantallas grandes (≥ 1024px)</li>
-      <li><code>xl</code>: Para pantallas extra grandes (≥ 1280px)</li>
-      <li><code>2xl</code>: Para pantallas muy grandes (≥ 1536px)</li>
-    </ul>
-    <p>
-      La sintaxis para utilizar estos breakpoints es muy sencilla. Simplemente
-      añadimos el prefijo del breakpoint seguido de dos puntos antes de la clase
-      que queremos aplicar:
-    </p>
-    <pre><code>&lt;div class=&quot;bg-blue-500 sm:bg-green-500 md:bg-yellow-500 lg:bg-red-500&quot;&gt;
+      <p>
+        Ya podremos usar estos colores como si estuvieran incorporados dentro de
+        la paleta de colores de tailwind. Es decir, podemos usar
+        <code>bg-midnight-500</code>
+        sin ningun problema.
+      </p>
+      <p></p>
+      <h2 id="responsive-design">Responsive Design</h2>
+      <hr />
+      <p>
+        Tailwind CSS proporciona un conjunto de breakpoints predefinidos que
+        representan diferentes rangos de resoluciones de pantalla. Estos
+        breakpoints nos permiten aplicar estilos específicos dependiendo del
+        tamaño del dispositivo donde se visualiza nuestro contenido.
+      </p>
+      <p>Los breakpoints principales en Tailwind CSS son:</p>
+      <ul>
+        <li><code>xs</code>: Para pantallas extremadamente pequeñas</li>
+        <li><code>sm</code>: Para pantallas pequeñas (≥ 640px)</li>
+        <li><code>md</code>: Para pantallas medianas (≥ 768px)</li>
+        <li><code>lg</code>: Para pantallas grandes (≥ 1024px)</li>
+        <li><code>xl</code>: Para pantallas extra grandes (≥ 1280px)</li>
+        <li><code>2xl</code>: Para pantallas muy grandes (≥ 1536px)</li>
+      </ul>
+      <p>
+        La sintaxis para utilizar estos breakpoints es muy sencilla. Simplemente
+        añadimos el prefijo del breakpoint seguido de dos puntos antes de la
+        clase que queremos aplicar:
+      </p>
+      <pre><code>&lt;div class=&quot;bg-blue-500 sm:bg-green-500 md:bg-yellow-500 lg:bg-red-500&quot;&gt;
   Contenido responsivo
 &lt;/div&gt;</code></pre>
-    <p>
-      En este ejemplo, el div tendrá un fondo azul por defecto, verde en
-      pantallas pequeñas, amarillo en pantallas medianas y rojo en pantallas
-      grandes.
-    </p>
-    <h3>Ocultar y mostrar elementos</h3>
-    <p>
-      Una técnica muy útil en diseño responsivo es mostrar u ocultar elementos
-      dependiendo del tamaño de la pantalla. Tailwind CSS hace esto
-      extremadamente sencillo:
-    </p>
-    <ul>
-      <li>
-        <code>block sm:hidden</code>: Visible solo en pantallas extra pequeñas
-        (menores a 640px)
-      </li>
-      <li>
-        <code>hidden sm:block md:hidden</code>: Visible solo en pantallas
-        pequeñas (640px - 768px)
-      </li>
-      <li>
-        <code>hidden md:block</code>: Visible en pantallas medianas y superiores
-        (desde 768px)
-      </li>
-    </ul>
-    <p>En este ejemplo:</p>
-    <ul>
-      <li>
-        El primer div es visible por defecto pero se oculta en pantallas
-        pequeñas (sm) y superiores
-      </li>
-      <li>
-        El segundo div está oculto por defecto, se muestra en pantallas pequeñas
-        (sm) y se vuelve a ocultar en medianas (md)
-      </li>
-      <li>
-        El tercer div está oculto por defecto y se muestra solo en pantallas
-        medianas (md) y superiores
-      </li>
-    </ul>
-    <h3>Personalizar Breakpoints</h3>
-    <p>
-      Aunque Tailwind CSS proporciona breakpoints predefinidos que cubren la
-      mayoría de los casos de uso, también permite personalizar estos valores
-      para adaptarlos a necesidades específicas. Esto se realiza a través del
-      archivo de configuración tailwind.config.js:
-    </p>
-    <pre><code>module.exports = {
+      <p>
+        En este ejemplo, el div tendrá un fondo azul por defecto, verde en
+        pantallas pequeñas, amarillo en pantallas medianas y rojo en pantallas
+        grandes.
+      </p>
+      <h3 id="ocultar-y-mostrar-elementos">Ocultar y mostrar elementos</h3>
+      <p>
+        Una técnica muy útil en diseño responsivo es mostrar u ocultar elementos
+        dependiendo del tamaño de la pantalla. Tailwind CSS hace esto
+        extremadamente sencillo:
+      </p>
+      <ul>
+        <li>
+          <code>block sm:hidden</code>: Visible solo en pantallas extra pequeñas
+          (menores a 640px)
+        </li>
+        <li>
+          <code>hidden sm:block md:hidden</code>: Visible solo en pantallas
+          pequeñas (640px - 768px)
+        </li>
+        <li>
+          <code>hidden md:block</code>: Visible en pantallas medianas y
+          superiores (desde 768px)
+        </li>
+      </ul>
+      <p>En este ejemplo:</p>
+      <ul>
+        <li>
+          El primer div es visible por defecto pero se oculta en pantallas
+          pequeñas (sm) y superiores
+        </li>
+        <li>
+          El segundo div está oculto por defecto, se muestra en pantallas
+          pequeñas (sm) y se vuelve a ocultar en medianas (md)
+        </li>
+        <li>
+          El tercer div está oculto por defecto y se muestra solo en pantallas
+          medianas (md) y superiores
+        </li>
+      </ul>
+      <h3 id="personalizar-breakpoints">Personalizar Breakpoints</h3>
+      <p>
+        Aunque Tailwind CSS proporciona breakpoints predefinidos que cubren la
+        mayoría de los casos de uso, también permite personalizar estos valores
+        para adaptarlos a necesidades específicas. Esto se realiza a través del
+        archivo de configuración tailwind.config.js:
+      </p>
+      <pre><code>module.exports = {
   theme: {
     screens: {
       &#x27;tablet&#x27;: &#x27;640px&#x27;,
@@ -1091,960 +1507,998 @@
     }
   }
 }</code></pre>
-    <p>
-      Esta flexibilidad nos permite crear sistemas de diseño totalmente
-      personalizados que se adapten perfectamente a los requisitos específicos
-      de nuestros proyectos.
-    </p>
-    <h3>Contenedor responsivo basico</h3>
-    <p>Para crear un layout responsivo efectivo, podemos seguir estos pasos:</p>
-    <ol>
-      <li>Crear una estructura básica de página.</li>
-      <li>Aplicar clases de Tailwind a los elementos necesarios.</li>
-      <li>
-        Utilizar la clase container para controlar el ancho del contenido.
-      </li>
-    </ol>
-    <p>Veamos un ejemplo práctico:</p>
-    <pre><code>&lt;body class=&quot;bg-gray-100&quot;&gt;
+      <p>
+        Esta flexibilidad nos permite crear sistemas de diseño totalmente
+        personalizados que se adapten perfectamente a los requisitos específicos
+        de nuestros proyectos.
+      </p>
+      <h3 id="contenedor-responsivo-basico">Contenedor responsivo basico</h3>
+      <p>
+        Para crear un layout responsivo efectivo, podemos seguir estos pasos:
+      </p>
+      <ol>
+        <li>Crear una estructura básica de página.</li>
+        <li>Aplicar clases de Tailwind a los elementos necesarios.</li>
+        <li>
+          Utilizar la clase container para controlar el ancho del contenido.
+        </li>
+      </ol>
+      <p>Veamos un ejemplo práctico:</p>
+      <pre><code>&lt;body class=&quot;bg-gray-100&quot;&gt;
   &lt;div class=&quot;container mx-auto bg-white p-4&quot;&gt;
     &lt;h1 class=&quot;text-2xl font-bold&quot;&gt;Título de lo que será nuestro sitio&lt;/h1&gt;
     &lt;p class=&quot;text-gray-700&quot;&gt;Este contenedor está centrado y se ajusta al ancho automáticamente.&lt;/p&gt;
   &lt;/div&gt;
 &lt;/body&gt;</code></pre>
-    <p>En este código, estamos aplicando:</p>
-    <ul>
-      <li>Un fondo gris claro al body (bg-gray-100)</li>
-      <li>
-        Un contenedor principal con las clases container, mx-auto (margen
-        automático horizontal), bg-white (fondo blanco) y p-4 (padding)
-      </li>
-      <li>Estilos de texto para el título y párrafo</li>
-    </ul>
-    <p>
-      El resultado es un contenedor que se adapta automáticamente a diferentes
-      resoluciones, manteniéndose centrado gracias a mx-auto que establece
-      márgenes automáticos a izquierda y derecha. Este contenedor se ajustará
-      gradualmente según la resolución de la pantalla.
-    </p>
-    <h3>Limitar ancho de los contenedores</h3>
-    <p>
-      Una técnica poderosa es combinar contenedores con anchos máximos. Esto nos
-      permite controlar hasta dónde puede expandirse nuestro contenido,
-      mejorando la legibilidad en pantallas grandes.
-    </p>
-    <p>
-      Para implementar esta técnica, utilizamos la propiedad
-      <code>max-w</code> de Tailwind:
-    </p>
-    <pre><code>&lt;div class=&quot;container mx-auto bg-white p-4 max-w-md&quot;&gt;
+      <p>En este código, estamos aplicando:</p>
+      <ul>
+        <li>Un fondo gris claro al body (bg-gray-100)</li>
+        <li>
+          Un contenedor principal con las clases container, mx-auto (margen
+          automático horizontal), bg-white (fondo blanco) y p-4 (padding)
+        </li>
+        <li>Estilos de texto para el título y párrafo</li>
+      </ul>
+      <p>
+        El resultado es un contenedor que se adapta automáticamente a diferentes
+        resoluciones, manteniéndose centrado gracias a mx-auto que establece
+        márgenes automáticos a izquierda y derecha. Este contenedor se ajustará
+        gradualmente según la resolución de la pantalla.
+      </p>
+      <h3 id="limitar-ancho-de-los-contenedores">
+        Limitar ancho de los contenedores
+      </h3>
+      <p>
+        Una técnica poderosa es combinar contenedores con anchos máximos. Esto
+        nos permite controlar hasta dónde puede expandirse nuestro contenido,
+        mejorando la legibilidad en pantallas grandes.
+      </p>
+      <p>
+        Para implementar esta técnica, utilizamos la propiedad
+        <code>max-w</code> de Tailwind:
+      </p>
+      <pre><code>&lt;div class=&quot;container mx-auto bg-white p-4 max-w-md&quot;&gt;
   &lt;h1 class=&quot;text-2xl font-bold&quot;&gt;Título de lo que será nuestro sitio&lt;/h1&gt;
   &lt;p class=&quot;text-gray-700&quot;&gt;Este contenedor está centrado y se ajusta al ancho automáticamente.&lt;/p&gt;
 &lt;/div&gt;</code></pre>
-    <p>
-      Al agregar <code>max-w-md</code>, estamos limitando el ancho máximo del
-      contenedor al breakpoint "medium". Esto significa que el contenedor nunca
-      superará ese ancho, incluso en pantallas muy grandes.
-    </p>
-    <p>Podemos ajustar este valor según nuestras necesidades:</p>
-    <ul>
-      <li>max-w-sm: Para un contenedor pequeño</li>
-      <li>max-w-md: Para un contenedor mediano</li>
-      <li>max-w-lg: Para un contenedor grande</li>
-      <li>max-w-xl: Para un contenedor extra grande</li>
-    </ul>
-    <p>
-      Esta flexibilidad nos permite crear layouts que se adapten perfectamente a
-      diferentes dispositivos mientras mantenemos control sobre cómo se presenta
-      nuestro contenido.
-    </p>
+      <p>
+        Al agregar <code>max-w-md</code>, estamos limitando el ancho máximo del
+        contenedor al breakpoint "medium". Esto significa que el contenedor
+        nunca superará ese ancho, incluso en pantallas muy grandes.
+      </p>
+      <p>Podemos ajustar este valor según nuestras necesidades:</p>
+      <ul>
+        <li>max-w-sm: Para un contenedor pequeño</li>
+        <li>max-w-md: Para un contenedor mediano</li>
+        <li>max-w-lg: Para un contenedor grande</li>
+        <li>max-w-xl: Para un contenedor extra grande</li>
+      </ul>
+      <p>
+        Esta flexibilidad nos permite crear layouts que se adapten perfectamente
+        a diferentes dispositivos mientras mantenemos control sobre cómo se
+        presenta nuestro contenido.
+      </p>
 
-    <h2>Display</h2>
-    <hr />
-    <h3>Tipos de display</h3>
-    <p>
-      Tailwind CSS ofrece varias clases para controlar el display de los
-      elementos:
-    </p>
-    <ul>
-      <li><code>block</code>: Muestra el elemento como un bloque</li>
-      <li>
-        <code>inline-block</code>: Muestra el elemento como un bloque en línea
-      </li>
-      <li><code>inline</code>: Muestra el elemento en línea</li>
-      <li><code>flex</code>: Muestra el elemento como un contenedor flex</li>
-      <li>
-        <code>inline-flex</code>: Muestra el elemento como un contenedor flex en
-        línea
-      </li>
-      <li><code>grid</code>: Muestra el elemento como un contenedor grid</li>
-      <li>
-        <code>inline-grid</code>: Muestra el elemento como un contenedor grid en
-        línea
-      </li>
-      <li><code>hidden</code>: Oculta el elemento</li>
-    </ul>
-    <p>Por ejemplo:</p>
-    <pre><code>&lt;div class=&quot;flex&quot;&gt;
+      <h2 id="display">Display</h2>
+      <hr />
+      <h3 id="tipos-de-display">Tipos de display</h3>
+      <p>
+        Tailwind CSS ofrece varias clases para controlar el display de los
+        elementos:
+      </p>
+      <ul>
+        <li><code>block</code>: Muestra el elemento como un bloque</li>
+        <li>
+          <code>inline-block</code>: Muestra el elemento como un bloque en línea
+        </li>
+        <li><code>inline</code>: Muestra el elemento en línea</li>
+        <li><code>flex</code>: Muestra el elemento como un contenedor flex</li>
+        <li>
+          <code>inline-flex</code>: Muestra el elemento como un contenedor flex
+          en línea
+        </li>
+        <li><code>grid</code>: Muestra el elemento como un contenedor grid</li>
+        <li>
+          <code>inline-grid</code>: Muestra el elemento como un contenedor grid
+          en línea
+        </li>
+        <li><code>hidden</code>: Oculta el elemento</li>
+      </ul>
+      <p>Por ejemplo:</p>
+      <pre><code>&lt;div class=&quot;flex&quot;&gt;
   &lt;div class=&quot;block&quot;&gt;Elemento 1&lt;/div&gt;
   &lt;div class=&quot;inline-block&quot;&gt;Elemento 2&lt;/div&gt;
   &lt;div class=&quot;inline&quot;&gt;Elemento 3&lt;/div&gt;
 &lt;/div&gt;</code></pre>
 
-    <h2>Flexbox</h2>
-    <hr />
-    <p>
-      Para colocar la propiedad de display flex al contenedor se usa la clase
-      <code>flex</code>
-    </p>
-    <h3>Propiedad para los padres</h3>
-    <h4><em>flex-direction</em></h4>
-    <p>Para cambiar la dirección de los elementos, podemos usar:</p>
-    <ul>
-      <li>
-        <code>flex-row</code>: Alinea los elementos horizontalmente (valor por
-        defecto)
-      </li>
-      <li>
-        <code>flex-row-reverse</code>: Alinea los elementos horizontalmente en
-        orden invertido
-      </li>
-      <li><code>flex-col</code>: Alinea los elementos verticalmente</li>
-      <li>
-        <code>flex-col-reverse</code>: Alinea los elementos verticalmente en
-        orden invertido
-      </li>
-    </ul>
+      <h2 id="flexbox">Flexbox</h2>
+      <hr />
+      <p>
+        Para colocar la propiedad de display flex al contenedor se usa la clase
+        <code>flex</code>
+      </p>
+      <h3 id="propiedad-para-los-padres">Propiedad para los padres</h3>
+      <h4 id="flex-direction"><em>flex-direction</em></h4>
+      <p>Para cambiar la dirección de los elementos, podemos usar:</p>
+      <ul>
+        <li>
+          <code>flex-row</code>: Alinea los elementos horizontalmente (valor por
+          defecto)
+        </li>
+        <li>
+          <code>flex-row-reverse</code>: Alinea los elementos horizontalmente en
+          orden invertido
+        </li>
+        <li><code>flex-col</code>: Alinea los elementos verticalmente</li>
+        <li>
+          <code>flex-col-reverse</code>: Alinea los elementos verticalmente en
+          orden invertido
+        </li>
+      </ul>
 
-    <h4><em>flex-wrap</em></h4>
-    <p>
-      Para permitir que se creen filas o columnas si los elementos ya no caben
-      en el contenedor
-    </p>
-    <ul>
-      <li>
-        <code>flex-nowrap</code>: No deja que los elementos se wrap (defecto)
-      </li>
-      <li><code>flex-wrap</code>: Deja que los elementos se wrap</li>
-      <li>
-        <code>flex-wrap-reverse</code>: Deja que los elementos se wrap en orden
-        invertido
-      </li>
-    </ul>
+      <h4 id="flex-wrap"><em>flex-wrap</em></h4>
+      <p>
+        Para permitir que se creen filas o columnas si los elementos ya no caben
+        en el contenedor
+      </p>
+      <ul>
+        <li>
+          <code>flex-nowrap</code>: No deja que los elementos se wrap (defecto)
+        </li>
+        <li><code>flex-wrap</code>: Deja que los elementos se wrap</li>
+        <li>
+          <code>flex-wrap-reverse</code>: Deja que los elementos se wrap en
+          orden invertido
+        </li>
+      </ul>
 
-    <h4><em>justify-content</em></h4>
-    <p>Para alineación en el eje principal:</p>
-    <ul>
-      <li><code>justify-start</code>: Alinea al inicio</li>
-      <li><code>justify-center</code>: Centra los elementos</li>
-      <li><code>justify-end</code>: Alinea al final</li>
-      <li>
-        <code>justify-between</code>: Distribuye el espacio entre los elementos
-      </li>
-      <li>
-        <code>justify-around</code>: Distribuye el espacio alrededor de los
-        elementos
-      </li>
-      <li>
-        <code>justify-evenly</code>: Distribuye el espacio de manera que haya el
-        mismo espacio entre cada elemento
-      </li>
-    </ul>
+      <h4 id="justify-content"><em>justify-content</em></h4>
+      <p>Para alineación en el eje principal:</p>
+      <ul>
+        <li><code>justify-start</code>: Alinea al inicio</li>
+        <li><code>justify-center</code>: Centra los elementos</li>
+        <li><code>justify-end</code>: Alinea al final</li>
+        <li>
+          <code>justify-between</code>: Distribuye el espacio entre los
+          elementos
+        </li>
+        <li>
+          <code>justify-around</code>: Distribuye el espacio alrededor de los
+          elementos
+        </li>
+        <li>
+          <code>justify-evenly</code>: Distribuye el espacio de manera que haya
+          el mismo espacio entre cada elemento
+        </li>
+      </ul>
 
-    <h4><em>align-items</em></h4>
-    <p>Para alineación en el eje cruzado:</p>
-    <ul>
-      <li><code>items-start</code>: Alinea al inicio</li>
-      <li><code>items-center</code>: Centra los elementos</li>
-      <li><code>items-end</code>: Alinea al final</li>
-      <li><code>items-baseline</code>: Alinea según la línea base del texto</li>
-      <li>
-        <code>items-baseline-last</code>: Alinea según la última línea de texto
-        de todos los items
-      </li>
-      <li>
-        <code>items-stretch</code>: Estira los elementos para ocupar todo el
-        espacio disponible
-      </li>
-    </ul>
+      <h4 id="align-items"><em>align-items</em></h4>
+      <p>Para alineación en el eje cruzado:</p>
+      <ul>
+        <li><code>items-start</code>: Alinea al inicio</li>
+        <li><code>items-center</code>: Centra los elementos</li>
+        <li><code>items-end</code>: Alinea al final</li>
+        <li>
+          <code>items-baseline</code>: Alinea según la línea base del texto
+        </li>
+        <li>
+          <code>items-baseline-last</code>: Alinea según la última línea de
+          texto de todos los items
+        </li>
+        <li>
+          <code>items-stretch</code>: Estira los elementos para ocupar todo el
+          espacio disponible
+        </li>
+      </ul>
 
-    <h4><em>gap</em></h4>
-    <p>agrega espacio entre los items/hijos:</p>
-    <ul>
-      <li><code>gap-0</code>: No agrega espacio (valor por defecto)</li>
-      <li><code>gap-1</code>: Agrega espacio de 4 pixeles</li>
-      <li><code>gap-2</code>: Agrega espacio de 8 pixeles</li>
-      <li><code>gap-3</code>: Agrega espacio de 12 pixeles</li>
-    </ul>
-    <p>Y así sucesivamente hasta llegar a <code>gap-32</code></p>
+      <h4 id="gap"><em>gap</em></h4>
+      <p>agrega espacio entre los items/hijos:</p>
+      <ul>
+        <li><code>gap-0</code>: No agrega espacio (valor por defecto)</li>
+        <li><code>gap-1</code>: Agrega espacio de 4 pixeles</li>
+        <li><code>gap-2</code>: Agrega espacio de 8 pixeles</li>
+        <li><code>gap-3</code>: Agrega espacio de 12 pixeles</li>
+      </ul>
+      <p>Y así sucesivamente hasta llegar a <code>gap-32</code></p>
 
-    <h3>Propiedad para los hijos</h3>
-    <h4><em>basis</em></h4>
-    <p>
-      Podemos definir el tamaño inicial de un elemento antes de que el espacio
-      restante se distribuya, por defecto, los elementos ocupan el tamaño del
-      contenido.
-    </p>
-    <ul>
-      <li>
-        <code>basis-auto</code>: Hace que el elemento ocupe el espacio
-        disponible
-      </li>
-      <li>
-        <code>basis-full</code>: Hace que el elemento ocupe su tamaño natural
-        (valor por defecto)
-      </li>
-      <li>
-        <code>basis-1/2</code>: Hace que el elemento no ocupe espacio extra
-      </li>
-      <li>
-        <code>basis-1/3</code>: Hace que el elemento ocupe un tercio del
-        contenedor
-      </li>
-      <li>
-        <code>basis-1/4</code>: Hace que el elemento ocupe un cuarto del
-        contenedor
-      </li>
-    </ul>
-    <p>Por ejemplo:</p>
-    <pre><code>&lt;div class=&quot;flex&quot;&gt;
+      <h3 id="propiedad-para-los-hijos">Propiedad para los hijos</h3>
+      <h4 id="basis"><em>basis</em></h4>
+      <p>
+        Podemos definir el tamaño inicial de un elemento antes de que el espacio
+        restante se distribuya, por defecto, los elementos ocupan el tamaño del
+        contenido.
+      </p>
+      <ul>
+        <li>
+          <code>basis-auto</code>: Hace que el elemento ocupe el espacio
+          disponible
+        </li>
+        <li>
+          <code>basis-full</code>: Hace que el elemento ocupe su tamaño natural
+          (valor por defecto)
+        </li>
+        <li>
+          <code>basis-1/2</code>: Hace que el elemento no ocupe espacio extra
+        </li>
+        <li>
+          <code>basis-1/3</code>: Hace que el elemento ocupe un tercio del
+          contenedor
+        </li>
+        <li>
+          <code>basis-1/4</code>: Hace que el elemento ocupe un cuarto del
+          contenedor
+        </li>
+      </ul>
+      <p>Por ejemplo:</p>
+      <pre><code>&lt;div class=&quot;flex&quot;&gt;
   &lt;div class=&quot;basis-1/3&quot;&gt;Sidebar&lt;/div&gt;
   &lt;div class=&quot;basis-2/3&quot;&gt;Contenido&lt;/div&gt;
 &lt;/div&gt;</code></pre>
-    <h4><em>flex-grow</em></h4>
-    <p>
-      Podemos definir que tanto tamaño va a ocupar un elemento, por defecto, los
-      elementos ocupan el tamaño del contenido.
-    </p>
-    <ul>
-      <li>
-        <code>flex-none</code>: Hace que el elemento mantenga su ancho natural
-        (valor por defecto)
-      </li>
-      <li><code>flex-1</code>: Hace que los elementos se agranden</li>
-      <li>
-        <code>flex-2</code>: Hace que los elementos se agranden más que el 1
-      </li>
-    </ul>
+      <h4 id="flex-grow"><em>flex-grow</em></h4>
+      <p>
+        Podemos definir que tanto tamaño va a ocupar un elemento, por defecto,
+        los elementos ocupan el tamaño del contenido.
+      </p>
+      <ul>
+        <li>
+          <code>flex-none</code>: Hace que el elemento mantenga su ancho natural
+          (valor por defecto)
+        </li>
+        <li><code>flex-1</code>: Hace que los elementos se agranden</li>
+        <li>
+          <code>flex-2</code>: Hace que los elementos se agranden más que el 1
+        </li>
+      </ul>
 
-    <h4><em>justify-self</em></h4>
-    <p>
-      Utilidades para controlar cómo se alinea un elemento de cuadrícula
-      individual a lo largo de su eje principal, estas propiedades solo afectan
-      a ese hijo mientras que las demas se mantienen igual
-    </p>
-    <ul>
-      <li>
-        <code>justify-self-start</code>: Hace que el contenido del item se
-        coloque a la izquierda del contenedor hijo
-      </li>
-      <li>
-        <code>justify-self-center</code>: Hace que el contenido del item se
-        coloque en el medio del contenedor hijo
-      </li>
-      <li>
-        <code>justify-self-end</code>: Hace que el contenido del item se coloque
-        en el final del contenedor hijo
-      </li>
-    </ul>
+      <h4 id="justify-self"><em>justify-self</em></h4>
+      <p>
+        Utilidades para controlar cómo se alinea un elemento de cuadrícula
+        individual a lo largo de su eje principal, estas propiedades solo
+        afectan a ese hijo mientras que las demas se mantienen igual
+      </p>
+      <ul>
+        <li>
+          <code>justify-self-start</code>: Hace que el contenido del item se
+          coloque a la izquierda del contenedor hijo
+        </li>
+        <li>
+          <code>justify-self-center</code>: Hace que el contenido del item se
+          coloque en el medio del contenedor hijo
+        </li>
+        <li>
+          <code>justify-self-end</code>: Hace que el contenido del item se
+          coloque en el final del contenedor hijo
+        </li>
+      </ul>
 
-    <h4><em>align-self</em></h4>
-    <p>
-      Utilidades para controlar cómo se alinea un elemento de cuadrícula
-      individual a lo largo de su eje secundario, estas propiedades solo afectan
-      a ese hijo mientras que las demas se mantienen igual
-    </p>
+      <h4 id="align-self"><em>align-self</em></h4>
+      <p>
+        Utilidades para controlar cómo se alinea un elemento de cuadrícula
+        individual a lo largo de su eje secundario, estas propiedades solo
+        afectan a ese hijo mientras que las demas se mantienen igual
+      </p>
 
-    <ul>
-      <li>
-        <code>self-start</code>: Hace que el contenido del item se coloque a la
-        izquierda del contenedor hijo
-      </li>
-      <li>
-        <code>self-center</code>: Hace que el contenido del item se coloque en
-        el medio del contenedor hijo
-      </li>
-      <li>
-        <code>self-end</code>: Hace que el contenido del item se coloque en el
-        final del contenedor hijo
-      </li>
-      <li>
-        <code>self-baseline</code>: alinea al elemento tal que su baseline se
-        alinea al baseline del contenedor
-      </li>
-      <li>
-        <code>self-baseline-last</code>: alinea al elemento tal que su baseline
-        se alinea al ultimo baseline del contenedor
-      </li>
-    </ul>
+      <ul>
+        <li>
+          <code>self-start</code>: Hace que el contenido del item se coloque a
+          la izquierda del contenedor hijo
+        </li>
+        <li>
+          <code>self-center</code>: Hace que el contenido del item se coloque en
+          el medio del contenedor hijo
+        </li>
+        <li>
+          <code>self-end</code>: Hace que el contenido del item se coloque en el
+          final del contenedor hijo
+        </li>
+        <li>
+          <code>self-baseline</code>: alinea al elemento tal que su baseline se
+          alinea al baseline del contenedor
+        </li>
+        <li>
+          <code>self-baseline-last</code>: alinea al elemento tal que su
+          baseline se alinea al ultimo baseline del contenedor
+        </li>
+      </ul>
 
-    <h2>Grid</h2>
-    <hr />
-    <p>
-      Para colocar la propiedad de display grid al contenedor se usa la clase
-      <code>grid</code>
-    </p>
-    <h3>Propiedades del contenedor/padre</h3>
-    <h4><em>grid-template-columns</em></h4>
-    <p>Para definir el número de columnas en nuestro grid:</p>
-    <ul>
-      <li><code>grid-cols-1</code>: 1 columna</li>
-      <li><code>grid-cols-2</code>: 2 columnas</li>
-      <li><code>grid-cols-3</code>: 3 columnas</li>
-      <li><code>grid-cols-4</code>: 4 columnas</li>
-    </ul>
-    <p>Por ejemplo:</p>
-    <pre><code>&lt;div class=&quot;grid grid-cols-3 gap-4&quot;&gt;
+      <h2 id="grid">Grid</h2>
+      <hr />
+      <p>
+        Para colocar la propiedad de display grid al contenedor se usa la clase
+        <code>grid</code>
+      </p>
+      <h3 id="propiedades-del-contenedor-padre">
+        Propiedades del contenedor/padre
+      </h3>
+      <h4 id="grid-template-columns"><em>grid-template-columns</em></h4>
+      <p>Para definir el número de columnas en nuestro grid:</p>
+      <ul>
+        <li><code>grid-cols-1</code>: 1 columna</li>
+        <li><code>grid-cols-2</code>: 2 columnas</li>
+        <li><code>grid-cols-3</code>: 3 columnas</li>
+        <li><code>grid-cols-4</code>: 4 columnas</li>
+      </ul>
+      <p>Por ejemplo:</p>
+      <pre><code>&lt;div class=&quot;grid grid-cols-3 gap-4&quot;&gt;
   &lt;div class=&quot;bg-blue-500 p-4&quot;&gt;Elemento 1&lt;/div&gt;
   &lt;div class=&quot;bg-green-500 p-4&quot;&gt;Elemento 2&lt;/div&gt;
   &lt;div class=&quot;bg-red-500 p-4&quot;&gt;Elemento 3&lt;/div&gt;
 &lt;/div&gt;</code></pre>
-    <h4><em>grid-template-rows</em></h4>
-    <p>Para definir el número de filas en nuestro grid:</p>
-    <ul>
-      <li><code>grid-rows-1</code>: 1 fila</li>
-      <li><code>grid-rows-2</code>: 2 filas</li>
-      <li><code>grid-rows-3</code>: 3 filas</li>
-      <li><code>grid-rows-4</code>: 4 filas</li>
-    </ul>
-    <h4><em>Flujo automatico</em></h4>
-    <p>
-      Podemos controlar cómo se colocan los elementos en el grid cuando no se
-      especifica una posición concreta:
-    </p>
-    <ul>
-      <li>
-        <code>grid-flow-row</code>: Coloca los elementos en filas (valor por
-        defecto)
-      </li>
-      <li><code>grid-flow-col</code>: Coloca los elementos en columnas</li>
-      <li><code>grid-flow-dense</code>: Rellena los huecos disponibles</li>
-    </ul>
-    <h4><em>Tamaño automatico de filas y columnas</em></h4>
-    <p>
-      Podemos definir el tamaño de las filas y columnas para que se ajusten al
-      contenido o al espacio disponible:
-    </p>
-    <ul>
-      <li>
-        <code>auto-rows-auto</code>: Filas con tamaño automático (valor por
-        defecto)
-      </li>
-      <li><code>auto-rows-min</code>: Filas con tamaño mínimo</li>
-      <li><code>auto-rows-max</code>: Filas con tamaño máximo</li>
-      <li><code>auto-rows-fr</code>: Filas que ocupan el espacio disponible</li>
-      <li>
-        <code>auto-cols-auto</code>: Columnas con tamaño automático (valor por
-        defecto)
-      </li>
-      <li><code>auto-cols-min</code>: Columnas con tamaño mínimo</li>
-      <li><code>auto-cols-max</code>: Columnas con tamaño máximo</li>
-      <li>
-        <code>auto-cols-fr</code>: Columnas que ocupan el espacio disponible
-      </li>
-    </ul>
-    <h4><em>gap</em></h4>
-    <p>agrega espacio entre los items/hijos:</p>
-    <ul>
-      <li><code>gap-0</code>: No agrega espacio (valor por defecto)</li>
-      <li><code>gap-1</code>: Agrega espacio de 4 pixeles</li>
-      <li><code>gap-2</code>: Agrega espacio de 8 pixeles</li>
-      <li><code>gap-3</code>: Agrega espacio de 12 pixeles</li>
-    </ul>
-    <p>Y así sucesivamente hasta llegar a <code>gap-32</code></p>
-    <p>
-      También podemos tener <code>gap-x-4</code> y <code>gap-y-2</code> para
-      controlar el espacio horizontal y vertical respectivamente.
-    </p>
-    <h4><em>justify-items (eje vertical)</em></h4>
-    <p>Para alinear los items en el eje principal:</p>
-    <ul>
-      <li>
-        <code>justify-items-auto</code>: Alineación automática (valor por
-        defecto)
-      </li>
-      <li><code>justify-items-start</code>: Alinea al inicio</li>
-      <li><code>justify-items-center</code>: Centra los elementos</li>
-      <li><code>justify-items-end</code>: Alinea al final</li>
-    </ul>
-    <h4><em>align-items (eje horizontal)</em></h4>
-    <p>Para alinear los items en el eje cruzado:</p>
-    <ul>
-      <li>
-        <code>items-auto</code>: Alineación automática (valor por defecto)
-      </li>
-      <li><code>items-start</code>: Alinea al inicio</li>
-      <li><code>items-center</code>: Centra los elementos</li>
-      <li><code>items-end</code>: Alinea al final</li>
-      <li>
-        <code>items-stretch</code>: Estira los elementos para llenar el
-        contenedor
-      </li>
-      <li><code>items-baseline</code>: Alinea los elementos a la línea base</li>
-    </ul>
+      <h4 id="grid-template-rows"><em>grid-template-rows</em></h4>
+      <p>Para definir el número de filas en nuestro grid:</p>
+      <ul>
+        <li><code>grid-rows-1</code>: 1 fila</li>
+        <li><code>grid-rows-2</code>: 2 filas</li>
+        <li><code>grid-rows-3</code>: 3 filas</li>
+        <li><code>grid-rows-4</code>: 4 filas</li>
+      </ul>
+      <h4 id="flujo-automatico"><em>Flujo automatico</em></h4>
+      <p>
+        Podemos controlar cómo se colocan los elementos en el grid cuando no se
+        especifica una posición concreta:
+      </p>
+      <ul>
+        <li>
+          <code>grid-flow-row</code>: Coloca los elementos en filas (valor por
+          defecto)
+        </li>
+        <li><code>grid-flow-col</code>: Coloca los elementos en columnas</li>
+        <li><code>grid-flow-dense</code>: Rellena los huecos disponibles</li>
+      </ul>
+      <h4 id="tamano-automatico-de-filas-y-columnas">
+        <em>Tamaño automatico de filas y columnas</em>
+      </h4>
+      <p>
+        Podemos definir el tamaño de las filas y columnas para que se ajusten al
+        contenido o al espacio disponible:
+      </p>
+      <ul>
+        <li>
+          <code>auto-rows-auto</code>: Filas con tamaño automático (valor por
+          defecto)
+        </li>
+        <li><code>auto-rows-min</code>: Filas con tamaño mínimo</li>
+        <li><code>auto-rows-max</code>: Filas con tamaño máximo</li>
+        <li>
+          <code>auto-rows-fr</code>: Filas que ocupan el espacio disponible
+        </li>
+        <li>
+          <code>auto-cols-auto</code>: Columnas con tamaño automático (valor por
+          defecto)
+        </li>
+        <li><code>auto-cols-min</code>: Columnas con tamaño mínimo</li>
+        <li><code>auto-cols-max</code>: Columnas con tamaño máximo</li>
+        <li>
+          <code>auto-cols-fr</code>: Columnas que ocupan el espacio disponible
+        </li>
+      </ul>
+      <h4 id="gap-grid"><em>gap</em></h4>
+      <p>agrega espacio entre los items/hijos:</p>
+      <ul>
+        <li><code>gap-0</code>: No agrega espacio (valor por defecto)</li>
+        <li><code>gap-1</code>: Agrega espacio de 4 pixeles</li>
+        <li><code>gap-2</code>: Agrega espacio de 8 pixeles</li>
+        <li><code>gap-3</code>: Agrega espacio de 12 pixeles</li>
+      </ul>
+      <p>Y así sucesivamente hasta llegar a <code>gap-32</code></p>
+      <p>
+        También podemos tener <code>gap-x-4</code> y <code>gap-y-2</code> para
+        controlar el espacio horizontal y vertical respectivamente.
+      </p>
+      <h4 id="justify-items"><em>justify-items (eje vertical)</em></h4>
+      <p>Para alinear los items en el eje principal:</p>
+      <ul>
+        <li>
+          <code>justify-items-auto</code>: Alineación automática (valor por
+          defecto)
+        </li>
+        <li><code>justify-items-start</code>: Alinea al inicio</li>
+        <li><code>justify-items-center</code>: Centra los elementos</li>
+        <li><code>justify-items-end</code>: Alinea al final</li>
+      </ul>
+      <h4 id="align-items-grid"><em>align-items (eje horizontal)</em></h4>
+      <p>Para alinear los items en el eje cruzado:</p>
+      <ul>
+        <li>
+          <code>items-auto</code>: Alineación automática (valor por defecto)
+        </li>
+        <li><code>items-start</code>: Alinea al inicio</li>
+        <li><code>items-center</code>: Centra los elementos</li>
+        <li><code>items-end</code>: Alinea al final</li>
+        <li>
+          <code>items-stretch</code>: Estira los elementos para llenar el
+          contenedor
+        </li>
+        <li>
+          <code>items-baseline</code>: Alinea los elementos a la línea base
+        </li>
+      </ul>
 
-    <h3>Propiedades para los hijos</h3>
-    <h4><em>justify-self</em></h4>
-    <p>
-      Utilidades para controlar cómo se alinea un elemento de cuadrícula
-      individual a lo largo de su eje principal, estas propiedades solo afectan
-      a ese hijo mientras que las demas se mantienen igual
-    </p>
-    <ul>
-      <li>
-        <code>justify-self-start</code>: Hace que el contenido del item se
-        coloque a la izquierda del contenedor hijo
-      </li>
-      <li>
-        <code>justify-self-center</code>: Hace que el contenido del item se
-        coloque en el medio del contenedor hijo
-      </li>
-      <li>
-        <code>justify-self-end</code>: Hace que el contenido del item se coloque
-        en el final del contenedor hijo
-      </li>
-    </ul>
-    <h4><em>align-self</em></h4>
-    <p>
-      Utilidades para controlar cómo se alinea un elemento de cuadrícula
-      individual a lo largo de su eje secundario, estas propiedades solo afectan
-      a ese hijo mientras que las demas se mantienen igual
-    </p>
-    <ul>
-      <li>
-        <code>self-start</code>: Hace que el contenido del item se coloque a la
-        izquierda del contenedor hijo
-      </li>
-      <li>
-        <code>self-center</code>: Hace que el contenido del item se coloque en
-        el medio del contenedor hijo
-      </li>
-      <li>
-        <code>self-end</code>: Hace que el contenido del item se coloque en el
-        final del contenedor hijo
-      </li>
-      <li>
-        <code>self-baseline</code>: alinea al elemento tal que su baseline se
-        alinea al baseline del contenedor
-      </li>
-      <li>
-        <code>self-baseline-last</code>: alinea al elemento tal que su baseline
-        se alinea al ultimo baseline del contenedor
-      </li>
-    </ul>
+      <h3 id="propiedades-para-los-hijos-grid">Propiedades para los hijos</h3>
+      <h4 id="justify-self-grid"><em>justify-self</em></h4>
+      <p>
+        Utilidades para controlar cómo se alinea un elemento de cuadrícula
+        individual a lo largo de su eje principal, estas propiedades solo
+        afectan a ese hijo mientras que las demas se mantienen igual
+      </p>
+      <ul>
+        <li>
+          <code>justify-self-start</code>: Hace que el contenido del item se
+          coloque a la izquierda del contenedor hijo
+        </li>
+        <li>
+          <code>justify-self-center</code>: Hace que el contenido del item se
+          coloque en el medio del contenedor hijo
+        </li>
+        <li>
+          <code>justify-self-end</code>: Hace que el contenido del item se
+          coloque en el final del contenedor hijo
+        </li>
+      </ul>
+      <h4 id="align-self-grid"><em>align-self</em></h4>
+      <p>
+        Utilidades para controlar cómo se alinea un elemento de cuadrícula
+        individual a lo largo de su eje secundario, estas propiedades solo
+        afectan a ese hijo mientras que las demas se mantienen igual
+      </p>
+      <ul>
+        <li>
+          <code>self-start</code>: Hace que el contenido del item se coloque a
+          la izquierda del contenedor hijo
+        </li>
+        <li>
+          <code>self-center</code>: Hace que el contenido del item se coloque en
+          el medio del contenedor hijo
+        </li>
+        <li>
+          <code>self-end</code>: Hace que el contenido del item se coloque en el
+          final del contenedor hijo
+        </li>
+        <li>
+          <code>self-baseline</code>: alinea al elemento tal que su baseline se
+          alinea al baseline del contenedor
+        </li>
+        <li>
+          <code>self-baseline-last</code>: alinea al elemento tal que su
+          baseline se alinea al ultimo baseline del contenedor
+        </li>
+      </ul>
 
-    <h2>Posicionamiento</h2>
-    <hr />
-    <p>
-      Tailwind CSS ofrece una variedad de clases de utilidad para controlar el
-      posicionamiento de los elementos en una página web. Estas clases nos
-      permiten definir cómo se colocan los elementos en relación con su
-      contenedor y otros elementos.
-    </p>
-    <h3>Propiedad position</h3>
-    <p>Para definir la propiedad position de un elemento, podemos usar:</p>
-    <ul>
-      <li><code>static</code>: Posicionamiento estático (valor por defecto)</li>
-      <li><code>relative</code>: Posicionamiento relativo al flujo normal</li>
-      <li>
-        <code>absolute</code>: Posicionamiento absoluto respecto al primer
-        contenedor posicionado
-      </li>
-      <li>
-        <code>fixed</code>: Posicionamiento fijo respecto a la ventana del
-        navegador
-      </li>
-      <li>
-        <code>sticky</code>: Posicionamiento pegajoso respecto al contenedor
-        padre
-      </li>
-    </ul>
-    <p>Por ejemplo:</p>
-    <pre><code>&lt;div class=&quot;relative&quot;&gt;
+      <h2 id="posicionamiento">Posicionamiento</h2>
+      <hr />
+      <p>
+        Tailwind CSS ofrece una variedad de clases de utilidad para controlar el
+        posicionamiento de los elementos en una página web. Estas clases nos
+        permiten definir cómo se colocan los elementos en relación con su
+        contenedor y otros elementos.
+      </p>
+      <h3 id="propiedad-position">Propiedad position</h3>
+      <p>Para definir la propiedad position de un elemento, podemos usar:</p>
+      <ul>
+        <li>
+          <code>static</code>: Posicionamiento estático (valor por defecto)
+        </li>
+        <li><code>relative</code>: Posicionamiento relativo al flujo normal</li>
+        <li>
+          <code>absolute</code>: Posicionamiento absoluto respecto al primer
+          contenedor posicionado
+        </li>
+        <li>
+          <code>fixed</code>: Posicionamiento fijo respecto a la ventana del
+          navegador
+        </li>
+        <li>
+          <code>sticky</code>: Posicionamiento pegajoso respecto al contenedor
+          padre
+        </li>
+      </ul>
+      <p>Por ejemplo:</p>
+      <pre><code>&lt;div class=&quot;relative&quot;&gt;
   &lt;div class=&quot;absolute top-0 left-0&quot;&gt;Elemento posicionado&lt;/div&gt;
 &lt;/div&gt;</code></pre>
-    <h3>Propiedades top, right, bottom, left</h3>
-    <p>
-      Para mover un elemento desde su posición original, podemos usar las
-      siguientes clases:
-    </p>
-    <ul>
-      <li>
-        <code>top-0</code>, <code>right-0</code>, <code>bottom-0</code>,
-        <code>left-0</code>: Mueve el elemento a 0 unidades desde el borde
-        correspondiente
-      </li>
-      <li>
-        <code>top-1</code>, <code>right-1</code>, <code>bottom-1</code>,
-        <code>left-1</code>: Mueve el elemento a 0.25rem desde el borde
-        correspondiente
-      </li>
-      <li>
-        <code>top-2</code>, <code>right-2</code>, <code>bottom-2</code>,
-        <code>left-2</code>: Mueve el elemento a 0.5rem desde el borde
-        correspondiente
-      </li>
-      <li>
-        Y así sucesivamente hasta <code>top-96</code>, <code>right-96</code>,
-        <code>bottom-96</code>, <code>left-96</code>
-      </li>
-    </ul>
-    <p>
-      También podemos usar valores negativos para mover el elemento en la
-      dirección opuesta, por ejemplo: <code>-top-1</code>,
-      <code>-right-1</code>, <code>-bottom-1</code>, <code>-left-1</code>.
-    </p>
+      <h3 id="propiedades-top-right-bottom-left">
+        Propiedades top, right, bottom, left
+      </h3>
+      <p>
+        Para mover un elemento desde su posición original, podemos usar las
+        siguientes clases:
+      </p>
+      <ul>
+        <li>
+          <code>top-0</code>, <code>right-0</code>, <code>bottom-0</code>,
+          <code>left-0</code>: Mueve el elemento a 0 unidades desde el borde
+          correspondiente
+        </li>
+        <li>
+          <code>top-1</code>, <code>right-1</code>, <code>bottom-1</code>,
+          <code>left-1</code>: Mueve el elemento a 0.25rem desde el borde
+          correspondiente
+        </li>
+        <li>
+          <code>top-2</code>, <code>right-2</code>, <code>bottom-2</code>,
+          <code>left-2</code>: Mueve el elemento a 0.5rem desde el borde
+          correspondiente
+        </li>
+        <li>
+          Y así sucesivamente hasta <code>top-96</code>, <code>right-96</code>,
+          <code>bottom-96</code>, <code>left-96</code>
+        </li>
+      </ul>
+      <p>
+        También podemos usar valores negativos para mover el elemento en la
+        dirección opuesta, por ejemplo: <code>-top-1</code>,
+        <code>-right-1</code>, <code>-bottom-1</code>, <code>-left-1</code>.
+      </p>
 
-    <h2>Z-index</h2>
-    <hr />
-    <p>
-      Para controlar el orden de apilamiento de los elementos, Tailwind CSS
-      proporciona clases de utilidad para la propiedad z-index:
-    </p>
-    <ul>
-      <li><code>z-0</code>: z-index: 0</li>
-      <li><code>z-10</code>: z-index: 10</li>
-      <li><code>z-20</code>: z-index: 20</li>
-      <li><code>z-30</code>: z-index: 30</li>
-      <li><code>z-40</code>: z-index: 40</li>
-      <li><code>z-50</code>: z-index: 50</li>
-      <li><code>z-auto</code>: z-index: auto</li>
-    </ul>
-    <p>
-      Estas clases nos permiten controlar qué elementos se superponen a otros en
-      la página.
-    </p>
-    <p>Por ejemplo:</p>
-    <pre><code>&lt;div class=&quot;relative&quot;&gt;
+      <h2 id="z-index">Z-index</h2>
+      <hr />
+      <p>
+        Para controlar el orden de apilamiento de los elementos, Tailwind CSS
+        proporciona clases de utilidad para la propiedad z-index:
+      </p>
+      <ul>
+        <li><code>z-0</code>: z-index: 0</li>
+        <li><code>z-10</code>: z-index: 10</li>
+        <li><code>z-20</code>: z-index: 20</li>
+        <li><code>z-30</code>: z-index: 30</li>
+        <li><code>z-40</code>: z-index: 40</li>
+        <li><code>z-50</code>: z-index: 50</li>
+        <li><code>z-auto</code>: z-index: auto</li>
+      </ul>
+      <p>
+        Estas clases nos permiten controlar qué elementos se superponen a otros
+        en la página.
+      </p>
+      <p>Por ejemplo:</p>
+      <pre><code>&lt;div class=&quot;relative&quot;&gt;
   &lt;div class=&quot;absolute top-0 left-0 z-10&quot;&gt;Elemento superior&lt;/div&gt;
   &lt;div class=&quot;absolute top-0 left-0 z-0&quot;&gt;Elemento inferior&lt;/div&gt;
 &lt;/div&gt;</code></pre>
-    <p>
-      En este ejemplo, el "Elemento superior" se mostrará por encima del
-      "Elemento inferior" debido a su mayor z-index.
-    </p>
+      <p>
+        En este ejemplo, el "Elemento superior" se mostrará por encima del
+        "Elemento inferior" debido a su mayor z-index.
+      </p>
 
-    <h2>Overflow y scroll</h2>
-    <hr />
-    <p>
-      Tailwind CSS proporciona clases de utilidad para controlar el
-      comportamiento del desbordamiento de contenido en los elementos. Estas
-      clases nos permiten definir cómo se maneja el contenido que excede el
-      tamaño del contenedor.
-    </p>
-    <h3>Propiedad overflow</h3>
-    <p>Para controlar el desbordamiento, podemos usar las siguientes clases:</p>
-    <ul>
-      <li>
-        <code>overflow-auto</code>: Agrega barras de desplazamiento si es
-        necesario
-      </li>
-      <li><code>overflow-hidden</code>: Oculta el contenido que desborda</li>
-      <li>
-        <code>overflow-visible</code>: Muestra todo el contenido, incluso si
-        desborda
-      </li>
-      <li>
-        <code>overflow-scroll</code>: Siempre agrega barras de desplazamiento
-      </li>
-    </ul>
-    <p>Por ejemplo:</p>
-    <pre><code>&lt;div class=&quot;w-32 h-32 overflow-auto&quot;&gt;
+      <h2 id="overflow-y-scroll">Overflow y scroll</h2>
+      <hr />
+      <p>
+        Tailwind CSS proporciona clases de utilidad para controlar el
+        comportamiento del desbordamiento de contenido en los elementos. Estas
+        clases nos permiten definir cómo se maneja el contenido que excede el
+        tamaño del contenedor.
+      </p>
+      <h3 id="propiedad-overflow">Propiedad overflow</h3>
+      <p>
+        Para controlar el desbordamiento, podemos usar las siguientes clases:
+      </p>
+      <ul>
+        <li>
+          <code>overflow-auto</code>: Agrega barras de desplazamiento si es
+          necesario
+        </li>
+        <li><code>overflow-hidden</code>: Oculta el contenido que desborda</li>
+        <li>
+          <code>overflow-visible</code>: Muestra todo el contenido, incluso si
+          desborda
+        </li>
+        <li>
+          <code>overflow-scroll</code>: Siempre agrega barras de desplazamiento
+        </li>
+      </ul>
+      <p>Por ejemplo:</p>
+      <pre><code>&lt;div class=&quot;w-32 h-32 overflow-auto&quot;&gt;
   &lt;p&gt;Contenido muy largo que excede el tamaño del contenedor...&lt;/p&gt;
 &lt;/div&gt;</code></pre>
-    <h3>Propiedades overflow-x y overflow-y</h3>
-    <p>
-      También podemos controlar el desbordamiento en los ejes horizontal y
-      vertical por separado:
-    </p>
-    <ul>
-      <li>
-        <code>overflow-x-auto</code>: Agrega barra de desplazamiento horizontal
-        si es necesario
-      </li>
-      <li>
-        <code>overflow-y-auto</code>: Agrega barra de desplazamiento vertical si
-        es necesario
-      </li>
-      <li>
-        <code>overflow-x-hidden</code>: Oculta el contenido que desborda
-        horizontalmente
-      </li>
-      <li>
-        <code>overflow-y-hidden</code>: Oculta el contenido que desborda
-        verticalmente
-      </li>
-      <li>
-        <code>overflow-x-scroll</code>: Siempre agrega barra de desplazamiento
-        horizontal
-      </li>
-      <li>
-        <code>overflow-y-scroll</code>: Siempre agrega barra de desplazamiento
-        vertical
-      </li>
-    </ul>
-    <p>Por ejemplo:</p>
-    <pre><code>&lt;div class=&quot;w-32 h-32 overflow-y-auto&quot;&gt;
+      <h3 id="propiedades-overflow-x-y-overflow-y">
+        Propiedades overflow-x y overflow-y
+      </h3>
+      <p>
+        También podemos controlar el desbordamiento en los ejes horizontal y
+        vertical por separado:
+      </p>
+      <ul>
+        <li>
+          <code>overflow-x-auto</code>: Agrega barra de desplazamiento
+          horizontal si es necesario
+        </li>
+        <li>
+          <code>overflow-y-auto</code>: Agrega barra de desplazamiento vertical
+          si es necesario
+        </li>
+        <li>
+          <code>overflow-x-hidden</code>: Oculta el contenido que desborda
+          horizontalmente
+        </li>
+        <li>
+          <code>overflow-y-hidden</code>: Oculta el contenido que desborda
+          verticalmente
+        </li>
+        <li>
+          <code>overflow-x-scroll</code>: Siempre agrega barra de desplazamiento
+          horizontal
+        </li>
+        <li>
+          <code>overflow-y-scroll</code>: Siempre agrega barra de desplazamiento
+          vertical
+        </li>
+      </ul>
+      <p>Por ejemplo:</p>
+      <pre><code>&lt;div class=&quot;w-32 h-32 overflow-y-auto&quot;&gt;
   &lt;p&gt;Contenido muy largo que excede el tamaño del contenedor...&lt;/p&gt;
 &lt;/div&gt;</code></pre>
-    <p>
-      Estas clases nos permiten tener un control preciso sobre cómo se maneja el
-      contenido desbordado en nuestros diseños.
-    </p>
-    <h3>Propiedades de scroll</h3>
-    <p>
-      Tailwind CSS también ofrece clases para controlar el comportamiento del
-      scroll:
-    </p>
-    <ul>
-      <li>
-        <code>scroll-auto</code>: Comportamiento de desplazamiento automático
-        (valor por defecto)
-      </li>
-      <li><code>scroll-smooth</code>: Desplazamiento suave al hacer scroll</li>
-    </ul>
-    <p>Por ejemplo:</p>
-    <pre><code>&lt;div class=&quot;w-32 h-32 overflow-auto scroll-smooth&quot;&gt;
+      <p>
+        Estas clases nos permiten tener un control preciso sobre cómo se maneja
+        el contenido desbordado en nuestros diseños.
+      </p>
+      <h3 id="propiedades-de-scroll">Propiedades de scroll</h3>
+      <p>
+        Tailwind CSS también ofrece clases para controlar el comportamiento del
+        scroll:
+      </p>
+      <ul>
+        <li>
+          <code>scroll-auto</code>: Comportamiento de desplazamiento automático
+          (valor por defecto)
+        </li>
+        <li>
+          <code>scroll-smooth</code>: Desplazamiento suave al hacer scroll
+        </li>
+      </ul>
+      <p>Por ejemplo:</p>
+      <pre><code>&lt;div class=&quot;w-32 h-32 overflow-auto scroll-smooth&quot;&gt;
   &lt;p&gt;Contenido muy largo que excede el tamaño del contenedor...&lt;/p&gt;
 &lt;/div&gt;</code></pre>
-    <p>
-      Estas clases nos permiten mejorar la experiencia de usuario al interactuar
-      con contenido desplazable en nuestras páginas web.
-    </p>
-    <h3>Tamaño del scroll</h3>
-    <p>
-      Tailwind CSS proporciona clases para personalizar el tamaño de las barras
-      de desplazamiento:
-    </p>
-    <ul>
-      <li><code>scrollbar-thin</code>: Barra de desplazamiento delgada</li>
-      <li>
-        <code>scrollbar-thumb-rounded</code>: Barra de desplazamiento con bordes
-        redondeados
-      </li>
-      <li>
-        <code>scrollbar-thumb-gray-500</code>: Barra de desplazamiento de color
-        gris
-      </li>
-    </ul>
-    <p>Por ejemplo:</p>
-    <pre><code>&lt;div class=&quot;w-32 h-32 overflow-auto scrollbar-thin scrollbar-thumb-rounded scrollbar-thumb-gray-500&quot;&gt;
+      <p>
+        Estas clases nos permiten mejorar la experiencia de usuario al
+        interactuar con contenido desplazable en nuestras páginas web.
+      </p>
+      <h3 id="tamano-del-scroll">Tamaño del scroll</h3>
+      <p>
+        Tailwind CSS proporciona clases para personalizar el tamaño de las
+        barras de desplazamiento:
+      </p>
+      <ul>
+        <li><code>scrollbar-thin</code>: Barra de desplazamiento delgada</li>
+        <li>
+          <code>scrollbar-thumb-rounded</code>: Barra de desplazamiento con
+          bordes redondeados
+        </li>
+        <li>
+          <code>scrollbar-thumb-gray-500</code>: Barra de desplazamiento de
+          color gris
+        </li>
+      </ul>
+      <p>Por ejemplo:</p>
+      <pre><code>&lt;div class=&quot;w-32 h-32 overflow-auto scrollbar-thin scrollbar-thumb-rounded scrollbar-thumb-gray-500&quot;&gt;
   &lt;p&gt;Contenido muy largo que excede el tamaño del contenedor...&lt;/p&gt;
 &lt;/div&gt;</code></pre>
-    <p>
-      Estas clases nos permiten personalizar la apariencia de las barras de
-      desplazamiento para que se adapten mejor al diseño de nuestra página web.
-    </p>
-    <h3>Propiedades snap</h3>
-    <p>
-      Tailwind CSS proporciona clases para controlar el comportamiento de
-      desplazamiento con snap points:
-    </p>
-    <ul>
-      <li>
-        <code>snap-none</code>: Desactiva el comportamiento de snap (valor por
-        defecto)
-      </li>
-      <li><code>snap-x</code>: Habilita snap en el eje horizontal</li>
-      <li><code>snap-y</code>: Habilita snap en el eje vertical</li>
-      <li><code>snap-both</code>: Habilita snap en ambos ejes</li>
-      <li>
-        <code>snap-mandatory</code>: Requiere que el scroll se detenga en los
-        snap points
-      </li>
-      <li>
-        <code>snap-proximity</code>: Permite que el scroll se acerque a los snap
-        points
-      </li>
-    </ul>
-    <p>Por ejemplo:</p>
-    <pre><code>&lt;div class=&quot;w-64 h-32 overflow-x-auto snap-x snap-mandatory&quot;&gt;
+      <p>
+        Estas clases nos permiten personalizar la apariencia de las barras de
+        desplazamiento para que se adapten mejor al diseño de nuestra página
+        web.
+      </p>
+      <h3 id="propiedades-snap">Propiedades snap</h3>
+      <p>
+        Tailwind CSS proporciona clases para controlar el comportamiento de
+        desplazamiento con snap points:
+      </p>
+      <ul>
+        <li>
+          <code>snap-none</code>: Desactiva el comportamiento de snap (valor por
+          defecto)
+        </li>
+        <li><code>snap-x</code>: Habilita snap en el eje horizontal</li>
+        <li><code>snap-y</code>: Habilita snap en el eje vertical</li>
+        <li><code>snap-both</code>: Habilita snap en ambos ejes</li>
+        <li>
+          <code>snap-mandatory</code>: Requiere que el scroll se detenga en los
+          snap points
+        </li>
+        <li>
+          <code>snap-proximity</code>: Permite que el scroll se acerque a los
+          snap points
+        </li>
+      </ul>
+      <p>Por ejemplo:</p>
+      <pre><code>&lt;div class=&quot;w-64 h-32 overflow-x-auto snap-x snap-mandatory&quot;&gt;
   &lt;div class=&quot;snap-start w-64 h-32 inline-block bg-red-500&quot;&gt;Elemento 1&lt;/div&gt;
   &lt;div class=&quot;snap-start w-64 h-32 inline-block bg-green-500&quot;&gt;Elemento 2&lt;/div&gt;
   &lt;div class=&quot;snap-start w-64 h-32 inline-block bg-blue-500&quot;&gt;Elemento 3&lt;/div&gt;
 &lt;/div&gt;</code></pre>
-    <p>
-      Estas clases nos permiten crear experiencias de desplazamiento más
-      interactivas y controladas en nuestras páginas web.
-    </p>
+      <p>
+        Estas clases nos permiten crear experiencias de desplazamiento más
+        interactivas y controladas en nuestras páginas web.
+      </p>
 
-    <h2>Transformaciones</h2>
-    <hr />
-    <p>
-      Tailwind CSS ofrece una variedad de clases de utilidad para aplicar
-      transformaciones a los elementos. Estas clases nos permiten escalar,
-      rotar, trasladar y sesgar elementos de manera sencilla.
-    </p>
-    <h3>Escalar (scale)</h3>
-    <p>Para escalar un elemento, podemos usar las siguientes clases:</p>
-    <ul>
-      <li>
-        <code>scale-0</code>: Escala el elemento a 0% de su tamaño original
-      </li>
-      <li>
-        <code>scale-50</code>: Escala el elemento a 50% de su tamaño original
-      </li>
-      <li>
-        <code>scale-100</code>: Escala el elemento a 100% de su tamaño original
-      </li>
-      <li>
-        <code>scale-105</code>: Escala el elemento a 105% de su tamaño original
-      </li>
-      <li>
-        <code>scale-150</code>: Escala el elemento a 150% de su tamaño original
-      </li>
-    </ul>
-    <p>Por ejemplo:</p>
-    <pre><code>&lt;div class=&quot;scale-110&quot;&gt;
+      <h2 id="transformaciones">Transformaciones</h2>
+      <hr />
+      <p>
+        Tailwind CSS ofrece una variedad de clases de utilidad para aplicar
+        transformaciones a los elementos. Estas clases nos permiten escalar,
+        rotar, trasladar y sesgar elementos de manera sencilla.
+      </p>
+      <h3 id="escalar">Escalar (scale)</h3>
+      <p>Para escalar un elemento, podemos usar las siguientes clases:</p>
+      <ul>
+        <li>
+          <code>scale-0</code>: Escala el elemento a 0% de su tamaño original
+        </li>
+        <li>
+          <code>scale-50</code>: Escala el elemento a 50% de su tamaño original
+        </li>
+        <li>
+          <code>scale-100</code>: Escala el elemento a 100% de su tamaño
+          original
+        </li>
+        <li>
+          <code>scale-105</code>: Escala el elemento a 105% de su tamaño
+          original
+        </li>
+        <li>
+          <code>scale-150</code>: Escala el elemento a 150% de su tamaño
+          original
+        </li>
+      </ul>
+      <p>Por ejemplo:</p>
+      <pre><code>&lt;div class=&quot;scale-110&quot;&gt;
   &lt;p&gt;Este texto está escalado al 110%&lt;/p&gt;
 &lt;/div&gt;</code></pre>
-    <h3>Rotar (rotate)</h3>
-    <p>Para rotar un elemento, podemos usar las siguientes clases:</p>
-    <ul>
-      <li><code>rotate-0</code>: No rota el elemento</li>
-      <li><code>rotate-45</code>: Rota el elemento 45 grados</li>
-      <li><code>rotate-90</code>: Rota el elemento 90 grados</li>
-      <li><code>rotate-180</code>: Rota el elemento 180 grados</li>
-      <li><code>-rotate-45</code>: Rota el elemento -45 grados</li>
-      <li><code>-rotate-90</code>: Rota el elemento -90 grados</li>
-      <li><code>-rotate-180</code>: Rota el elemento -180 grados</li>
-    </ul>
-    <p>Por ejemplo:</p>
-    <pre><code>&lt;div class=&quot;rotate-45&quot;&gt;
+      <h3 id="rotar">Rotar (rotate)</h3>
+      <p>Para rotar un elemento, podemos usar las siguientes clases:</p>
+      <ul>
+        <li><code>rotate-0</code>: No rota el elemento</li>
+        <li><code>rotate-45</code>: Rota el elemento 45 grados</li>
+        <li><code>rotate-90</code>: Rota el elemento 90 grados</li>
+        <li><code>rotate-180</code>: Rota el elemento 180 grados</li>
+        <li><code>-rotate-45</code>: Rota el elemento -45 grados</li>
+        <li><code>-rotate-90</code>: Rota el elemento -90 grados</li>
+        <li><code>-rotate-180</code>: Rota el elemento -180 grados</li>
+      </ul>
+      <p>Por ejemplo:</p>
+      <pre><code>&lt;div class=&quot;rotate-45&quot;&gt;
   &lt;p&gt;Este texto está rotado 45 grados&lt;/p&gt;
 &lt;/div&gt;</code></pre>
-    <h3>Trasladar (translate)</h3>
-    <p>Para trasladar un elemento, podemos usar las siguientes clases:</p>
-    <ul>
-      <li><code>translate-x-0</code>: No traslada el elemento en el eje X</li>
-      <li>
-        <code>translate-x-1</code>: Traslada el elemento 0.25rem en el eje X
-      </li>
-      <li>
-        <code>translate-x-2</code>: Traslada el elemento 0.5rem en el eje X
-      </li>
-      <li>
-        <code>translate-x-3</code>: Traslada el elemento 0.75rem en el eje X
-      </li>
-      <li><code>translate-x-4</code>: Traslada el elemento 1rem en el eje X</li>
-    </ul>
-    <p>Por ejemplo:</p>
-    <pre><code>&lt;div class=&quot;translate-x-4&quot;&gt;
+      <h3 id="trasladar">Trasladar (translate)</h3>
+      <p>Para trasladar un elemento, podemos usar las siguientes clases:</p>
+      <ul>
+        <li><code>translate-x-0</code>: No traslada el elemento en el eje X</li>
+        <li>
+          <code>translate-x-1</code>: Traslada el elemento 0.25rem en el eje X
+        </li>
+        <li>
+          <code>translate-x-2</code>: Traslada el elemento 0.5rem en el eje X
+        </li>
+        <li>
+          <code>translate-x-3</code>: Traslada el elemento 0.75rem en el eje X
+        </li>
+        <li>
+          <code>translate-x-4</code>: Traslada el elemento 1rem en el eje X
+        </li>
+      </ul>
+      <p>Por ejemplo:</p>
+      <pre><code>&lt;div class=&quot;translate-x-4&quot;&gt;
   &lt;p&gt;Este texto está trasladado 1rem en el eje X&lt;/p&gt;
 &lt;/div&gt;</code></pre>
-    <h3>Sesgar (skew)</h3>
-    <p>Para sesgar un elemento, podemos usar las siguientes clases:</p>
-    <ul>
-      <li><code>skew-x-0</code>: No sesga el elemento en el eje X</li>
-      <li><code>skew-x-3</code>: Sesga el elemento 3 grados en el eje X</li>
-      <li><code>skew-x-6</code>: Sesga el elemento 6 grados en el eje X</li>
-      <li><code>skew-x-12</code>: Sesga el elemento 12 grados en el eje X</li>
-      <li><code>-skew-x-3</code>: Sesga el elemento -3 grados en el eje X</li>
-      <li><code>-skew-x-6</code>: Sesga el elemento -6 grados en el eje X</li>
-      <li><code>-skew-x-12</code>: Sesga el elemento -12 grados en el eje X</li>
-    </ul>
-    <p>Por ejemplo:</p>
-    <pre><code>&lt;div class=&quot;skew-x-6&quot;&gt;
+      <h3 id="sesgar">Sesgar (skew)</h3>
+      <p>Para sesgar un elemento, podemos usar las siguientes clases:</p>
+      <ul>
+        <li><code>skew-x-0</code>: No sesga el elemento en el eje X</li>
+        <li><code>skew-x-3</code>: Sesga el elemento 3 grados en el eje X</li>
+        <li><code>skew-x-6</code>: Sesga el elemento 6 grados en el eje X</li>
+        <li><code>skew-x-12</code>: Sesga el elemento 12 grados en el eje X</li>
+        <li><code>-skew-x-3</code>: Sesga el elemento -3 grados en el eje X</li>
+        <li><code>-skew-x-6</code>: Sesga el elemento -6 grados en el eje X</li>
+        <li>
+          <code>-skew-x-12</code>: Sesga el elemento -12 grados en el eje X
+        </li>
+      </ul>
+      <p>Por ejemplo:</p>
+      <pre><code>&lt;div class=&quot;skew-x-6&quot;&gt;
   &lt;p&gt;Este texto está sesgado 6 grados en el eje X&lt;/p&gt;
 &lt;/div&gt;</code></pre>
-    <p>
-      Estas clases de utilidad nos permiten aplicar transformaciones visuales a
-      los elementos de manera rápida y sencilla, mejorando la apariencia y la
-      interactividad de nuestras páginas web.
-    </p>
+      <p>
+        Estas clases de utilidad nos permiten aplicar transformaciones visuales
+        a los elementos de manera rápida y sencilla, mejorando la apariencia y
+        la interactividad de nuestras páginas web.
+      </p>
 
-    <h3>Origen</h3>
-    <p>
-      Para definir el punto de origen de las transformaciones, podemos usar las
-      siguientes clases:
-    </p>
-    <ul>
-      <li>
-        <code>origin-center</code>: Origen en el centro (valor por defecto)
-      </li>
-      <li><code>origin-top</code>: Origen en la parte superior</li>
-      <li>
-        <code>origin-top-right</code>: Origen en la esquina superior derecha
-      </li>
-      <li><code>origin-right</code>: Origen en la parte derecha</li>
-      <li>
-        <code>origin-bottom-right</code>: Origen en la esquina inferior derecha
-      </li>
-      <li><code>origin-bottom</code>: Origen en la parte inferior</li>
-      <li>
-        <code>origin-bottom-left</code>: Origen en la esquina inferior izquierda
-      </li>
-      <li><code>origin-left</code>: Origen en la parte izquierda</li>
-      <li>
-        <code>origin-top-left</code>: Origen en la esquina superior izquierda
-      </li>
-    </ul>
-    <p>Por ejemplo:</p>
-    <pre><code>&lt;div class=&quot;origin-top-left rotate-45&quot;&gt;
+      <h3 id="origen">Origen</h3>
+      <p>
+        Para definir el punto de origen de las transformaciones, podemos usar
+        las siguientes clases:
+      </p>
+      <ul>
+        <li>
+          <code>origin-center</code>: Origen en el centro (valor por defecto)
+        </li>
+        <li><code>origin-top</code>: Origen en la parte superior</li>
+        <li>
+          <code>origin-top-right</code>: Origen en la esquina superior derecha
+        </li>
+        <li><code>origin-right</code>: Origen en la parte derecha</li>
+        <li>
+          <code>origin-bottom-right</code>: Origen en la esquina inferior
+          derecha
+        </li>
+        <li><code>origin-bottom</code>: Origen en la parte inferior</li>
+        <li>
+          <code>origin-bottom-left</code>: Origen en la esquina inferior
+          izquierda
+        </li>
+        <li><code>origin-left</code>: Origen en la parte izquierda</li>
+        <li>
+          <code>origin-top-left</code>: Origen en la esquina superior izquierda
+        </li>
+      </ul>
+      <p>Por ejemplo:</p>
+      <pre><code>&lt;div class=&quot;origin-top-left rotate-45&quot;&gt;
   &lt;p&gt;Este texto está rotado 45 grados con origen en la esquina superior izquierda&lt;/p&gt;
 &lt;/div&gt;</code></pre>
 
-    <h2>Transiciones</h2>
-    <hr />
-    <p>
-      Tailwind CSS proporciona una variedad de clases de utilidad para aplicar
-      transiciones a los elementos, facilitando la creación de animaciones
-      suaves y efectos visuales atractivos.
-    </p>
-    <h3>Propiedad transition</h3>
-    <p>
-      Para aplicar transiciones a un elemento, podemos usar las siguientes
-      clases:
-    </p>
-    <ul>
-      <li><code>transition-none</code>: Sin transición</li>
-      <li><code>transition</code>: Transición en todas las propiedades</li>
-      <li>
-        <code>transition-colors</code>: Transición en propiedades de color
-      </li>
-      <li><code>transition-opacity</code>: Transición en la opacidad</li>
-      <li><code>transition-transform</code>: Transición en transformaciones</li>
-    </ul>
-    <p>Por ejemplo:</p>
-    <pre><code>&lt;div class=&quot;transition duration-300 hover:scale-105&quot;&gt;
+      <h2 id="transiciones">Transiciones</h2>
+      <hr />
+      <p>
+        Tailwind CSS proporciona una variedad de clases de utilidad para aplicar
+        transiciones a los elementos, facilitando la creación de animaciones
+        suaves y efectos visuales atractivos.
+      </p>
+      <h3 id="propiedad-transition">Propiedad transition</h3>
+      <p>
+        Para aplicar transiciones a un elemento, podemos usar las siguientes
+        clases:
+      </p>
+      <ul>
+        <li><code>transition-none</code>: Sin transición</li>
+        <li><code>transition</code>: Transición en todas las propiedades</li>
+        <li>
+          <code>transition-colors</code>: Transición en propiedades de color
+        </li>
+        <li><code>transition-opacity</code>: Transición en la opacidad</li>
+        <li>
+          <code>transition-transform</code>: Transición en transformaciones
+        </li>
+      </ul>
+      <p>Por ejemplo:</p>
+      <pre><code>&lt;div class=&quot;transition duration-300 hover:scale-105&quot;&gt;
   &lt;p&gt;Este texto se escala al 105% al pasar el cursor&lt;/p&gt;
 &lt;/div&gt;</code></pre>
-    <h3>Duración de la transición</h3>
-    <p>
-      Para definir la duración de la transición, podemos usar las siguientes
-      clases:
-    </p>
-    <ul>
-      <li><code>duration-75</code>: Duración de 75ms</li>
-      <li><code>duration-150</code>: Duración de 150ms</li>
-      <li><code>duration-300</code>: Duración de 300ms</li>
-      <li><code>duration-500</code>: Duración de 500ms</li>
-      <li><code>duration-700</code>: Duración de 700ms</li>
-      <li><code>duration-1000</code>: Duración de 1000ms</li>
-    </ul>
-    <p>Por ejemplo:</p>
-    <pre><code>&lt;div class=&quot;transition duration-500 hover:opacity-0&quot;&gt;
+      <h3 id="duracion-de-la-transicion">Duración de la transición</h3>
+      <p>
+        Para definir la duración de la transición, podemos usar las siguientes
+        clases:
+      </p>
+      <ul>
+        <li><code>duration-75</code>: Duración de 75ms</li>
+        <li><code>duration-150</code>: Duración de 150ms</li>
+        <li><code>duration-300</code>: Duración de 300ms</li>
+        <li><code>duration-500</code>: Duración de 500ms</li>
+        <li><code>duration-700</code>: Duración de 700ms</li>
+        <li><code>duration-1000</code>: Duración de 1000ms</li>
+      </ul>
+      <p>Por ejemplo:</p>
+      <pre><code>&lt;div class=&quot;transition duration-500 hover:opacity-0&quot;&gt;
   &lt;p&gt;Este texto se desvanece al pasar el cursor&lt;/p&gt;
 &lt;/div&gt;</code></pre>
-    <h3>Función de temporización</h3>
-    <p>
-      Para definir la función de temporización de la transición, podemos usar
-      las siguientes clases:
-    </p>
-    <ul>
-      <li><code>ease-linear</code>: Transición lineal</li>
-      <li><code>ease-in</code>: Transición con aceleración al inicio</li>
-      <li><code>ease-out</code>: Transición con desaceleración al final</li>
-      <li>
-        <code>ease-in-out</code>: Transición con aceleración al inicio y
-        desaceleración al final
-      </li>
-    </ul>
-    <p>Por ejemplo:</p>
-    <pre><code>&lt;div class=&quot;transition duration-300 ease-in-out hover:rotate-45&quot;&gt;
+      <h3 id="funcion-de-temporizacion">Función de temporización</h3>
+      <p>
+        Para definir la función de temporización de la transición, podemos usar
+        las siguientes clases:
+      </p>
+      <ul>
+        <li><code>ease-linear</code>: Transición lineal</li>
+        <li><code>ease-in</code>: Transición con aceleración al inicio</li>
+        <li><code>ease-out</code>: Transición con desaceleración al final</li>
+        <li>
+          <code>ease-in-out</code>: Transición con aceleración al inicio y
+          desaceleración al final
+        </li>
+      </ul>
+      <p>Por ejemplo:</p>
+      <pre><code>&lt;div class=&quot;transition duration-300 ease-in-out hover:rotate-45&quot;&gt;
   &lt;p&gt;Este texto rota 45 grados al pasar el cursor&lt;/p&gt;
 &lt;/div&gt;</code></pre>
-    <p>
-      Estas clases de utilidad nos permiten crear transiciones suaves y
-      atractivas en nuestros elementos, mejorando la experiencia del usuario en
-      nuestras páginas web.
-    </p>
-    <h3>Delay</h3>
-    <p>
-      Para definir un retraso antes de que comience la transición, podemos usar
-      las siguientes clases:
-    </p>
-    <ul>
-      <li><code>delay-75</code>: Retraso de 75ms</li>
-      <li><code>delay-150</code>: Retraso de 150ms</li>
-      <li><code>delay-300</code>: Retraso de 300ms</li>
-      <li><code>delay-500</code>: Retraso de 500ms</li>
-      <li><code>delay-700</code>: Retraso de 700ms</li>
-      <li><code>delay-1000</code>: Retraso de 1000ms</li>
-    </ul>
-    <p>Por ejemplo:</p>
-    <pre><code>&lt;div class=&quot;transition duration-300 delay-500 hover:scale-110&quot;&gt;
+      <p>
+        Estas clases de utilidad nos permiten crear transiciones suaves y
+        atractivas en nuestros elementos, mejorando la experiencia del usuario
+        en nuestras páginas web.
+      </p>
+      <h3 id="delay">Delay</h3>
+      <p>
+        Para definir un retraso antes de que comience la transición, podemos
+        usar las siguientes clases:
+      </p>
+      <ul>
+        <li><code>delay-75</code>: Retraso de 75ms</li>
+        <li><code>delay-150</code>: Retraso de 150ms</li>
+        <li><code>delay-300</code>: Retraso de 300ms</li>
+        <li><code>delay-500</code>: Retraso de 500ms</li>
+        <li><code>delay-700</code>: Retraso de 700ms</li>
+        <li><code>delay-1000</code>: Retraso de 1000ms</li>
+      </ul>
+      <p>Por ejemplo:</p>
+      <pre><code>&lt;div class=&quot;transition duration-300 delay-500 hover:scale-110&quot;&gt;
   &lt;p&gt;Este texto se escala al 110% después de un retraso de 500ms al pasar el cursor&lt;/p&gt;
 &lt;/div&gt;</code></pre>
-    <p>
-      Estas clases de utilidad nos permiten controlar el momento en que
-      comienzan las transiciones, añadiendo un nivel adicional de
-      personalización a nuestras animaciones.
-    </p>
+      <p>
+        Estas clases de utilidad nos permiten controlar el momento en que
+        comienzan las transiciones, añadiendo un nivel adicional de
+        personalización a nuestras animaciones.
+      </p>
 
-    <h2>Animaciones</h2>
-    <hr />
-    <p>
-      Tailwind CSS proporciona una variedad de clases de utilidad para aplicar
-      animaciones a los elementos, facilitando la creación de efectos visuales
-      atractivos y dinámicos.
-    </p>
-    <h3>Propiedad animation</h3>
-    <p>
-      Para aplicar animaciones a un elemento, podemos usar las siguientes
-      clases:
-    </p>
-    <ul>
-      <li><code>animate-none</code>: Sin animación</li>
-      <li><code>animate-spin</code>: Animación de giro continuo</li>
-      <li><code>animate-ping</code>: Animación de pulso</li>
-      <li><code>animate-pulse</code>: Animación de parpadeo</li>
-      <li><code>animate-bounce</code>: Animación de rebote</li>
-    </ul>
-    <p>Por ejemplo:</p>
-    <pre><code>&lt;div class=&quot;animate-bounce&quot;&gt;
+      <h2 id="animaciones">Animaciones</h2>
+      <hr />
+      <p>
+        Tailwind CSS proporciona una variedad de clases de utilidad para aplicar
+        animaciones a los elementos, facilitando la creación de efectos visuales
+        atractivos y dinámicos.
+      </p>
+      <h3 id="propiedad-animation">Propiedad animation</h3>
+      <p>
+        Para aplicar animaciones a un elemento, podemos usar las siguientes
+        clases:
+      </p>
+      <ul>
+        <li><code>animate-none</code>: Sin animación</li>
+        <li><code>animate-spin</code>: Animación de giro continuo</li>
+        <li><code>animate-ping</code>: Animación de pulso</li>
+        <li><code>animate-pulse</code>: Animación de parpadeo</li>
+        <li><code>animate-bounce</code>: Animación de rebote</li>
+      </ul>
+      <p>Por ejemplo:</p>
+      <pre><code>&lt;div class=&quot;animate-bounce&quot;&gt;
   &lt;p&gt;Este texto tiene una animación de rebote&lt;/p&gt;
 &lt;/div&gt;</code></pre>
-    <h3>Duración de la animación</h3>
-    <p>
-      Para definir la duración de la animación, podemos usar las siguientes
-      clases:
-    </p>
-    <ul>
-      <li><code>duration-75</code>: Duración de 75ms</li>
-      <li><code>duration-150</code>: Duración de 150ms</li>
-      <li><code>duration-300</code>: Duración de 300ms</li>
-      <li><code>duration-500</code>: Duración de 500ms</li>
-      <li><code>duration-700</code>: Duración de 700ms</li>
-      <li><code>duration-1000</code>: Duración de 1000ms</li>
-    </ul>
-    <p>Por ejemplo:</p>
-    <pre><code>&lt;div class=&quot;animate-spin duration-1000&quot;&gt;
+      <h3 id="duracion-de-la-animacion">Duración de la animación</h3>
+      <p>
+        Para definir la duración de la animación, podemos usar las siguientes
+        clases:
+      </p>
+      <ul>
+        <li><code>duration-75</code>: Duración de 75ms</li>
+        <li><code>duration-150</code>: Duración de 150ms</li>
+        <li><code>duration-300</code>: Duración de 300ms</li>
+        <li><code>duration-500</code>: Duración de 500ms</li>
+        <li><code>duration-700</code>: Duración de 700ms</li>
+        <li><code>duration-1000</code>: Duración de 1000ms</li>
+      </ul>
+      <p>Por ejemplo:</p>
+      <pre><code>&lt;div class=&quot;animate-spin duration-1000&quot;&gt;
   &lt;p&gt;Este texto tiene una animación de giro continuo con duración de 1000ms&lt;/p&gt;
 &lt;/div&gt;</code></pre>
-    <h3>Retraso de la animación</h3>
-    <p>
-      Para definir un retraso antes de que comience la animación, podemos usar
-      las siguientes clases:
-    </p>
-    <ul>
-      <li><code>delay-75</code>: Retraso de 75ms</li>
-      <li><code>delay-150</code>: Retraso de 150ms</li>
-      <li><code>delay-300</code>: Retraso de 300ms</li>
-      <li><code>delay-500</code>: Retraso de 500ms</li>
-      <li><code>delay-700</code>: Retraso de 700ms</li>
-      <li><code>delay-1000</code>: Retraso de 1000ms</li>
-    </ul>
-    <p>Por ejemplo:</p>
-    <pre><code>&lt;div class=&quot;animate-pulse delay-500&quot;&gt;
+      <h3 id="retraso-de-la-animacion">Retraso de la animación</h3>
+      <p>
+        Para definir un retraso antes de que comience la animación, podemos usar
+        las siguientes clases:
+      </p>
+      <ul>
+        <li><code>delay-75</code>: Retraso de 75ms</li>
+        <li><code>delay-150</code>: Retraso de 150ms</li>
+        <li><code>delay-300</code>: Retraso de 300ms</li>
+        <li><code>delay-500</code>: Retraso de 500ms</li>
+        <li><code>delay-700</code>: Retraso de 700ms</li>
+        <li><code>delay-1000</code>: Retraso de 1000ms</li>
+      </ul>
+      <p>Por ejemplo:</p>
+      <pre><code>&lt;div class=&quot;animate-pulse delay-500&quot;&gt;
   &lt;p&gt;Este texto tiene una animación de parpadeo con un retraso de 500ms&lt;/p&gt;
 &lt;/div&gt;</code></pre>
-    <p>
-      Estas clases de utilidad nos permiten crear animaciones atractivas y
-      dinámicas en nuestros elementos, mejorando la experiencia del usuario en
-      nuestras páginas web.
-    </p>
-    <h3>Personalizar animaciones</h3>
-    <p>
-      Tailwind CSS también permite personalizar las animaciones mediante la
-      configuración en el archivo <code>tailwind.config.js</code>. Podemos
-      definir nuestras propias animaciones y luego aplicarlas utilizando las
-      clases de utilidad.
-    </p>
-    <p>
-      Por ejemplo, podemos definir una animación personalizada llamada "wiggle":
-    </p>
-    <pre><code>// tailwind.config.js
+      <p>
+        Estas clases de utilidad nos permiten crear animaciones atractivas y
+        dinámicas en nuestros elementos, mejorando la experiencia del usuario en
+        nuestras páginas web.
+      </p>
+      <h3 id="personalizar-animaciones">Personalizar animaciones</h3>
+      <p>
+        Tailwind CSS también permite personalizar las animaciones mediante la
+        configuración en el archivo <code>tailwind.config.js</code>. Podemos
+        definir nuestras propias animaciones y luego aplicarlas utilizando las
+        clases de utilidad.
+      </p>
+      <p>
+        Por ejemplo, podemos definir una animación personalizada llamada
+        "wiggle":
+      </p>
+      <pre><code>// tailwind.config.js
 module.exports = {
   theme: {
     extend: {
@@ -2060,14 +2514,15 @@ module.exports = {
     },
   },
 }</code></pre>
-    <p>Luego, podemos aplicar esta animación personalizada a un elemento:</p>
-    <pre><code>&lt;div class=&quot;animate-wiggle&quot;&gt;
+      <p>Luego, podemos aplicar esta animación personalizada a un elemento:</p>
+      <pre><code>&lt;div class=&quot;animate-wiggle&quot;&gt;
   &lt;p&gt;Este texto tiene una animación personalizada de wiggle&lt;/p&gt;
 &lt;/div&gt;</code></pre>
-    <p>
-      Esta capacidad de personalización nos permite crear animaciones únicas que
-      se adapten perfectamente al diseño y la experiencia que queremos ofrecer
-      en nuestras páginas web.
-    </p>
+      <p>
+        Esta capacidad de personalización nos permite crear animaciones únicas
+        que se adapten perfectamente al diseño y la experiencia que queremos
+        ofrecer en nuestras páginas web.
+      </p>
+    </main>
   </body>
 </html>
